@@ -1,0 +1,3129 @@
+[
+  {
+    "id": 522,
+    "zh": "在「场景预设」区域点击任意预设即可一键应用。想要更个性化？继续阅读下面的详细说明。",
+    "en": "Click any preset in the \"Scene Presets\" section to apply it with one click. Want more personalization? Read the detailed description below.",
+    "pt": "Clique em qualquer preset na área de \"Presets de cenário\" para aplicá-lo com um clique. Quer mais personalização? Leia a descrição detalhada abaixo."
+  },
+  {
+    "id": 523,
+    "zh": "选择场景预设",
+    "en": "Select scene preset",
+    "pt": "Selecione o preset do cenário"
+  },
+  {
+    "id": 524,
+    "zh": "开关",
+    "en": "Switch",
+    "pt": "Interruptor"
+  },
+  {
+    "id": 525,
+    "zh": "画笔",
+    "en": "Brush",
+    "pt": "Brush"
+  },
+  {
+    "id": 526,
+    "zh": "{count}帧",
+    "en": "{count} frames",
+    "pt": "{count} frames"
+  },
+  {
+    "id": 527,
+    "zh": "已保留 GIF 原始帧延迟",
+    "en": "Original GIF frame delays preserved",
+    "pt": "Original GIF frame delays preserved"
+  },
+  {
+    "id": 528,
+    "zh": "GIF 帧数据解压失败，文件可能已损坏",
+    "en": "Failed to decompress GIF frames. The file may be corrupted",
+    "pt": "Failed to decompress GIF frames. The file may be corrupted"
+  },
+  {
+    "id": 529,
+    "zh": "文件为空，无法解析",
+    "en": "File is empty and cannot be parsed",
+    "pt": "File is empty and cannot be parsed"
+  },
+  {
+    "id": 530,
+    "zh": "GIF 文件损坏或格式无效，无法解析",
+    "en": "GIF file is corrupted or invalid",
+    "pt": "GIF file is corrupted or invalid"
+  },
+  {
+    "id": 531,
+    "zh": "GIF 尺寸无效",
+    "en": "Invalid GIF dimensions",
+    "pt": "Invalid GIF dimensions"
+  },
+  {
+    "id": 532,
+    "zh": "浏览器不支持 Canvas，无法解析 GIF",
+    "en": "Canvas is not supported in this browser",
+    "pt": "Canvas is not supported in this browser"
+  },
+  {
+    "id": 533,
+    "zh": "GIF 解析成功但未检测到有效颜色数据",
+    "en": "GIF parsed but no valid color data was detected",
+    "pt": "GIF parsed but no valid color data was detected"
+  },
+  {
+    "id": 534,
+    "zh": "GIF 中未找到有效帧",
+    "en": "No valid frames found in GIF",
+    "pt": "No valid frames found in GIF"
+  },
+  {
+    "id": 535,
+    "zh": "当前键盘布局无可用按键",
+    "en": "No available keys in the current keyboard layout",
+    "pt": "No available keys in the current keyboard layout"
+  },
+  {
+    "id": 536,
+    "zh": "请选择 GIF 格式的文件",
+    "en": "Please select a GIF file",
+    "pt": "Please select a GIF file"
+  },
+  {
+    "id": 537,
+    "zh": "读取文件失败，请重试",
+    "en": "Failed to read file. Please try again",
+    "pt": "Failed to read file. Please try again"
+  },
+  {
+    "id": 538,
+    "zh": "GIF 文件大小不能超过 10MB",
+    "en": "GIF file size cannot exceed 10MB",
+    "pt": "GIF file size cannot exceed 10MB"
+  },
+  {
+    "id": 539,
+    "zh": "GIF 帧数过多（{count} 帧），最多支持 {max} 帧",
+    "en": "Too many GIF frames ({count}). Maximum supported: {max}",
+    "pt": "Too many GIF frames ({count}). Maximum supported: {max}"
+  },
+  {
+    "id": 540,
+    "zh": "导入 GIF（最大 10MB）",
+    "en": "Import GIF (max 10MB)",
+    "pt": "Import GIF (max 10MB)"
+  },
+  {
+    "id": 541,
+    "zh": "GIF 解析失败，请检查文件后重试",
+    "en": "Failed to parse GIF. Please check the file and try again",
+    "pt": "Failed to parse GIF. Please check the file and try again"
+  },
+  {
+    "id": 542,
+    "zh": "GIF 导入成功，共 {count} 帧",
+    "en": "GIF imported successfully, {count} frames",
+    "pt": "GIF imported successfully, {count} frames"
+  },
+  {
+    "id": 543,
+    "zh": "正在解析 GIF...",
+    "en": "Parsing GIF...",
+    "pt": "Parsing GIF..."
+  },
+  {
+    "id": 544,
+    "zh": "历史记录",
+    "en": "History",
+    "pt": "History"
+  },
+  {
+    "id": 545,
+    "zh": "加载",
+    "en": "Load",
+    "pt": "Load"
+  },
+  {
+    "id": 546,
+    "zh": "暂无历史记录，保存后自动记录",
+    "en": "No history yet. It is recorded automatically after saving",
+    "pt": "No history yet. It is recorded automatically after saving"
+  },
+  {
+    "id": 547,
+    "zh": "记录",
+    "en": "Record",
+    "pt": "Record"
+  },
+  {
+    "id": 548,
+    "zh": "保存并关闭",
+    "en": "Save and Close",
+    "pt": "Save and Close"
+  },
+  {
+    "id": 549,
+    "zh": "层级已调整",
+    "en": "Layer Adjusted",
+    "pt": "Camada ajustada"
+  },
+  {
+    "id": 550,
+    "zh": "中心",
+    "en": "Center",
+    "pt": "Center"
+  },
+  {
+    "id": 551,
+    "zh": "渐变",
+    "en": "Gradient",
+    "pt": "Gradient"
+  },
+  {
+    "id": 552,
+    "zh": "快速选择",
+    "en": "Quick Pick",
+    "pt": "Quick Pick"
+  },
+  {
+    "id": 553,
+    "zh": "纯色",
+    "en": "Solid",
+    "pt": "Solid"
+  },
+  {
+    "id": 554,
+    "zh": "起始色",
+    "en": "Start Color",
+    "pt": "Start Color"
+  },
+  {
+    "id": 555,
+    "zh": "线性渐变",
+    "en": "Linear Gradient",
+    "pt": "Gradiente linear"
+  },
+  {
+    "id": 556,
+    "zh": "下移",
+    "en": "Move Down",
+    "pt": "Mover para baixo"
+  },
+  {
+    "id": 557,
+    "zh": "置底",
+    "en": "Move to Bottom",
+    "pt": "Mover para baixo"
+  },
+  {
+    "id": 558,
+    "zh": "置顶",
+    "en": "Move to Top",
+    "pt": "Mover para o topo"
+  },
+  {
+    "id": 559,
+    "zh": "上移",
+    "en": "Move Up",
+    "pt": "Mover para cima"
+  },
+  {
+    "id": 560,
+    "zh": "已置底",
+    "en": "Moved to Bottom",
+    "pt": "Movido para baixo"
+  },
+  {
+    "id": 561,
+    "zh": "已置顶",
+    "en": "Moved to Top",
+    "pt": "Movido para o topo"
+  },
+  {
+    "id": 562,
+    "zh": "能量柱",
+    "en": "Bars",
+    "pt": "Barras"
+  },
+  {
+    "id": 563,
+    "zh": "中心扩散",
+    "en": "Circles",
+    "pt": "Círculos"
+  },
+  {
+    "id": 564,
+    "zh": "色彩浪潮",
+    "en": "Color Wave",
+    "pt": "Onda de cor"
+  },
+  {
+    "id": 565,
+    "zh": "渐变流动",
+    "en": "Gradient Flow",
+    "pt": "Fluxo de gradiente"
+  },
+  {
+    "id": 566,
+    "zh": "线性律动",
+    "en": "Linear Rhythm",
+    "pt": "Ritmo Linear"
+  },
+  {
+    "id": 567,
+    "zh": "粒子爆炸",
+    "en": "Particle Explosion",
+    "pt": "Explosão de Partículas"
+  },
+  {
+    "id": 568,
+    "zh": "环形律动",
+    "en": "Ring Rhythm",
+    "pt": "Ritmo Anular"
+  },
+  {
+    "id": 569,
+    "zh": "扫描线",
+    "en": "Scanner Line",
+    "pt": "Linha de Scanner"
+  },
+  {
+    "id": 570,
+    "zh": "星空闪烁",
+    "en": "Starfield Twinkle",
+    "pt": "Piscada de Campo Estelar"
+  },
+  {
+    "id": 571,
+    "zh": "梦幻涟漪",
+    "en": "Dreamy Ripple",
+    "pt": "Onda Sonhante"
+  },
+  {
+    "id": 572,
+    "zh": "律动频谱",
+    "en": "Audio Frequency Spectrum Animation",
+    "pt": "Espectro de Frequência Rítmico"
+  },
+  {
+    "id": 573,
+    "zh": "暂无历史记录",
+    "en": "No History Records",
+    "pt": "Nenhum histórico"
+  },
+  {
+    "id": 574,
+    "zh": "请先复制一个颜色",
+    "en": "Please copy a color first",
+    "pt": "Por favor, copie uma cor primeiro"
+  },
+  {
+    "id": 575,
+    "zh": "在这里可以看到所有已连接的键盘设备。<br/><strong>勾选设备</strong>即可将其加入灯光秀，支持同时控制多个设备。<br/>灰色设备表示固件版本过低，需先升级。",
+    "en": "Here you can see all connected keyboard devices. <br/><strong>Check the devices</strong> to add them to the light show; multiple devices can be controlled simultaneously. <br/>Gray devices indicate that the firmware version is too low and needs to be updated first.",
+    "pt": "Aqui você pode ver todos os teclados conectados. <br/><strong>Marque os dispositivos</strong> para adicioná-los ao show de luzes; vários dispositivos podem ser controlados simultaneamente. <br/>Dispositivos cinzentos indicam que a versão do firmware é muito antiga e precisa ser atualizada primeiro."
+  },
+  {
+    "id": 576,
+    "zh": "选择你的设备",
+    "en": "Select your device",
+    "pt": "Selecione seu dispositivo"
+  },
+  {
+    "id": 577,
+    "zh": "<strong>灯效</strong>：直接控制键盘每个按键的颜色变化，如呼吸、彩虹、频谱映射等。最多可叠加 10 个灯效。<br/><br/><strong>动画</strong>：显示在键盘周围的视觉元素，如频谱柱、粒子、波浪等。可以拖动调整位置。<br/><br/>灯效和动画可以自由组合，打造专属的灯光秀效果！",
+    "en": "<strong>Light Effects</strong>：Directly control the color transitions of each keyboard key, such as breathing, rainbow, spectrum mapping, etc. Up to 10 light effects can be overlaid.<br/><br/><strong>Animations</strong>：Visual elements displayed around the keyboard, such as spectrum columns, particles, waves, etc. You can drag to adjust their positions.<br/><br/>Light effects and animations can be freely combined to create a unique light show!",
+    "pt": "<strong>Efeitos de Luz</strong>：Controle direto das transições de cor de cada tecla do teclado, como respiração, arco-íris, mapeamento espectral e etc. Até 10 efeitos de luz podem ser sobrepostos.<br/><br/><strong>Animações</strong>：Elementos visuais exibidos ao redor do teclado, como colunas espectrais, partículas, ondas e etc. Você pode arrastar para ajustar a posição.<br/><br/>Efeitos de luz e animações podem ser combinados livremente para criar um show de luz exclusivo!"
+  },
+  {
+    "id": 578,
+    "zh": "灯效与动画",
+    "en": "Light Effects & Animations",
+    "pt": "Efeitos de luz e animações"
+  },
+  {
+    "id": 579,
+    "zh": "场景预设是一套完整的灯光秀方案，包含动画 + 灯效的组合。<br/><strong>内置 6 个精选预设：</strong><br/>• 赛博脉冲 — 赛博朋克风格，适合竞技游戏<br/>• 火焰风暴 — 火焰组合，适合激烈对战<br/>• 矩阵代码 — 经典矩阵雨，编程科技感<br/>• 雷霆万钧 — 闪电灯效，高能视觉冲击<br/>• 频谱派对 — 低中高频分色，派对氛围<br/>• 心跳节拍 — 跟着鼓点闪烁<br/><br/>点击任意预设即可一键应用，也可以保存自己的自定义预设。",
+    "en": "Scene presets are complete light show packages that combine animations and light effects.\n<strong>6 built-in selected presets:</strong>\n• Cyber Pulse — Cyberpunk style, suitable for competitive games\n• Fire Storm — Fire combination, suitable for intense combat\n• Matrix Code — Classic matrix rain, programming tech vibe\n• Thunderbolt — Lightning effects, high-energy visual impact\n• Spectrum Party — Low, mid, high frequency color separation, party atmosphere\n• Heartbeat Rhythm — Blinking to the drumbeat\n\nClick any preset to apply with one click, or save your own custom presets.",
+    "pt": "Presets de cena são pacotes completos de shows de luz que combinam animações e efeitos de luz.\n<strong>6 presets selecionados internos:</strong>\n• Cyber Pulse — Estilo cyberpunk, adequado para jogos competitivos\n• Fire Storm — Combinação de fogo, adequada para combate intenso\n• Código Matrix — Chuva de Matrix clássica, vibe tech de programação\n• Trovão — Efeitos de relâmpago, impacto visual de alta energia\n• Festa Espectral — Separação de cores por frequências baixas, médias e altas, atmosfera de festa\n• Ritmo do Coração — Piscando ao ritmo dos tambores\n\nClique em qualquer preset para aplicar com um clique ou salve seus próprios presets personalizados."
+  },
+  {
+    "id": 580,
+    "zh": "一键应用场景预设",
+    "en": "Apply Scenario Preset with One Click",
+    "pt": "Aplicar Preset de Cenário com Um Clique"
+  },
+  {
+    "id": 581,
+    "zh": "跳过引导",
+    "en": "Skip Onboarding",
+    "pt": "Pular a introdução"
+  },
+  {
+    "id": 582,
+    "zh": "灯光秀可以让你的键盘随着音乐节奏变换灯光效果。<br/>接下来将带你快速了解核心功能，只需几步即可上手。",
+    "en": "The light show function allows your keyboard to change lighting effects in sync with the music rhythm.<br/>Next, we will give you a quick overview of the core functions, and you can get started in just a few steps.",
+    "pt": "A função de show de luzes permite que seu teclado mude de efeitos de iluminação no ritmo da música.<br/>Em seguida, daremos uma rápida visão das funções principais, e você pode começar a usar em apenas alguns passos."
+  },
+  {
+    "id": 583,
+    "zh": "欢迎使用灯光秀",
+    "en": "Welcome to Light Show",
+    "pt": "Bem-vindo ao Light Show"
+  },
+  {
+    "id": 584,
+    "zh": "拖拽",
+    "en": "Drag",
+    "pt": "Drag"
+  },
+  {
+    "id": 585,
+    "zh": "请在顶部工具栏开启灯光秀开关",
+    "en": "Please turn on the light show switch in the top toolbar",
+    "pt": "Please turn on the light show switch in the top toolbar"
+  },
+  {
+    "id": 586,
+    "zh": "灯光秀已关闭",
+    "en": "Light show is off",
+    "pt": "Light show is off"
+  },
+  {
+    "id": 587,
+    "zh": "滚轮",
+    "en": "Wheel",
+    "pt": "Wheel"
+  },
+  {
+    "id": 588,
+    "zh": "平移",
+    "en": "Pan",
+    "pt": "Pan"
+  },
+  {
+    "id": 589,
+    "zh": "重置缩放",
+    "en": "Reset zoom",
+    "pt": "Reset zoom"
+  },
+  {
+    "id": 590,
+    "zh": "保存失败了. {reason}",
+    "en": "Save failed. {reason}",
+    "pt": "Save failed. {reason}"
+  },
+  {
+    "id": 591,
+    "zh": "左右移动",
+    "en": "Scroll horizontally",
+    "pt": "Scroll horizontally"
+  },
+  {
+    "id": 592,
+    "zh": "上下移动",
+    "en": "Scroll vertically",
+    "pt": "Scroll vertically"
+  },
+  {
+    "id": 593,
+    "zh": "缩放",
+    "en": "Zoom",
+    "pt": "Zoom"
+  },
+  {
+    "id": 594,
+    "zh": "粘贴颜色",
+    "en": "Paste Color",
+    "pt": "Colar Cor"
+  },
+  {
+    "id": 595,
+    "zh": "已应用「{name}」",
+    "en": "Applied \"{name}\"",
+    "pt": "Applied \"{name}\""
+  },
+  {
+    "id": 596,
+    "zh": "自定义预设数量已达上限（{count}个），请删除不需要的预设后再保存",
+    "en": "Custom preset limit reached ({count}). Delete unused presets before saving",
+    "pt": "Custom preset limit reached ({count}). Delete unused presets before saving"
+  },
+  {
+    "id": 597,
+    "zh": "我的预设",
+    "en": "My Presets",
+    "pt": "My Presets"
+  },
+  {
+    "id": 598,
+    "zh": "预设「{name}」已覆盖保存",
+    "en": "Preset \"{name}\" overwritten and saved",
+    "pt": "Preset \"{name}\" overwritten and saved"
+  },
+  {
+    "id": 599,
+    "zh": "简单描述这个预设",
+    "en": "Briefly describe this preset",
+    "pt": "Briefly describe this preset"
+  },
+  {
+    "id": 600,
+    "zh": "预设名称",
+    "en": "Preset Name",
+    "pt": "Preset Name"
+  },
+  {
+    "id": 601,
+    "zh": "输入预设名称",
+    "en": "Enter preset name",
+    "pt": "Enter preset name"
+  },
+  {
+    "id": 602,
+    "zh": "保存为预设",
+    "en": "Save as Preset",
+    "pt": "Save as Preset"
+  },
+  {
+    "id": 603,
+    "zh": "请先选择键盘设备",
+    "en": "Please select a keyboard device first",
+    "pt": "Please select a keyboard device first"
+  },
+  {
+    "id": 604,
+    "zh": "请先在「设备」中选择键盘",
+    "en": "Please select a keyboard in \"Devices\" first",
+    "pt": "Please select a keyboard in \"Devices\" first"
+  },
+  {
+    "id": 605,
+    "zh": "分享失败",
+    "en": "Share failed",
+    "pt": "Share failed"
+  },
+  {
+    "id": 606,
+    "zh": "预设颜色",
+    "en": "Preset Colors",
+    "pt": "Cores pré-configuradas"
+  },
+  {
+    "id": 607,
+    "zh": "预览",
+    "en": "Preview",
+    "pt": "Pré-visualização"
+  },
+  {
+    "id": 608,
+    "zh": "能量柱数量",
+    "en": "Energy Bar Count",
+    "pt": "Quantidade de barras de energia"
+  },
+  {
+    "id": 609,
+    "zh": "列数",
+    "en": "Number of Columns",
+    "pt": "Número de colunas"
+  },
+  {
+    "id": 610,
+    "zh": "密度",
+    "en": "Density",
+    "pt": "Densidade"
+  },
+  {
+    "id": 611,
+    "zh": "频道数量",
+    "en": "Channel Count",
+    "pt": "Número de Canais"
+  },
+  {
+    "id": 612,
+    "zh": "双频谱",
+    "en": "Double Frequency",
+    "pt": "Dobra Frequência"
+  },
+  {
+    "id": 613,
+    "zh": "单频谱",
+    "en": "Single Frequency",
+    "pt": "Espectro Único"
+  },
+  {
+    "id": 614,
+    "zh": "平滑曲线",
+    "en": "Smooth Curve",
+    "pt": "Curva Suave"
+  },
+  {
+    "id": 615,
+    "zh": "频道显示宽度",
+    "en": "Channel Display Width",
+    "pt": "Largura de exibição do canal"
+  },
+  {
+    "id": 616,
+    "zh": "间距",
+    "en": "Gap",
+    "pt": "Espaçamento"
+  },
+  {
+    "id": 617,
+    "zh": "网格大小",
+    "en": "Grid Size",
+    "pt": "Tamanho da Grade"
+  },
+  {
+    "id": 618,
+    "zh": "横向",
+    "en": "Horizontal",
+    "pt": "Horizontal"
+  },
+  {
+    "id": 619,
+    "zh": "色相范围",
+    "en": "Hue Range",
+    "pt": "Intervalo de Matiz"
+  },
+  {
+    "id": 620,
+    "zh": "粒子数量",
+    "en": "Particle Count",
+    "pt": "Contagem de Partículas"
+  },
+  {
+    "id": 621,
+    "zh": "倍率",
+    "en": "Rate",
+    "pt": "Taxa"
+  },
+  {
+    "id": 622,
+    "zh": "圆环数量",
+    "en": "Ring Count",
+    "pt": "Número de Anéis"
+  },
+  {
+    "id": 623,
+    "zh": "行数",
+    "en": "Rows",
+    "pt": "Linhas"
+  },
+  {
+    "id": 624,
+    "zh": "扫描方向",
+    "en": "Scan Direction",
+    "pt": "Direção de Varredura"
+  },
+  {
+    "id": 625,
+    "zh": "拖尾长度",
+    "en": "Tail Length",
+    "pt": "Comprimento da cauda"
+  },
+  {
+    "id": 626,
+    "zh": "触发阈值",
+    "en": "Trigger Threshold",
+    "pt": "Limiar de gatilho"
+  },
+  {
+    "id": 627,
+    "zh": "纵向",
+    "en": "Vertical",
+    "pt": "Vertical"
+  },
+  {
+    "id": 628,
+    "zh": "波长",
+    "en": "Wave Length",
+    "pt": "Comprimento de onda"
+  },
+  {
+    "id": 629,
+    "zh": "粗细",
+    "en": "Weight",
+    "pt": "Espessura"
+  },
+  {
+    "id": 630,
+    "zh": "径向渐变",
+    "en": "Radial Gradient",
+    "pt": "Gradiente radial"
+  },
+  {
+    "id": 631,
+    "zh": "纯色",
+    "en": "Solid Colors",
+    "pt": "Cores sólidas"
+  },
+  {
+    "id": 632,
+    "zh": "氛围",
+    "en": "Ambience",
+    "pt": "Ambience"
+  },
+  {
+    "id": 633,
+    "zh": "电竞",
+    "en": "Esports",
+    "pt": "Esports"
+  },
+  {
+    "id": 634,
+    "zh": "派对",
+    "en": "Party",
+    "pt": "Party"
+  },
+  {
+    "id": 635,
+    "zh": "放松",
+    "en": "Relax",
+    "pt": "Relax"
+  },
+  {
+    "id": 636,
+    "zh": "节奏",
+    "en": "Rhythm",
+    "pt": "Rhythm"
+  },
+  {
+    "id": 637,
+    "zh": "科技",
+    "en": "Tech",
+    "pt": "Tech"
+  },
+  {
+    "id": 638,
+    "zh": "工作",
+    "en": "Work",
+    "pt": "Work"
+  },
+  {
+    "id": 639,
+    "zh": "(需固件 ≥{version})",
+    "en": "(Firmware >= {version} required)",
+    "pt": "(Firmware >= {version} required)"
+  },
+  {
+    "id": 640,
+    "zh": "30 FPS，流畅且省电，推荐日常使用",
+    "en": "30 FPS, smooth and power-efficient, recommended for daily use",
+    "pt": "30 FPS, smooth and power-efficient, recommended for daily use"
+  },
+  {
+    "id": 641,
+    "zh": "15 FPS，低功耗，适合静态灯效",
+    "en": "15 FPS, low power, suitable for static effects",
+    "pt": "15 FPS, low power, suitable for static effects"
+  },
+  {
+    "id": 642,
+    "zh": "60 FPS，最顺滑，适合音乐律动",
+    "en": "60 FPS, smoothest, best for music rhythm",
+    "pt": "60 FPS, smoothest, best for music rhythm"
+  },
+  {
+    "id": 643,
+    "zh": "刷新率决定灯光更新速度",
+    "en": "Refresh rate controls lighting update speed",
+    "pt": "Refresh rate controls lighting update speed"
+  },
+  {
+    "id": 644,
+    "zh": "定位设备",
+    "en": "Locate device",
+    "pt": "Locate device"
+  },
+  {
+    "id": 645,
+    "zh": "新建预设",
+    "en": "New Preset",
+    "pt": "New Preset"
+  },
+  {
+    "id": 646,
+    "zh": "暂无可用设备",
+    "en": "No available devices",
+    "pt": "No available devices"
+  },
+  {
+    "id": 647,
+    "zh": "均衡",
+    "en": "Balanced",
+    "pt": "Balanced"
+  },
+  {
+    "id": 648,
+    "zh": "省电",
+    "en": "Eco",
+    "pt": "Eco"
+  },
+  {
+    "id": 649,
+    "zh": "流畅",
+    "en": "Smooth",
+    "pt": "Smooth"
+  },
+  {
+    "id": 650,
+    "zh": "预设中心",
+    "en": "Preset Center",
+    "pt": "Preset Center"
+  },
+  {
+    "id": 651,
+    "zh": "{count} 个设备",
+    "en": "{count} devices",
+    "pt": "{count} devices"
+  },
+  {
+    "id": 652,
+    "zh": "按任意绑定",
+    "en": "Press Any Binding",
+    "pt": "Pressione qualquer associação"
+  },
+  {
+    "id": 653,
+    "zh": "ATK HUB客户端",
+    "en": "ATK HUB Client",
+    "pt": "Cliente ATK HUB"
+  },
+  {
+    "id": 654,
+    "zh": "授权设备",
+    "en": "Authorize Device",
+    "pt": "Autorizar dispositivo"
+  },
+  {
+    "id": 655,
+    "zh": "自动校准",
+    "en": "Auto Calibration",
+    "pt": "Autocalibração"
+  },
+  {
+    "id": 656,
+    "zh": "已关闭自动校准",
+    "en": "Auto calibration disabled",
+    "pt": "Autocalibração desativada"
+  },
+  {
+    "id": 657,
+    "zh": "已开启自动校准",
+    "en": "Auto calibration enabled",
+    "pt": "Autocalibração ativada"
+  },
+  {
+    "id": 658,
+    "zh": "开启自动校准功能后会进行实时校准，使用时请勿过度用力，以免影响校准精度。如对校准效果不满意可以清除自动校准信息",
+    "en": "When auto-calibration is enabled, real-time calibration will be performed. Do not exert excessive force during use to avoid affecting calibration accuracy. If you are not satisfied with the calibration result, you can clear the auto-calibration information",
+    "pt": "Quando a função de autocalibração é ativada, a calibração em tempo real é executada. Não exerça força excessiva durante o uso para evitar afetar a precisão da calibração. Se você não estiver satisfeito com o resultado da calibração, poderá limpar as informações de autocalibração"
+  },
+  {
+    "id": 659,
+    "zh": "未注册的手机号验证后自动创建ATK账户",
+    "en": "Unregistered phone number automatically creates an ATK account after verification",
+    "pt": "Um número de telefone não registrado cria automaticamente uma conta ATK após a verificação"
+  },
+  {
+    "id": 660,
+    "zh": "轴体校准",
+    "en": "Axial Alignment",
+    "pt": "Alinhamento axial"
+  },
+  {
+    "id": 661,
+    "zh": "轴体选择",
+    "en": "Axis Selection",
+    "pt": "Seleção de eixo"
+  },
+  {
+    "id": 662,
+    "zh": "轴体版本",
+    "en": "Axis Versions",
+    "pt": "Versões de eixo"
+  },
+  {
+    "id": 663,
+    "zh": "返回",
+    "en": "Back",
+    "pt": "Voltar"
+  },
+  {
+    "id": 664,
+    "zh": "背光灯",
+    "en": "Back Lamp",
+    "pt": "Luz de fundo"
+  },
+  {
+    "id": 665,
+    "zh": "鼠标基本按键",
+    "en": "Basic Mouse Button",
+    "pt": "Botão de mouse básico"
+  },
+  {
+    "id": 666,
+    "zh": "BCC校验失败",
+    "en": "BCC Check Failed",
+    "pt": "Verificação BCC falhou"
+  },
+  {
+    "id": 667,
+    "zh": "行为模式",
+    "en": "Behavioral Patterns",
+    "pt": "Padrões de Comportamento"
+  },
+  {
+    "id": 668,
+    "zh": "未检测到 Boot 模式设备，请确保设备已进入升级模式",
+    "en": "Boot Mode Device Not Detected, please ensure the device is in update mode",
+    "pt": "Dispositivo em Modo Boot não detectado, verifique se o dispositivo está no modo de atualização"
+  },
+  {
+    "id": 669,
+    "zh": "未找到设备，请确保设备已正确连接",
+    "en": "Device Not Found, please ensure the device is properly connected",
+    "pt": "Dispositivo não encontrado, verifique se o dispositivo está conectado corretamente"
+  },
+  {
+    "id": 670,
+    "zh": "您的设备可能因固件升级中断导致无法正常使用，需要重新刷入固件以恢复设备功能。",
+    "en": "Your device may not function normally due to an interrupted firmware update; you need to re-flash the firmware to restore functionality",
+    "pt": "Seu dispositivo pode não funcionar corretamente devido a uma atualização de firmware interrompida; você precisa reflashear o firmware para restaurar as funções do dispositivo"
+  },
+  {
+    "id": 671,
+    "zh": "检测到的设备",
+    "en": "Detected Device",
+    "pt": "Dispositivo Detectado"
+  },
+  {
+    "id": 672,
+    "zh": "获取固件",
+    "en": "Get Firmware",
+    "pt": "Obter Firmware"
+  },
+  {
+    "id": 673,
+    "zh": "稍后处理",
+    "en": "Later",
+    "pt": "Tratar Mais Tarde"
+  },
+  {
+    "id": 674,
+    "zh": "匹配设备",
+    "en": "Matched Device",
+    "pt": "Dispositivo Correspondente"
+  },
+  {
+    "id": 675,
+    "zh": "一键恢复",
+    "en": "One-Click Recovery",
+    "pt": "Recuperação em 1 Clique"
+  },
+  {
+    "id": 676,
+    "zh": "设备恢复成功",
+    "en": "Device Recovery Successful",
+    "pt": "Dispositivo Recuperado com Sucesso"
+  },
+  {
+    "id": 677,
+    "zh": "请选择您的设备型号",
+    "en": "Please select your device model",
+    "pt": "Selecione o modelo do seu dispositivo"
+  },
+  {
+    "id": 678,
+    "zh": "检测到异常设备",
+    "en": "Abnormal Device Detected",
+    "pt": "Dispositivo Anormal Detectado"
+  },
+  {
+    "id": 679,
+    "zh": "由于兼容性问题,请使用Chrome或Edge浏览器",
+    "en": "Due to compatibility issues, please use Chrome or Edge browsers",
+    "pt": "Devido a problemas de compatibilidade, use os navegadores Chrome ou Edge"
+  },
+  {
+    "id": 680,
+    "zh": "请更换浏览器",
+    "en": "Please Switch Browser",
+    "pt": "Altere o Navegador"
+  },
+  {
+    "id": 681,
+    "zh": "愿意接受技术团队联系",
+    "en": "Willing to accept contact from the technical team",
+    "pt": "Disposto a aceitar contato da equipe técnica"
+  },
+  {
+    "id": 682,
+    "zh": "手动输入",
+    "en": "Manual Input",
+    "pt": "Entrada Manual"
+  },
+  {
+    "id": 683,
+    "zh": "提交反馈",
+    "en": "Submit Feedback",
+    "pt": "Enviar Feedback"
+  },
+  {
+    "id": 684,
+    "zh": "连接方式",
+    "en": "Connection Type",
+    "pt": "Tipo de Conexão"
+  },
+  {
+    "id": 685,
+    "zh": "联系方式",
+    "en": "Contact Information",
+    "pt": "Informações de Contato"
+  },
+  {
+    "id": 686,
+    "zh": "请至少填写一种联系方式，方便官方与您取得联系",
+    "en": "Please fill in at least one contact method for the official support to reach you",
+    "pt": "Por favor, preencha pelo menos um meio de contato para que o suporte oficial possa entrar em contato"
+  },
+  {
+    "id": 687,
+    "zh": "问题描述",
+    "en": "Problem Description",
+    "pt": "Descrição do Problema"
+  },
+  {
+    "id": 688,
+    "zh": "提交BUG",
+    "en": "Submit Bug",
+    "pt": "Relatar Bug"
+  },
+  {
+    "id": 689,
+    "zh": "驱动版本",
+    "en": "Driver Version",
+    "pt": "Versão do Driver"
+  },
+  {
+    "id": 690,
+    "zh": "期望效果",
+    "en": "Expected Outcome",
+    "pt": "Resultado Esperado"
+  },
+  {
+    "id": 691,
+    "zh": "问题截图",
+    "en": "Problem Screenshots",
+    "pt": "Capturas de Tela do Problema"
+  },
+  {
+    "id": 692,
+    "zh": "请输入",
+    "en": "Please input",
+    "pt": "Por favor, insira"
+  },
+  {
+    "id": 693,
+    "zh": "键盘接收器版本",
+    "en": "Keyboard Receiver Version",
+    "pt": "Versão do Receptor do Teclado"
+  },
+  {
+    "id": 694,
+    "zh": "去登录",
+    "en": "Go to Login",
+    "pt": "Fazer Login"
+  },
+  {
+    "id": 695,
+    "zh": "登录后才能提交反馈，是否立即登录？",
+    "en": "Login is required to submit feedback. Log in now?",
+    "pt": "Login é necessário para enviar feedback. Fazer login agora?"
+  },
+  {
+    "id": 696,
+    "zh": "需要登录",
+    "en": "Login Required",
+    "pt": "Login Obrigatório"
+  },
+  {
+    "id": 697,
+    "zh": "问题截图和问题视频至少上传一项",
+    "en": "Please upload either a screenshot or a video of the problem",
+    "pt": "Por favor, envie um screenshot OU um vídeo do problema"
+  },
+  {
+    "id": 698,
+    "zh": "鼠标固件版本",
+    "en": "Mouse Firmware Version",
+    "pt": "Versão do Firmware do Mouse"
+  },
+  {
+    "id": 699,
+    "zh": "操作系统",
+    "en": "Operating System",
+    "pt": "Sistema Operacional"
+  },
+  {
+    "id": 700,
+    "zh": "请选择",
+    "en": "Please select",
+    "pt": "Por favor, selecione"
+  },
+  {
+    "id": 701,
+    "zh": "请详细描述遇到的问题，包括问题现象、问题发生频率、问题出现的环境等",
+    "en": "Please describe the problem in detail",
+    "pt": "Descreva o problema em detalhes"
+  },
+  {
+    "id": 702,
+    "zh": "请输入您的驱动版本，可在驱动设置页面看到",
+    "en": "Please enter your driver version",
+    "pt": "Por favor, insira a versão do driver"
+  },
+  {
+    "id": 703,
+    "zh": "请描述期望的效果和体验，包括功能实现方式、功能实现效果等",
+    "en": "Please describe the expected effect and experience, including the function implementation method and effect",
+    "pt": "Descreva o efeito e a experiência esperados, incluindo o método de implementação da função e o efeito da função"
+  },
+  {
+    "id": 704,
+    "zh": "请输入键盘固件版本",
+    "en": "Please enter keyboard firmware version",
+    "pt": "Por favor, insira a versão do firmware do teclado"
+  },
+  {
+    "id": 705,
+    "zh": "请输入鼠标固件版本",
+    "en": "Please enter mouse firmware version",
+    "pt": "Por favor, insira a versão do firmware do mouse"
+  },
+  {
+    "id": 706,
+    "zh": "请选择操作系统",
+    "en": "Please select operating system",
+    "pt": "Por favor, selecione o sistema operacional"
+  },
+  {
+    "id": 707,
+    "zh": "请输入电话号码",
+    "en": "Please enter phone number",
+    "pt": "Por favor, insira o número de telefone"
+  },
+  {
+    "id": 708,
+    "zh": "请选择产品型号",
+    "en": "Please select product model",
+    "pt": "Por favor, selecione o modelo do produto"
+  },
+  {
+    "id": 709,
+    "zh": "请输入产品型号",
+    "en": "Please enter product model",
+    "pt": "Por favor, insira o modelo do produto"
+  },
+  {
+    "id": 710,
+    "zh": "请输入接收器版本",
+    "en": "Please enter receiver version",
+    "pt": "Por favor, insira a versão do receptor"
+  },
+  {
+    "id": 711,
+    "zh": "请描述如何重现这个问题，包括重现步骤、重现环境等",
+    "en": "Please describe how to reproduce this issue, including reproduction steps and environment",
+    "pt": "Descreva como reproduzir este problema, incluindo os passos de reprodução e o ambiente"
+  },
+  {
+    "id": 712,
+    "zh": "请输入反馈标题",
+    "en": "Please enter feedback title",
+    "pt": "Por favor, insira o título do feedback"
+  },
+  {
+    "id": 713,
+    "zh": "请输入微信号",
+    "en": "Please enter WeChat ID",
+    "pt": "Por favor, insira seu WeChat"
+  },
+  {
+    "id": 714,
+    "zh": "电话号码",
+    "en": "Phone Number",
+    "pt": "Número de telefone"
+  },
+  {
+    "id": 715,
+    "zh": "产品型号",
+    "en": "Product Model",
+    "pt": "Modelo do produto"
+  },
+  {
+    "id": 716,
+    "zh": "产品类型",
+    "en": "Product Type",
+    "pt": "Tipo de produto"
+  },
+  {
+    "id": 717,
+    "zh": "接收器版本",
+    "en": "Receiver Version",
+    "pt": "Versão do receptor"
+  },
+  {
+    "id": 718,
+    "zh": "重现步骤",
+    "en": "Reproduce Steps",
+    "pt": "Passos de reprodução"
+  },
+  {
+    "id": 719,
+    "zh": "软件版本",
+    "en": "Software Version",
+    "pt": "Versão do software"
+  },
+  {
+    "id": 720,
+    "zh": "提交失败，请稍后重试",
+    "en": "Submission failed, please try again later",
+    "pt": "Falha ao enviar, por favor tente novamente mais tarde"
+  },
+  {
+    "id": 721,
+    "zh": "点击上传图片",
+    "en": "Click to upload image",
+    "pt": "Clique para enviar imagem"
+  },
+  {
+    "id": 722,
+    "zh": "点击上传视频",
+    "en": "Click to upload video",
+    "pt": "Clique para enviar vídeo"
+  },
+  {
+    "id": 723,
+    "zh": "反馈成功",
+    "en": "Feedback submitted",
+    "pt": "Feedback enviado"
+  },
+  {
+    "id": 724,
+    "zh": "问题视频",
+    "en": "Issue video",
+    "pt": "Vídeo do problema"
+  },
+  {
+    "id": 725,
+    "zh": "微信",
+    "en": "WeChat",
+    "pt": "WeChat"
+  },
+  {
+    "id": 726,
+    "zh": "按键1始终优先于按键2",
+    "en": "Button 1 always prioritizes over Button 2",
+    "pt": "Botão 1 sempre prioriza sobre Botão 2"
+  },
+  {
+    "id": 727,
+    "zh": "按键2始终优先于按键1",
+    "en": "Button 2 always prioritizes over Button 1",
+    "pt": "Botão 2 sempre prioriza sobre Botão 1"
+  },
+  {
+    "id": 728,
+    "zh": "按键冲突/误触",
+    "en": "Button conflict/errant press",
+    "pt": "Conflito de botões/pressiona errada"
+  },
+  {
+    "id": 729,
+    "zh": "校准",
+    "en": "Calibration",
+    "pt": "Calibração"
+  },
+  {
+    "id": 730,
+    "zh": "校准颜色标识",
+    "en": "Calibration Color Legend",
+    "pt": "Legenda de Cores da Calibração"
+  },
+  {
+    "id": 731,
+    "zh": "请逐个按压键盘按键，完全按到底并保持触底状态（可上下左右稍微晃动）待按键变绿后松开",
+    "en": "Please press each keyboard key one by one, fully press to the bottom (can slightly sway up, down, left and right) and release when the key turns green",
+    "pt": "Por favor, pressione cada tecla do teclado uma por uma, completamente até o fundo (pode balançar levemente para cima, baixo, esquerda e direita) e solte quando a tecla ficar verde"
+  },
+  {
+    "id": 732,
+    "zh": "每个按键建议重复2-3次，请勿过度用力，以免影响校准准确性",
+    "en": "Each key is recommended to be repeated 2-3 times, do not use excessive force, to avoid affecting calibration accuracy",
+    "pt": "Cada tecla é recomendada a ser repetida 2-3 vezes, não use força excessiva para evitar afetar a precisão da calibração"
+  },
+  {
+    "id": 733,
+    "zh": "取消",
+    "en": "Cancel",
+    "pt": "Cancelar"
+  },
+  {
+    "id": 734,
+    "zh": "小写"
+  },
+  {
+    "id": 735,
+    "zh": "大写"
+  },
+  {
+    "id": 736,
+    "zh": "冠军预设",
+    "en": "Champion Preset",
+    "pt": "Prédefinição de Campeão"
+  },
+  {
+    "id": 737,
+    "zh": "高级键设置",
+    "en": "Advanced Key Settings",
+    "pt": "Configurações avançadas de tecla"
+  },
+  {
+    "id": 738,
+    "zh": "改键",
+    "en": "Change Key",
+    "pt": "Alterar tecla"
+  },
+  {
+    "id": 739,
+    "zh": "按任意键进行绑定，且Shift、Ctrl、Alt、Win键无法绑定组合键。",
+    "en": "Press any key to bind. Shift, Ctrl, Alt, and Win keys cannot be bound as combination keys",
+    "pt": "Pressione qualquer tecla para associar. As teclas Shift, Ctrl, Alt e Win não podem ser associadas a combinações"
+  },
+  {
+    "id": 740,
+    "zh": "当前已达到DKS设置上限",
+    "en": "DKS settings limit has been reached",
+    "pt": "Limite de configurações DKS atingido"
+  },
+  {
+    "id": 741,
+    "zh": "设置DKS失败",
+    "en": "Failed to set DKS",
+    "pt": "Falha ao configurar DKS"
+  },
+  {
+    "id": 742,
+    "zh": "改键类型",
+    "en": "Key Change Menu Type",
+    "pt": "Tipo de menu de alteração de tecla"
+  },
+  {
+    "id": 743,
+    "zh": "快捷指令功能",
+    "en": "Quick Command Function",
+    "pt": "Função de comando rápido"
+  },
+  {
+    "id": 744,
+    "zh": "当前已达到MT设置上限",
+    "en": "MT settings limit has been reached",
+    "pt": "Limite de configurações MT atingido"
+  },
+  {
+    "id": 745,
+    "zh": "单击和长按分别对应不同的按键。\n长按所对应的按键也可以是切层，这可以极大地扩展键盘的可能性。",
+    "en": "Click and long press correspond to different keys. Long press can also switch layers, greatly expanding keyboard possibilities",
+    "pt": "Clique e pressão longa correspondem a teclas diferentes. A pressão longa também pode alternar camadas, expandindo muito as possibilidades do teclado"
+  },
+  {
+    "id": 746,
+    "zh": "由于判断是否为单击需要时间，触发单击按键会比正常按键慢。给此按键开启快速\n触发，并降低重置距离会改善，但是仍不如正常按键。",
+    "en": "Since it takes time to judge a click, the click key triggers slower than normal. Enabling quick trigger and reducing reset distance improves this, but it still isn't as fast as a normal key",
+    "pt": "Como demora para identificar um clique, a tecla de clique é mais lenta que uma tecla normal. Habilitar o acionamento rápido e reduzir a distância de reset melhora isso, mas ainda não é tão rápido quanto uma tecla normal"
+  },
+  {
+    "id": 747,
+    "zh": "单击：{value}",
+    "en": "Click: {value}",
+    "pt": "Clique: {value}"
+  },
+  {
+    "id": 748,
+    "zh": "键磁轴高级键，可以将一个按键更改为，按压为一种按键，单击为另一种按键",
+    "en": "Key magnetic axis advanced key, can change a key to, press for one key, click for another key",
+    "pt": "Tecla avançada de eixo magnético, pode alterar uma tecla para, pressionar para uma tecla, clicar para outra tecla"
+  },
+  {
+    "id": 749,
+    "zh": "设置MT失败",
+    "en": "MT setting failed",
+    "pt": "Falha na configuração MT"
+  },
+  {
+    "id": 750,
+    "zh": "长按：{value}",
+    "en": "Hold Down: {value}",
+    "pt": "Segurar: {value}"
+  },
+  {
+    "id": 751,
+    "zh": "选择任意键进行绑定",
+    "en": "Select any key for binding",
+    "pt": "Selecione qualquer tecla para vinculação"
+  },
+  {
+    "id": 752,
+    "zh": "当前已达到OKS设置上限",
+    "en": "Current OKS setting limit has been reached",
+    "pt": "O limite de configuração OKS atual foi atingido"
+  },
+  {
+    "id": 753,
+    "zh": "OKS会监视2个选定的按键，并在按键抬起时触发绑定的按键",
+    "en": "OKS monitors 2 selected keys and triggers the bound key when the key is released",
+    "pt": "OKS monitora 2 teclas selecionadas e aciona a tecla vinculada quando a tecla é liberada"
+  },
+  {
+    "id": 754,
+    "zh": "设置OKS失败",
+    "en": "OKS setting failed",
+    "pt": "Falha na configuração OKS"
+  },
+  {
+    "id": 755,
+    "zh": "设置OKS失败,选定的按键不能相同",
+    "en": "OKS setting failed: selected keys cannot be the same",
+    "pt": "Falha na configuração OKS: as teclas selecionadas não podem ser iguais"
+  },
+  {
+    "id": 756,
+    "zh": "OKS监控2个选定的键,并激活按下的键。例如,当A键与D键绑定时。一旦您释放了D键,A键就会激活，同理释放A键,D键也会激活。",
+    "en": "OKS monitors 2 selected keys and activates the pressed key. For example, when keys A and D are bound. Once you release key D, key A activates, and vice versa.",
+    "pt": "OKS monitora 2 teclas selecionadas e ativa a tecla pressionada. Por exemplo, quando as teclas A e D estão vinculadas. Assim que você liberar a tecla D, a tecla A é ativada e vice-versa."
+  },
+  {
+    "id": 757,
+    "zh": "当前已达到RS设置上限",
+    "en": "Current RS setting limit has been reached",
+    "pt": "O limite de configuração RS atual foi atingido"
+  },
+  {
+    "id": 758,
+    "zh": "RS会监视2个选定的按键，并激活任何进一步按下的按键。",
+    "en": "RS monitors 2 selected keys and activates any further pressed keys",
+    "pt": "RS monitora 2 teclas selecionadas e ativa qualquer outra tecla pressionada"
+  },
+  {
+    "id": 759,
+    "zh": "设置RS失败",
+    "en": "RS setting failed",
+    "pt": "Falha na configuração RS"
+  },
+  {
+    "id": 760,
+    "zh": "设置RS失败,选定的按键不能相同",
+    "en": "RS setting failed: selected keys cannot be the same",
+    "pt": "Falha na configuração RS: as teclas selecionadas não podem ser iguais"
+  },
+  {
+    "id": 761,
+    "zh": "RS监控2个选定的键,并激活按下的键。例如,当A键被按下时,如果D键比A键按得更深,则D键会立即激活。一旦您释放了D键,A键就会激活。",
+    "en": "RS monitors 2 selected keys and activates the pressed key. For example, when key A is pressed, if key D is pressed deeper, key D activates immediately. Once you release key D, key A activates.",
+    "pt": "RS monitora 2 teclas selecionadas e ativa a tecla pressionada. Por exemplo, quando a tecla A é pressionada, se a tecla D for pressionada mais profundamente, a tecla D é ativada imediatamente. Assim que você liberar a tecla D, a tecla A é ativada."
+  },
+  {
+    "id": 762,
+    "zh": "当前已达到SOCD设置上限",
+    "en": "Current SOCD setting limit has been reached",
+    "pt": "O limite de configuração SOCD atual foi atingido"
+  },
+  {
+    "id": 763,
+    "zh": "SOCD会监控2个选定的按键，并根据您选择的设置激活它们。",
+    "en": "SOCD monitors 2 selected keys and activates them based on your chosen settings.",
+    "pt": "O SOCD monitora 2 teclas selecionadas e as ativa com base nas configurações que você escolheu."
+  },
+  {
+    "id": 764,
+    "zh": "设置SOCD失败",
+    "en": "Failed to set SOCD",
+    "pt": "Falha ao configurar SOCD"
+  },
+  {
+    "id": 765,
+    "zh": "请先选择行为模式",
+    "en": "Please select behavior mode first",
+    "pt": "Selecione o modo de comportamento primeiro"
+  },
+  {
+    "id": 766,
+    "zh": "设置SOCD失败,选定的按键不能相同",
+    "en": "Failed to set SOCD, selected keys cannot be the same",
+    "pt": "Falha ao configurar SOCD, as teclas selecionadas não podem ser iguais"
+  },
+  {
+    "id": 767,
+    "zh": "SOCD指的是一种技术，用于处理同时按下对立方向键时的输入。具体来说，当玩家在操作设备时，如果同时按下两个方向键（如上和下，左和右），SOCD 技术会根据设定的规则或算法来决定如何处理这些输入，以避免冲突或错误。",
+    "en": "SOCD refers to a technology that handles inputs when opposing direction keys are pressed simultaneously. Specifically, when a player presses two direction keys at the same time (such as up and down, left and right), SOCD technology processes these inputs according to predefined rules or algorithms to avoid conflicts or errors.",
+    "pt": "SOCD se refere a uma tecnologia que trata de entradas quando teclas de direção opostas são pressionadas simultaneamente. Especificamente, quando um jogador pressiona duas teclas de direção ao mesmo tempo (como cima e baixo, esquerda e direita), a tecnologia SOCD processa essas entradas de acordo com regras ou algoritmos pré-definidos para evitar conflitos ou erros."
+  },
+  {
+    "id": 768,
+    "zh": "SOCD指的是一种技术，用于处理同时按下对立方向键时的输入。具体来说，当玩家在操作设备时，如果同时按下两个方向键（如上和下，左和右），SOCD 技术会根据设定的规则或算法来决定如何处理这些输入，以避免冲突或错误。(暂不支持设定后再改行为模式)",
+    "en": "SOCD is a technology used to handle inputs when opposing direction keys are pressed simultaneously. When a player presses two opposing direction keys (such as Up & Down, Left & Right), SOCD processes these inputs according to predefined rules or algorithms to avoid conflicts or errors. (Behavior mode modification after setting is not supported)",
+    "pt": "SOCD é uma tecnologia para lidar com entradas ao pressionar teclas de direção opostas simultaneamente. Quando um jogador pressiona teclas opostas (ex.: Cima & Baixo, Esquerda & Direita), o SOCD processa essas entradas por regras pré-definidas para evitar conflitos ou erros. (Modificação do modo de comportamento após configuração não suportada)"
+  },
+  {
+    "id": 769,
+    "zh": "当前已达到TGL设置上限",
+    "en": "TGL setting limit reached",
+    "pt": "Limite máximo de configuração TGL alcançado"
+  },
+  {
+    "id": 770,
+    "zh": "触发",
+    "en": "Trigger",
+    "pt": "Gatilho"
+  },
+  {
+    "id": 771,
+    "zh": "调节触发值",
+    "en": "Trigger Adjustment",
+    "pt": "Ajuste do Gatilho"
+  },
+  {
+    "id": 772,
+    "zh": "单击时触发：",
+    "en": "Trigger on click:",
+    "pt": "Gatilho ao clicar:"
+  },
+  {
+    "id": 773,
+    "zh": "按住时触发：",
+    "en": "Trigger on hold:",
+    "pt": "Gatilho ao pressionar:"
+  },
+  {
+    "id": 774,
+    "zh": "按住时间",
+    "en": "Hold Time",
+    "pt": "Tempo de Pressão"
+  },
+  {
+    "id": 775,
+    "zh": "修改按键",
+    "en": "Change Keys",
+    "pt": "Alterar Teclas"
+  },
+  {
+    "id": 776,
+    "zh": "改键设置",
+    "en": "Key Change Settings",
+    "pt": "Configurações de Alteração de Teclas"
+  },
+  {
+    "id": 777,
+    "zh": "深度思考中...",
+    "en": "Deep thinking...",
+    "pt": "Pensamento profundo..."
+  },
+  {
+    "id": 778,
+    "zh": "删除对话",
+    "en": "Delete conversation",
+    "pt": "Excluir conversa"
+  },
+  {
+    "id": 779,
+    "zh": "你好，我是智体AI。有什么可以帮助你？",
+    "en": "Hello, I'm the ZhiTi AI. How can I help you?"
+  },
+  {
+    "id": 780,
+    "zh": "最新对话",
+    "en": "Latest conversations",
+    "pt": "Conversas recentes"
+  },
+  {
+    "id": 781,
+    "zh": "新建对话",
+    "en": "New conversation",
+    "pt": "Nova conversa"
+  },
+  {
+    "id": 782,
+    "zh": "服务器繁忙",
+    "en": "Server busy",
+    "pt": "Servidor ocupado"
+  },
+  {
+    "id": 783,
+    "zh": "全选",
+    "en": "Check all",
+    "pt": "Selecionar tudo"
+  },
+  {
+    "id": 784,
+    "zh": "请先勾选需要下载的文件",
+    "en": "Please first check the files to download",
+    "pt": "Marque os arquivos para download primeiro"
+  },
+  {
+    "id": 785,
+    "zh": "请先勾选需要上传的文件",
+    "en": "Please first check the files to upload",
+    "pt": "Marque os arquivos para upload primeiro"
+  },
+  {
+    "id": 786,
+    "zh": "选择其它轴体固件",
+    "en": "Choose firmware for another axis type",
+    "pt": "Escolha o firmware para outro tipo de eixo"
+  },
+  {
+    "id": 787,
+    "zh": "清除全部",
+    "en": "Clear all",
+    "pt": "Limpar tudo"
+  },
+  {
+    "id": 788,
+    "zh": "清除自动校准信息",
+    "en": "Clear auto-calibration info",
+    "pt": "Limpar informações de autocalibração"
+  },
+  {
+    "id": 789,
+    "zh": "清除自动校准信息失败",
+    "en": "Failed to clear auto-calibration info",
+    "pt": "Falha ao limpar informações de autocalibração"
+  },
+  {
+    "id": 790,
+    "zh": "清除自动校准信息成功",
+    "en": "Auto-calibration info cleared successfully",
+    "pt": "Informações de autocalibração limpas com sucesso"
+  },
+  {
+    "id": 791,
+    "zh": "点我查看",
+    "en": "Click to view",
+    "pt": "Clique para ver"
+  },
+  {
+    "id": 792,
+    "zh": "关闭",
+    "en": "Close",
+    "pt": "Fechar"
+  },
+  {
+    "id": 793,
+    "zh": "关闭推荐",
+    "en": "Close Recommend",
+    "pt": "Fechar Recomendação"
+  },
+  {
+    "id": 794,
+    "zh": "关闭更新内容",
+    "en": "Close update content",
+    "pt": "Fechar conteúdo da atualização"
+  },
+  {
+    "id": 795,
+    "zh": "该设备的云端配置文件数量已满，请删除后再进行同步配置的操作",
+    "en": "The number of cloud configuration files for this device is full. Please delete some before performing synchronization",
+    "pt": "O número de arquivos de configuração na nuvem para este dispositivo está cheio. Exclua alguns antes de sincronizar"
+  },
+  {
+    "id": 796,
+    "zh": "颜色",
+    "en": "Color",
+    "pt": "Cor"
+  },
+  {
+    "id": 797,
+    "zh": "正在智能调整颜色，请稍候...",
+    "en": "Intelligent adjusting color, please wait...",
+    "pt": "Ajuste inteligente de cor em andamento, aguarde..."
+  },
+  {
+    "id": 798,
+    "zh": "应用颜色调整{label}",
+    "en": "Apply color adjustment {label}",
+    "pt": "Aplicar ajuste de cor {label}"
+  },
+  {
+    "id": 799,
+    "zh": "1. 调节强度",
+    "en": "1. Adjustment level",
+    "pt": "1. Nível de ajuste"
+  },
+  {
+    "id": 800,
+    "zh": "轻微调整",
+    "en": "Minor adjustment",
+    "pt": "Ajuste leve"
+  },
+  {
+    "id": 801,
+    "zh": "偏黄",
+    "en": "Yellowish",
+    "pt": "Amarelado"
+  },
+  {
+    "id": 802,
+    "zh": "偏紫",
+    "en": "Purplish",
+    "pt": "Roxo"
+  },
+  {
+    "id": 803,
+    "zh": "偏青",
+    "en": "Cyanish",
+    "pt": "Ciano"
+  },
+  {
+    "id": 804,
+    "zh": "太亮",
+    "en": "Too bright",
+    "pt": "Muito brilhante"
+  },
+  {
+    "id": 805,
+    "zh": "太暗",
+    "en": "Too dark",
+    "pt": "Muito escuro"
+  },
+  {
+    "id": 806,
+    "zh": "中等调整",
+    "en": "Medium adjustment",
+    "pt": "Ajuste médio"
+  },
+  {
+    "id": 807,
+    "zh": "强烈调整",
+    "en": "Strong adjustment",
+    "pt": "Ajuste forte"
+  },
+  {
+    "id": 808,
+    "zh": "2. 当前键盘灯的问题是？",
+    "en": "2. What is the problem with the current keyboard light?",
+    "pt": "2. Qual é o problema com a luz do teclado atual?"
+  },
+  {
+    "id": 809,
+    "zh": "颜色偏差(多选)",
+    "en": "Color deviation (multiple selections)",
+    "pt": "Desvio de cor (múltiplas seleções)"
+  },
+  {
+    "id": 810,
+    "zh": "亮度问题",
+    "en": "Brightness issue",
+    "pt": "Problema de brilho"
+  },
+  {
+    "id": 811,
+    "zh": "偏红",
+    "en": "Reddish",
+    "pt": "Vermelho"
+  },
+  {
+    "id": 812,
+    "zh": "偏绿",
+    "en": "Green Shift",
+    "pt": "Desvio verde"
+  },
+  {
+    "id": 813,
+    "zh": "偏蓝",
+    "en": "Blue Shift",
+    "pt": "Desvio azul"
+  },
+  {
+    "id": 814,
+    "zh": "颜色完美",
+    "en": "Perfect Colors",
+    "pt": "Cores perfeitas"
+  },
+  {
+    "id": 815,
+    "zh": "颜色校准已保存",
+    "en": "Color Calibration Saved",
+    "pt": "Calibração de cor salva"
+  },
+  {
+    "id": 816,
+    "zh": "颜色校准完成，已自动应用到灯效设置",
+    "en": "Color Calibration Complete, Auto Applied to Lighting",
+    "pt": "Calibração de cor concluída, aplicada automaticamente aos efeitos de luz"
+  },
+  {
+    "id": 817,
+    "zh": "颜色校准已禁用",
+    "en": "Color Calibration Disabled",
+    "pt": "Calibração de cor desativada"
+  },
+  {
+    "id": 818,
+    "zh": "颜色校准已启用",
+    "en": "Color Calibration Enabled",
+    "pt": "Calibração de cor ativada"
+  },
+  {
+    "id": 819,
+    "zh": "纯蓝色",
+    "en": "Pure Blue",
+    "pt": "Azul puro"
+  },
+  {
+    "id": 820,
+    "zh": "青色",
+    "en": "Cyan",
+    "pt": "Ciano"
+  },
+  {
+    "id": 821,
+    "zh": "纯绿色",
+    "en": "Pure Green",
+    "pt": "Verde puro"
+  },
+  {
+    "id": 822,
+    "zh": "纯红色",
+    "en": "Pure Red",
+    "pt": "Vermelho puro"
+  },
+  {
+    "id": 823,
+    "zh": "纯白色",
+    "en": "Pure White",
+    "pt": "Branco puro"
+  },
+  {
+    "id": 824,
+    "zh": "校准完成！",
+    "en": "Calibration Complete!",
+    "pt": "Calibração concluída!"
+  },
+  {
+    "id": 825,
+    "zh": "颜色优化已应用到所有灯效",
+    "en": "Color Optimization Applied to All Lighting",
+    "pt": "Otimização de cor aplicada a todos os efeitos de luz"
+  },
+  {
+    "id": 826,
+    "zh": "正确",
+    "en": "Correct",
+    "pt": "Correto"
+  },
+  {
+    "id": 827,
+    "zh": "当前键盘灯颜色偏差为？(可多选)",
+    "en": "Current Keyboard Color Shift? (Multi-select)",
+    "pt": "Desvio de cor do teclado? (múltipla seleção)"
+  },
+  {
+    "id": 828,
+    "zh": "色彩校准",
+    "en": "Color Calibration",
+    "pt": "Calibração de Cor"
+  },
+  {
+    "id": 829,
+    "zh": "校准开关",
+    "en": "Calibration Toggle",
+    "pt": "Alternar Calibração"
+  },
+  {
+    "id": 830,
+    "zh": "不正确",
+    "en": "Incorrect",
+    "pt": "Incorreto"
+  },
+  {
+    "id": 831,
+    "zh": "最多选择2个颜色偏差",
+    "en": "Select up to 2 color deviations",
+    "pt": "Selecione até 2 desvios de cor"
+  },
+  {
+    "id": 832,
+    "zh": "请先选择颜色偏差",
+    "en": "Please select the color deviation first",
+    "pt": "Por favor, selecione o desvio de cor primeiro"
+  },
+  {
+    "id": 833,
+    "zh": "键盘显示的颜色看起来如何？",
+    "en": "How does the color on the keyboard look?",
+    "pt": "Como a cor no teclado parece?"
+  },
+  {
+    "id": 834,
+    "zh": "重新校准",
+    "en": "Reset Calibration",
+    "pt": "Reconfigurar Calibração"
+  },
+  {
+    "id": 835,
+    "zh": "保存校准失败",
+    "en": "Failed to save calibration",
+    "pt": "Falha ao salvar calibração"
+  },
+  {
+    "id": 836,
+    "zh": "设置键盘颜色失败",
+    "en": "Failed to set keyboard color",
+    "pt": "Falha ao definir cor do teclado"
+  },
+  {
+    "id": 837,
+    "zh": "色彩不准",
+    "en": "Color Inaccuracy",
+    "pt": "Incorrecção de Cor"
+  },
+  {
+    "id": 838,
+    "zh": "已切换到单色模式，开始颜色校准",
+    "en": "Switched to single color, color calibration started",
+    "pt": "Mudado para cor única, calibração de cor iniciada"
+  },
+  {
+    "id": 839,
+    "zh": "1. 颜色校准功能用于解决因轴体材质颜色和不同环境光影响导致的偏色问题。",
+    "en": "1. Color calibration fixes deviations from axis material and ambient light.",
+    "pt": "1. A calibração de cor corrige desvios causados pelo material dos eixos e pela luz ambiente."
+  },
+  {
+    "id": 840,
+    "zh": "2. 过程中我们将显示几种颜色在键盘上，您只需要告诉我们颜色看起来是否正确，系统会根据您的选择自动进行优化。",
+    "en": "2. We show colors on the keyboard; tell us if correct – system optimizes automatically.",
+    "pt": "2. Mostramos cores no teclado; informe se estão corretas para otimização automática."
+  },
+  {
+    "id": 841,
+    "zh": "3. 因为产品存在差异，部分产品可能存在无法完全校准的情况。",
+    "en": "3. Due to product variations, full calibration might not be possible for some units.",
+    "pt": "3. Devido a variações de produto, alguns unidades não podem ser completamente calibradas."
+  },
+  {
+    "id": 842,
+    "zh": "4. 开始校准后将自动调整键盘灯光模式和灯光颜色，当前的灯光模式将会被切换。",
+    "en": "4. After starting, lighting mode and color will adjust; current mode will switch.",
+    "pt": "4. Após o início, o modo e cor da luz ajustam automaticamente, alterando o modo atual."
+  },
+  {
+    "id": 843,
+    "zh": "根据设置的按键组合，触发对应的功能。",
+    "en": "Triggers function with configured key combination.",
+    "pt": "Aciona a função via combinação de teclas configurada."
+  },
+  {
+    "id": 844,
+    "zh": "任意键",
+    "en": "Any Key",
+    "pt": "Qualquer Tecla"
+  },
+  {
+    "id": 845,
+    "zh": "支持选择系统键+任意键",
+    "en": "Supports system key + any other key",
+    "pt": "Suporta tecla do sistema + qualquer outra tecla"
+  },
+  {
+    "id": 846,
+    "zh": "根据设置的按键组合，触发对应的功能",
+    "en": "Triggers function with configured key combination",
+    "pt": "Aciona a função via combinação de teclas configurada"
+  },
+  {
+    "id": 847,
+    "zh": "请选择任意键",
+    "en": "Select any key",
+    "pt": "Selecione qualquer tecla"
+  },
+  {
+    "id": 848,
+    "zh": "请选择系统键",
+    "en": "Select modifier key",
+    "pt": "Selecione a tecla modificadora"
+  },
+  {
+    "id": 849,
+    "zh": "系统键",
+    "en": "Modifier key",
+    "pt": "Tecla modificadora"
+  },
+  {
+    "id": 850,
+    "zh": "最小化",
+    "en": "Minimize",
+    "pt": "Minimizar"
+  },
+  {
+    "id": 851,
+    "zh": "类型",
+    "en": "Type",
+    "pt": "Tipo"
+  },
+  {
+    "id": 852,
+    "zh": "竞技模式",
+    "en": "Competitive Mode",
+    "pt": "Modo Competitivo"
+  },
+  {
+    "id": 853,
+    "zh": "地址",
+    "en": "Address",
+    "pt": "Endereço"
+  },
+  {
+    "id": 854,
+    "zh": "同时，我们使用Cookie技术来提供个性化服务，以及在您下次访问时识别您的身份。",
+    "en": "Additionally, we use Cookie technology to provide personalized services and to recognize you on your next visit.",
+    "pt": "Além disso, usamos tecnologia de Cookie para fornecer serviços personalizados e para reconhecê-lo em sua próxima visita."
+  },
+  {
+    "id": 855,
+    "zh": "提供客户支持服务",
+    "en": "Provide customer support",
+    "pt": "Fornecer suporte ao cliente"
+  },
+  {
+    "id": 856,
+    "zh": "设备信息（如IP地址、操作系统）",
+    "en": "Device information (e.g., IP address, operating system)",
+    "pt": "Informações do dispositivo (ex. endereço IP, sistema operacional)"
+  },
+  {
+    "id": 857,
+    "zh": "电子邮件地址",
+    "en": "Email address",
+    "pt": "Endereço de e-mail"
+  },
+  {
+    "id": 858,
+    "zh": "信息收集",
+    "en": "Information collection",
+    "pt": "Coleta de informações"
+  },
+  {
+    "id": 859,
+    "zh": "我们在您注册账户、下订单、参加促销活动、联系客户支持或订阅时，可能会收集以下类型的个人信息：",
+    "en": "When you register an account, place an order, participate in promotional activities, contact customer support, or subscribe, we may collect the following types of personal information:",
+    "pt": "Quando você registra uma conta, faz um pedido, participa de promoções, contata o suporte ou se inscreve, podemos coletar os seguintes tipos de informações pessoais:"
+  },
+  {
+    "id": 860,
+    "zh": "信息披露",
+    "en": "Information disclosure",
+    "pt": "Divulgação de informações"
+  },
+  {
+    "id": 861,
+    "zh": "我们绝不会未经您的同意向第三方披露您的个人信息。然而，在以下情况下，我们可能会分享部分或全部信息：",
+    "en": "We will never disclose your personal information to third parties without your consent. However, in the following cases, we may share some or all of the information:",
+    "pt": "Nunca revelaremos suas informações pessoais a terceiros sem seu consentimento. No entanto, nos casos abaixo, podemos compartilhar parte ou todas as informações:"
+  },
+  {
+    "id": 862,
+    "zh": "信息保护",
+    "en": "Information protection",
+    "pt": "Proteção de informações"
+  },
+  {
+    "id": 863,
+    "zh": "我们采取严格的安全措施，包括数据加密、访问控制、安全审计，以保护您的个人信息不受未经授权的访问、使用或披露。",
+    "en": "We take strict security measures including data encryption, access control, and security audits to protect your personal information from unauthorized access, use, or disclosure.",
+    "pt": "Adotamos medidas de segurança rigorosas, incluindo criptografia de dados, controle de acesso e auditorias de segurança, para proteger suas informações pessoais contra acesso, uso ou divulgação não autorizados."
+  },
+  {
+    "id": 864,
+    "zh": "信息使用",
+    "en": "Information Usage",
+    "pt": "Uso de informações"
+  },
+  {
+    "id": 865,
+    "zh": "我们可能使用您的个人信息来：",
+    "en": "We may use your personal information to:",
+    "pt": "Podemos usar suas informações pessoais para:"
+  },
+  {
+    "id": 866,
+    "zh": "遵循适用的法律法规或政府要求的情况下",
+    "en": "In accordance with applicable laws or government requirements",
+    "pt": "Em conformidade com as leis aplicáveis ou requisitos do governo"
+  },
+  {
+    "id": 867,
+    "zh": "姓名",
+    "en": "Name",
+    "pt": "Nome"
+  },
+  {
+    "id": 868,
+    "zh": "向您发送订单状态更新和相关通知",
+    "en": "Send you order status updates and related notifications",
+    "pt": "Enviar atualizações do status do pedido e notificações relacionadas"
+  },
+  {
+    "id": 869,
+    "zh": "个性化推荐产品和服务",
+    "en": "Personalized product and service recommendations",
+    "pt": "Recomendações personalizadas de produtos e serviços"
+  },
+  {
+    "id": 870,
+    "zh": "隐私政策的修改",
+    "en": "Changes to Privacy Policy",
+    "pt": "Alterações na política de privacidade"
+  },
+  {
+    "id": 871,
+    "zh": "我们保留随时修改本隐私政策的权利。在我们对政策进行重大变更时，我们会在网站上发布通知。",
+    "en": "We reserve the right to modify this Privacy Policy at any time. We will post a notice on our website when we make material changes to the policy.",
+    "pt": "Reservamos o direito de modificar esta Política de Privacidade a qualquer momento. Publicaremos um aviso em nosso site quando fizermos alterações significativas na política."
+  },
+  {
+    "id": 872,
+    "zh": "处理您的订单和支付",
+    "en": "Process your order and payment",
+    "pt": "Processar seu pedido e pagamento"
+  },
+  {
+    "id": 873,
+    "zh": "购买记录",
+    "en": "Purchase Record",
+    "pt": "Registro de compra"
+  },
+  {
+    "id": 874,
+    "zh": "为了保护我们的权益或遵守法律要求而必须披露信息",
+    "en": "Disclosure of information necessary to protect our rights or comply with legal requirements",
+    "pt": "Divulgação de informações necessárias para proteger nossos direitos ou cumprir exigências legais"
+  },
+  {
+    "id": 875,
+    "zh": "通过使用我们的服务，即表示您同意并接受本隐私政策。如果您不同意本政策，请不要使用我们的服务。",
+    "en": "By using our services, you agree to and accept this Privacy Policy. If you do not agree to this policy, please do not use our services.",
+    "pt": "Ao usar nossos serviços, você concorda e aceita esta Política de Privacidade. Se você não concorda com esta política, por favor, não use nossos serviços."
+  },
+  {
+    "id": 876,
+    "zh": "改善我们的网站和服务",
+    "en": "Improve our website and services",
+    "pt": "Melhorar nosso site e serviços"
+  },
+  {
+    "id": 877,
+    "zh": "我们使用第三方支付服务（微信支付和支付宝），请查阅相应服务的隐私政策了解他们的数据处理方式。",
+    "en": "We use third-party payment services (WeChat Pay and Alipay). Please refer to the corresponding service's privacy policy for information about their data processing methods.",
+    "pt": "Usamos serviços de pagamento de terceiros (WeChat Pay e Alipay). Consulte a política de privacidade do serviço correspondente para obter informações sobre seus métodos de processamento de dados."
+  },
+  {
+    "id": 878,
+    "zh": "在您明确同意的情况下",
+    "en": "With your explicit consent",
+    "pt": "Com seu consentimento explícito"
+  },
+  {
+    "id": 879,
+    "zh": "用户权利",
+    "en": "User Rights",
+    "pt": "Direitos do usuário"
+  },
+  {
+    "id": 880,
+    "zh": "您有权查看、更正、删除您的个人信息。如果您希望行使这些权利，或者有关于本隐私政策的任何疑问，请联系我们的客户服务。",
+    "en": "You have the right to access, correct, or delete your personal information. If you wish to exercise these rights, or have any questions about this Privacy Policy, please contact our customer service.",
+    "pt": "Você tem direito a acessar, corrigir ou excluir suas informações pessoais. Se desejar exercer esses direitos ou tiver dúvidas sobre esta Política de Privacidade, entre em contato com nosso atendimento ao cliente."
+  },
+  {
+    "id": 881,
+    "zh": "选项",
+    "en": "Option",
+    "pt": "Opção"
+  },
+  {
+    "id": 882,
+    "zh": "联网搜索",
+    "en": "Network Search",
+    "pt": "Pesquisa de rede"
+  },
+  {
+    "id": 883,
+    "zh": "点这里，可以问我任何问题",
+    "en": "Click here, you can ask me any questions",
+    "pt": "Clique aqui, você pode me fazer qualquer pergunta"
+  },
+  {
+    "id": 884,
+    "zh": "未注册的账号验证后将自动创建ATK账户",
+    "en": "Unregistered accounts will automatically create an ATK account after verification",
+    "pt": "Contas não registradas criarão automaticamente uma conta ATK após verificação"
+  },
+  {
+    "id": 885,
+    "zh": "绑定并登录",
+    "en": "Bind and Login",
+    "pt": "Vincular e entrar"
+  },
+  {
+    "id": 886,
+    "zh": "绑定失败",
+    "en": "Bind Failed",
+    "pt": "Falha na vinculação"
+  },
+  {
+    "id": 887,
+    "zh": "绑定手机号",
+    "en": "Bind Phone Number",
+    "pt": "Vincular número de telefone"
+  },
+  {
+    "id": 888,
+    "zh": "绑定手机号后即可完成登录",
+    "en": "After binding the phone number, you can complete the login",
+    "pt": "Após vincular o número de telefone, você pode completar o login"
+  },
+  {
+    "id": 889,
+    "zh": "点击刷新二维码",
+    "en": "Click to Refresh QR Code",
+    "pt": "Clique para atualizar o código QR"
+  },
+  {
+    "id": 890,
+    "zh": "验证码已发送",
+    "en": "Verification Code Sent",
+    "pt": "Código de verificação enviado"
+  },
+  {
+    "id": 891,
+    "zh": "加密失败",
+    "en": "Encryption Failed",
+    "pt": "Falha na criptografia"
+  },
+  {
+    "id": 892,
+    "zh": "获取二维码失败",
+    "en": "Get QR Code Failed",
+    "pt": "Falha ao obter o código QR"
+  },
+  {
+    "id": 893,
+    "zh": "请输入手机号",
+    "en": "Please Enter Phone Number",
+    "pt": "Por favor, insira o número de telefone"
+  },
+  {
+    "id": 894,
+    "zh": "加载中...",
+    "en": "Loading...",
+    "pt": "Carregando..."
+  },
+  {
+    "id": 895,
+    "zh": "登录失败",
+    "en": "Login Failed",
+    "pt": "Falha no login"
+  },
+  {
+    "id": 896,
+    "zh": "登出",
+    "en": "Logout",
+    "pt": "Sair"
+  },
+  {
+    "id": 897,
+    "zh": "成功退出登录",
+    "en": "Logout Successful",
+    "pt": "Logout com sucesso"
+  },
+  {
+    "id": 898,
+    "zh": "其他登录方式",
+    "en": "Other Login Methods",
+    "pt": "Outros métodos de login"
+  },
+  {
+    "id": 899,
+    "zh": "个人主页",
+    "en": "Personal Homepage",
+    "pt": "Página pessoal"
+  },
+  {
+    "id": 900,
+    "zh": "发送失败",
+    "en": "Send Failed",
+    "pt": "Falha ao enviar"
+  },
+  {
+    "id": 901,
+    "zh": "请使用微信扫描二维码登录",
+    "en": "Please use WeChat to scan the QR code to log in",
+    "pt": "Use o WeChat para digitalizar o código QR e fazer login"
+  },
+  {
+    "id": 902,
+    "zh": "欢迎登录 ATK HOME",
+    "en": "Welcome to ATK HOME",
+    "pt": "Bem-vindo ao ATK HOME"
+  },
+  {
+    "id": 903,
+    "zh": "配置列表",
+    "en": "Configuration List",
+    "pt": "Lista de configurações"
+  },
+  {
+    "id": 904,
+    "zh": "管理配置文件",
+    "en": "Manage Configuration Files",
+    "pt": "Gerenciar arquivos de configuração"
+  },
+  {
+    "id": 905,
+    "zh": "板载名称不能超过16个字符",
+    "en": "Onboard name cannot exceed 16 characters",
+    "pt": "O nome onboard não pode ter mais de 16 caracteres"
+  },
+  {
+    "id": 906,
+    "zh": "重命名板载",
+    "en": "Rename Onboard",
+    "pt": "Renomear configuração on-board"
+  },
+  {
+    "id": 907,
+    "zh": "请输入板载名称（最多16个字符）",
+    "en": "Please enter the onboard name (maximum 16 characters)",
+    "pt": "Digite o nome da configuração on-board (máximo 16 caracteres)"
+  },
+  {
+    "id": 908,
+    "zh": "默认配置",
+    "en": "Default Configuration",
+    "pt": "Configuração padrão"
+  },
+  {
+    "id": 909,
+    "zh": "配置模式",
+    "en": "Configuration Mode",
+    "pt": "Modo de configuração"
+  },
+  {
+    "id": 910,
+    "zh": "模式信息暂时无法板载，只可驱动保存，切换后设备的板载配置将修改为对应模式的配置。",
+    "en": "Mode information cannot be temporarily uploaded to the device, only saved in the driver. After switching, the device's onboard configuration will be changed to the configuration of the corresponding mode.",
+    "pt": "As informações do modo não podem ser temporariamente carregadas no dispositivo, apenas salvas no driver. Após a troca, a configuração on-board do dispositivo será alterada para a configuração do modo correspondente."
+  },
+  {
+    "id": 911,
+    "zh": "默认配置无法删除",
+    "en": "The default configuration cannot be deleted",
+    "pt": "A configuração padrão não pode ser excluída"
+  },
+  {
+    "id": 912,
+    "zh": "新建配置",
+    "en": "New Configuration",
+    "pt": "Nova Configuração"
+  },
+  {
+    "id": 913,
+    "zh": "确定",
+    "en": "Confirm",
+    "pt": "Confirmar"
+  },
+  {
+    "id": 914,
+    "zh": "删除快捷指令会将该快捷指令之前的按键全部清空，确定删除吗？",
+    "en": "Deleting the shortcut will clear all previous keys bound to it. Are you sure you want to delete?",
+    "pt": "A exclusão do atalho limpará todas as teclas associadas. Tem certeza que deseja excluir?"
+  },
+  {
+    "id": 915,
+    "zh": "确定要删除配置吗？",
+    "en": "Are you sure you want to delete the configuration?",
+    "pt": "Tem certeza que deseja excluir a configuração?"
+  },
+  {
+    "id": 916,
+    "zh": "确定删除快捷指令?",
+    "en": "Are you sure you want to delete the shortcut?",
+    "pt": "Tem certeza que deseja excluir o atalho?"
+  },
+  {
+    "id": 917,
+    "zh": "确认下载",
+    "en": "Confirm Download",
+    "pt": "Confirmar Download"
+  },
+  {
+    "id": 918,
+    "zh": "确定要恢复默认设置吗？",
+    "en": "Are you sure you want to restore the default settings?",
+    "pt": "Tem certeza que deseja restaurar as configurações padrão?"
+  },
+  {
+    "id": 919,
+    "zh": "连接设备",
+    "en": "Connect Device",
+    "pt": "Conectar Dispositivo"
+  },
+  {
+    "id": 920,
+    "zh": "驱动无法识别蓝牙模式连接，请使用2.4G接收器或连接线",
+    "en": "The driver cannot recognize Bluetooth connection. Please use a 2.4G receiver or a cable connection",
+    "pt": "O driver não reconhece a conexão Bluetooth. Por favor, use um receptor 2.4G ou uma conexão cabo"
+  },
+  {
+    "id": 921,
+    "zh": "复制",
+    "en": "Copy",
+    "pt": "Copiar"
+  },
+  {
+    "id": 922,
+    "zh": "版权所有 2025 ATKGEAR LLC. 保留所有权利。",
+    "en": "© 2025 ATKGEAR LLC. All rights reserved.",
+    "pt": "© 2025 ATKGEAR LLC. Todos os direitos reservados."
+  },
+  {
+    "id": 923,
+    "zh": "版权所有 2024 VXE LLC.保留所有权利。",
+    "en": "© 2024 VXE LLC. All rights reserved.",
+    "pt": "© 2024 VXE LLC. Todos os direitos reservados."
+  },
+  {
+    "id": 924,
+    "zh": "CRC校验失败",
+    "en": "CRC Check Failed",
+    "pt": "Verificação CRC Falhou"
+  },
+  {
+    "id": 925,
+    "zh": "控制键与字符键",
+    "en": "Control and Character Keys",
+    "pt": "Teclas de Controle e Caracteres"
+  },
+  {
+    "id": 926,
+    "zh": "当前绑定项：",
+    "en": "Current Binding Item:",
+    "pt": "Item de Ligação Atual:"
+  },
+  {
+    "id": 927,
+    "zh": "当前物理键",
+    "en": "Current Physical Key",
+    "pt": "Tecla Física Atual"
+  },
+  {
+    "id": 928,
+    "zh": "当前轴体版本",
+    "en": "Current Switch Version",
+    "pt": "Versão Atual do Interruptor"
+  },
+  {
+    "id": 929,
+    "zh": "当前版本",
+    "en": "Current Version",
+    "pt": "Versão Atual"
+  },
+  {
+    "id": 930,
+    "zh": "批量操作",
+    "en": "Batch Operation",
+    "pt": "Operação em Lote"
+  },
+  {
+    "id": 931,
+    "zh": "应用中",
+    "en": "Applying",
+    "pt": "Aplicando"
+  },
+  {
+    "id": 932,
+    "zh": "批量上传配置",
+    "en": "Batch Upload Configuration",
+    "pt": "Configuração de Upload em Lote"
+  },
+  {
+    "id": 933,
+    "zh": "云配置",
+    "en": "Cloud Config",
+    "pt": "Configuração na Nuvem"
+  },
+  {
+    "id": 934,
+    "zh": "云端同步",
+    "en": "Cloud Sync",
+    "pt": "Sincronização na Nuvem"
+  },
+  {
+    "id": 935,
+    "zh": "电脑端配置",
+    "en": "Computer Config",
+    "pt": "Configuração do Computador"
+  },
+  {
+    "id": 936,
+    "zh": "存储在电脑本地。",
+    "en": "Stored locally on the computer.",
+    "pt": "Armazenado localmente no computador."
+  },
+  {
+    "id": 937,
+    "zh": "配置说明",
+    "en": "Config Description",
+    "pt": "Descrição da Configuração"
+  },
+  {
+    "id": 938,
+    "zh": "配置说明(非必填)",
+    "en": "Config Description (Optional)",
+    "pt": "Descrição da Configuração (Opcional)"
+  },
+  {
+    "id": 939,
+    "zh": "请输入配置说明,用户在导入该配置码时可以查看",
+    "en": "Enter a config description, users can view it when importing the config code",
+    "pt": "Digite uma descrição da configuração, os usuários poderão vê-la ao importar o código de configuração"
+  },
+  {
+    "id": 940,
+    "zh": "配置名称已存在，不可重名",
+    "en": "Configuration name already exists. Duplicate names are not allowed.",
+    "pt": "Nome da configuração já existe. Nomes duplicados não são permitidos."
+  },
+  {
+    "id": 941,
+    "zh": "配置名称",
+    "en": "Config Name",
+    "pt": "Nome da Configuração"
+  },
+  {
+    "id": 942,
+    "zh": "是否确定删除？",
+    "en": "Are you sure you want to delete?",
+    "pt": "Tem certeza que deseja excluir?"
+  },
+  {
+    "id": 943,
+    "zh": "确定要切换当前配置",
+    "en": "Are you sure you want to switch current configuration?",
+    "pt": "Tem certeza que deseja alternar a configuração atual?"
+  },
+  {
+    "id": 944,
+    "zh": "确认同步",
+    "en": "Confirm Sync",
+    "pt": "Confirmar Sincronização"
+  },
+  {
+    "id": 945,
+    "zh": "确认上传",
+    "en": "Confirm Upload",
+    "pt": "Confirmar Upload"
+  },
+  {
+    "id": 946,
+    "zh": "复制当前板载至自定义配置",
+    "en": "Copy Current Onboard to Custom Config",
+    "pt": "Copiar Configuração Onboard Atual para Configuração Personalizada"
+  },
+  {
+    "id": 947,
+    "zh": "板载配置暂不支持上传，请先复制至自定义配置",
+    "en": "Onboard configurations do not support uploading. Please copy to custom configurations first",
+    "pt": "As configurações onboard não suportam upload. Por favor, copie para as configurações personalizadas primeiro"
+  },
+  {
+    "id": 948,
+    "zh": "正在创建配置...",
+    "en": "Creating configuration...",
+    "pt": "Criando configuração..."
+  },
+  {
+    "id": 949,
+    "zh": "自定义配置",
+    "en": "Custom configuration",
+    "pt": "Configuração personalizada"
+  },
+  {
+    "id": 950,
+    "zh": "数据清理",
+    "en": "Data cleaning",
+    "pt": "Limpeza de dados"
+  },
+  {
+    "id": 951,
+    "zh": "确定要删除配置 删除后将无法恢复，请谨慎操作！",
+    "en": "Are you sure you want to delete the configuration? It cannot be recovered after deletion, please be careful!",
+    "pt": "Tem certeza de que deseja excluir a configuração? Não pode ser recuperada após exclusão, por favor, tenha cuidado!"
+  },
+  {
+    "id": 952,
+    "zh": "删除重名配置",
+    "en": "Delete duplicate configuration",
+    "pt": "Excluir configuração duplicada"
+  },
+  {
+    "id": 953,
+    "zh": "请输入新建配置名",
+    "en": "Please enter the name of the new configuration",
+    "pt": "Por favor, digite o nome da nova configuração"
+  },
+  {
+    "id": 954,
+    "zh": "请输入/粘贴配置码",
+    "en": "Please enter/paste the configuration code",
+    "pt": "Por favor, insira/cole o código de configuração"
+  },
+  {
+    "id": 955,
+    "zh": "生成配置码",
+    "en": "Generate share code",
+    "pt": "Gerar código de compartilhamento"
+  },
+  {
+    "id": 956,
+    "zh": "正在清理和同步配置数据，请稍候...",
+    "en": "Cleaning and synchronizing configuration data, please wait...",
+    "pt": "Limpando e sincronizando dados de configuração, por favor, aguarde..."
+  },
+  {
+    "id": 957,
+    "zh": "正在加载配置管理",
+    "en": "Loading configuration management",
+    "pt": "Carregando gerenciamento de configurações"
+  },
+  {
+    "id": 958,
+    "zh": "本地配置",
+    "en": "Local configuration",
+    "pt": "Configuração local"
+  },
+  {
+    "id": 959,
+    "zh": "本地无存储配置",
+    "en": "Local No Storage Configuration",
+    "pt": "Configuração Local Sem Armazenamento"
+  },
+  {
+    "id": 960,
+    "zh": "储存在设备上，可在任意电脑访问",
+    "en": "Stored on device, accessible from any computer",
+    "pt": "Armazenado no dispositivo, acessível de qualquer computador"
+  },
+  {
+    "id": 961,
+    "zh": "管理配置",
+    "en": "Manage Configurations",
+    "pt": "Gerenciar Configurações"
+  },
+  {
+    "id": 962,
+    "zh": "我的配置",
+    "en": "My Configurations",
+    "pt": "Minhas Configurações"
+  },
+  {
+    "id": 963,
+    "zh": "暂无说明",
+    "en": "No Description",
+    "pt": "Sem Descrição"
+  },
+  {
+    "id": 964,
+    "zh": "仅保存在本地hub，切换设备后无法使用",
+    "en": "Only saved locally in hub, unavailable after switching device",
+    "pt": "Apenas salvo localmente no hub, não disponível após trocar dispositivo"
+  },
+  {
+    "id": 965,
+    "zh": "登录以使用云配置",
+    "en": "Login to use cloud configurations",
+    "pt": "Faça login para usar configurações na nuvem"
+  },
+  {
+    "id": 966,
+    "zh": "请将左侧的自定义配置上传",
+    "en": "Please upload the custom configuration on the left",
+    "pt": "Por favor, faça upload da configuração customizada à esquerda"
+  },
+  {
+    "id": 967,
+    "zh": "请重新输入配置名",
+    "en": "Please re-enter config name",
+    "pt": "Por favor, reescreva o nome da configuração"
+  },
+  {
+    "id": 968,
+    "zh": "储存在云端，可在任意设备访问",
+    "en": "Stored in cloud, accessible from any device",
+    "pt": "Armazenado na nuvem, acessível de qualquer dispositivo"
+  },
+  {
+    "id": 969,
+    "zh": "切换自定义配置需将配置写入板载，<span style='color: #FF4D4F;'>请选择要覆盖板载配置</span>",
+    "en": "Switching custom config requires writing to onboard, <span style='color: #FF4D4F;'>please select the onboard config to overwrite</span>",
+    "pt": "Alternar configuração customizada requer gravação no armazenamento onboard, <span style='color: #FF4D4F;'>por favor selecione a configuração onboard para sobrescrever</span>"
+  },
+  {
+    "id": 970,
+    "zh": "确定要将配置 \"{configName}\" 同步到本地吗？\n\n📥 同步后可在本地使用此配置",
+    "en": "Are you sure to sync config \"{configName}\" to local?\n\n📥 This config will be available locally after syncing",
+    "pt": "Tem certeza de sincronizar a configuração \"{configName}\" para o local?\n\n📥 Essa configuração estará disponível localmente após a sincronização"
+  },
+  {
+    "id": 971,
+    "zh": "同步配置到本地",
+    "en": "Sync Config to Local",
+    "pt": "Sincronizar Configuração para Local"
+  },
+  {
+    "id": 972,
+    "zh": "同步至本地",
+    "en": "Sync to Local",
+    "pt": "Sincronizar para Local"
+  },
+  {
+    "id": 973,
+    "zh": "应用时将临时占用最后一个板载档位",
+    "en": "Temporarily occupies last onboard slot when applied",
+    "pt": "Ocupa temporariamente o último slot onboard ao ser aplicado"
+  },
+  {
+    "id": 974,
+    "zh": "占用最后一个板载档位",
+    "en": "Occupy last onboard slot",
+    "pt": "Ocupar último slot onboard"
+  },
+  {
+    "id": 975,
+    "zh": "确定要上传配置  到云端吗？ 上传后可在其他设备同步使用",
+    "en": "Are you sure to upload config to cloud? After uploading, it can be synced on other devices",
+    "pt": "Tem certeza de enviar a configuração para a nuvem? Após o upload, ela estará disponível em outros dispositivos"
+  },
+  {
+    "id": 976,
+    "zh": "上传配置",
+    "en": "Upload Configuration",
+    "pt": "Enviar Configuração"
+  },
+  {
+    "id": 977,
+    "zh": "上传云配置",
+    "en": "Upload Cloud Configuration",
+    "pt": "Carregar configuração na nuvem"
+  },
+  {
+    "id": 978,
+    "zh": "设置自定义触发行程。触发行程越低，物理响应速度越快，但更容易误触",
+    "en": "Set custom trigger travel. The shorter the trigger travel, the faster the physical response, but the more prone to accidental triggering",
+    "pt": "Defina o deslocamento do gatilho personalizado. Quanto menor o deslocamento do gatilho, mais rápida a resposta física, mas maior a tendência a gatilhos acidentais"
+  },
+  {
+    "id": 979,
+    "zh": "剪切",
+    "en": "Cut",
+    "pt": "Cortar"
+  },
+  {
+    "id": 980,
+    "zh": "深色",
+    "en": "Dark",
+    "pt": "Escuro"
+  },
+  {
+    "id": 981,
+    "zh": "死区设置",
+    "en": "Dead Zone Setting",
+    "pt": "Configuração da zona morta"
+  },
+  {
+    "id": 982,
+    "zh": "确认（回车键）",
+    "en": "Confirm (Enter key)",
+    "pt": "Confirmar (Tecla Enter)"
+  },
+  {
+    "id": 983,
+    "zh": "持续时间(ms)",
+    "en": "Duration (ms)",
+    "pt": "Duração (ms)"
+  },
+  {
+    "id": 984,
+    "zh": "默认设置",
+    "en": "Default Setting",
+    "pt": "Configuração padrão"
+  },
+  {
+    "id": 985,
+    "zh": "删除",
+    "en": "Delete",
+    "pt": "Excluir"
+  },
+  {
+    "id": 986,
+    "zh": "删除配置",
+    "en": "Delete Configuration",
+    "pt": "Excluir configuração"
+  },
+  {
+    "id": 987,
+    "zh": "绝对定位配列（创意布局）",
+    "en": "Absolute Layout (Creative Layout)",
+    "pt": "Layout absoluto (layout criativo)"
+  },
+  {
+    "id": 988,
+    "zh": "Alice风格配列",
+    "en": "Alice Style Layout",
+    "pt": "Layout estilo Alice"
+  },
+  {
+    "id": 989,
+    "zh": "自动填充宽度",
+    "en": "Auto Fill Width",
+    "pt": "Preenchimento automático de largura"
+  },
+  {
+    "id": 990,
+    "zh": "基础",
+    "en": "Basic",
+    "pt": "Básico"
+  },
+  {
+    "id": 991,
+    "zh": "基础信息",
+    "en": "Basic Info",
+    "pt": "Informações básicas"
+  },
+  {
+    "id": 992,
+    "zh": "批量设置完成",
+    "en": "Batch Setting Complete",
+    "pt": "Configuração em lote concluída"
+  },
+  {
+    "id": 993,
+    "zh": "确定要将所有按键宽度设置为 {width} 吗？",
+    "en": "Confirm to set all key widths to {width}?",
+    "pt": "Confirmar definir a largura de todas as teclas para {width}?"
+  },
+  {
+    "id": 994,
+    "zh": "蓝色星形图标",
+    "en": "Blue Star Icon",
+    "pt": "Ícone de estrela azul"
+  },
+  {
+    "id": 995,
+    "zh": "按钮1",
+    "en": "Button 1",
+    "pt": "Botão 1"
+  },
+  {
+    "id": 996,
+    "zh": "按钮2",
+    "en": "Button 2",
+    "pt": "Botão 2"
+  },
+  {
+    "id": 997,
+    "zh": "按钮3",
+    "en": "Button 3",
+    "pt": "Botão 3"
+  },
+  {
+    "id": 998,
+    "zh": "40%紧凑配列",
+    "en": "40% Compact Layout",
+    "pt": "Layout Compacto de 40%"
+  },
+  {
+    "id": 999,
+    "zh": "配置选项",
+    "en": "Configuration Options",
+    "pt": "Opções de Configuração"
+  },
+  {
+    "id": 1000,
+    "zh": "对话框",
+    "en": "Dialog",
+    "pt": "Diálogo"
+  },
+  {
+    "id": 1001,
+    "zh": "退出演示",
+    "en": "Exit Demo",
+    "pt": "Sair da Demo"
+  },
+  {
+    "id": 1002,
+    "zh": "退出演示模式",
+    "en": "Exit Demo Mode",
+    "pt": "Sair do Modo Demo"
+  },
+  {
+    "id": 1003,
+    "zh": "体验演示模式",
+    "en": "Experience Demo Mode",
+    "pt": "Experimentar Modo Demo"
+  },
+  {
+    "id": 1004,
+    "zh": "导出",
+    "en": "Export",
+    "pt": "Exportar"
+  },
+  {
+    "id": 1005,
+    "zh": "格式化",
+    "en": "Format",
+    "pt": "Formatar"
+  },
+  {
+    "id": 1006,
+    "zh": "绿色心形图标",
+    "en": "Green Heart Icon",
+    "pt": "Ícone de Coração Verde"
+  },
+  {
+    "id": 1007,
+    "zh": "● 有未保存的更改",
+    "en": "● There are unsaved changes",
+    "pt": "● Há alterações não salvas"
+  },
+  {
+    "id": 1008,
+    "zh": "有未保存的更改，确定要重新加载吗？",
+    "en": "There are unsaved changes. Are you sure you want to reload?",
+    "pt": "Há alterações não salvas. Tem certeza que deseja recarregar?"
+  },
+  {
+    "id": 1009,
+    "zh": "隐藏值",
+    "en": "Hide Value",
+    "pt": "Ocultar Valor"
+  },
+  {
+    "id": 1010,
+    "zh": "图片加载",
+    "en": "Image Loading",
+    "pt": "Carregamento de Imagem"
+  },
+  {
+    "id": 1011,
+    "zh": "导入",
+    "en": "Import",
+    "pt": "Importar"
+  },
+  {
+    "id": 1012,
+    "zh": "文件导入失败: ",
+    "en": "File import failed: ",
+    "pt": "Falha ao importar arquivo: "
+  },
+  {
+    "id": 1013,
+    "zh": "文件导入成功",
+    "en": "File imported successfully",
+    "pt": "Arquivo importado com sucesso"
+  },
+  {
+    "id": 1014,
+    "zh": "JSON编辑",
+    "en": "JSON Edit",
+    "pt": "Edição JSON"
+  },
+  {
+    "id": 1015,
+    "zh": "按键布局",
+    "en": "Key Layout",
+    "pt": "Layout de Teclas"
+  },
+  {
+    "id": 1016,
+    "zh": "展示KeyboardBox组件对各种特殊配列的支持",
+    "en": "Demonstrates KeyboardBox component's support for various special layouts",
+    "pt": "Demonstra o suporte do componente KeyboardBox a vários layouts especiais"
+  },
+  {
+    "id": 1017,
+    "zh": "键盘编辑器",
+    "en": "Keyboard Editor",
+    "pt": "Editor de Teclado"
+  },
+  {
+    "id": 1018,
+    "zh": "键盘配列布局演示",
+    "en": "Keyboard Layout Demo",
+    "pt": "Demo de Layout de Teclado"
+  },
+  {
+    "id": 1019,
+    "zh": "布局样式",
+    "en": "Layout Style",
+    "pt": "Estilo de Layout"
+  },
+  {
+    "id": 1020,
+    "zh": "消息通知",
+    "en": "Message Notification",
+    "pt": "Notificação de Mensagem"
+  },
+  {
+    "id": 1021,
+    "zh": "普通选项",
+    "en": "Normal Option",
+    "pt": "Opção Normal"
+  },
+  {
+    "id": 1022,
+    "zh": "开启对话框",
+    "en": "Open Dialog",
+    "pt": "Abrir Diálogo"
+  },
+  {
+    "id": 1023,
+    "zh": "红色SVG图标",
+    "en": "Red SVG Icon",
+    "pt": "Ícone SVG Vermelho"
+  },
+  {
+    "id": 1024,
+    "zh": "重新加载",
+    "en": "Reload",
+    "pt": "Recarregar"
+  },
+  {
+    "id": 1025,
+    "zh": "重置失败，没有找到原始数据",
+    "en": "Reset failed, no original data found",
+    "pt": "Falha no Reset, Dados Originais Não Encontrados"
+  },
+  {
+    "id": 1026,
+    "zh": "确定要重置到原始状态吗？所有修改将丢失！",
+    "en": "Are you sure you want to reset to original state? All changes will be lost!",
+    "pt": "Tem certeza que deseja resetar ao estado original? Todas as modificações serão perdidas!"
+  },
+  {
+    "id": 1027,
+    "zh": "已重置到原始状态",
+    "en": "Reset to original state successful",
+    "pt": "Resetado para Estado Original"
+  },
+  {
+    "id": 1028,
+    "zh": "确定要恢复默认色值吗？自定义模式恢复默认色值将清空已配置颜色",
+    "en": "Are you sure you want to restore default colors? Restoring defaults in custom mode will clear configured colors",
+    "pt": "Tem certeza que deseja restaurar os valores padrão de cor? Restaurar padrões no modo personalizado apagará as cores configuradas"
+  },
+  {
+    "id": 1029,
+    "zh": "保存修改",
+    "en": "Save Modify",
+    "pt": "Salvar Modificações"
+  },
+  {
+    "id": 1030,
+    "zh": "✓ 已保存",
+    "en": "✓ Saved",
+    "pt": "✓ Salvo"
+  },
+  {
+    "id": 1031,
+    "zh": "分段选择器",
+    "en": "Segment Selector",
+    "pt": "Seletor de Segmentos"
+  },
+  {
+    "id": 1032,
+    "zh": "请选择一个键盘布局文件",
+    "en": "Please select a keyboard layout file",
+    "pt": "Por favor, selecione um arquivo de layout de teclado"
+  },
+  {
+    "id": 1033,
+    "zh": "📱 选择布局:",
+    "en": "📱 Select Layout:",
+    "pt": "📱 Selecione o Layout:"
+  },
+  {
+    "id": 1034,
+    "zh": "显示演示布局",
+    "en": "Show Demo Layout",
+    "pt": "Mostrar Layout de Demonstração"
+  },
+  {
+    "id": 1035,
+    "zh": "滑块",
+    "en": "Slider",
+    "pt": "Controle deslizante"
+  },
+  {
+    "id": 1036,
+    "zh": "分体键盘配列",
+    "en": "Split Keyboard Layout",
+    "pt": "Layout de Teclado Dividido"
+  },
+  {
+    "id": 1037,
+    "zh": "标准QWERTY布局（带行偏移）",
+    "en": "Standard QWERTY Layout (with Row Offset)",
+    "pt": "Layout QWERTY Padrão (com Deslocamento de Linha)"
+  },
+  {
+    "id": 1038,
+    "zh": "测试",
+    "en": "Test",
+    "pt": "Teste"
+  },
+  {
+    "id": 1039,
+    "zh": "测试内容",
+    "en": "Test Content",
+    "pt": "Conteúdo do Teste"
+  },
+  {
+    "id": 1040,
+    "zh": "标题",
+    "en": "Title",
+    "pt": "Título"
+  },
+  {
+    "id": 1041,
+    "zh": "切换布局模式",
+    "en": "Toggle Layout Mode",
+    "pt": "Alternar Modo de Layout"
+  },
+  {
+    "id": 1042,
+    "zh": "含有ICON",
+    "en": "With Icon",
+    "pt": "Com Ícone"
+  },
+  {
+    "id": 1043,
+    "zh": "带SVG图标的滑块",
+    "en": "Slider with SVG Icon",
+    "pt": "Controle deslizante com ícone SVG"
+  }
+]

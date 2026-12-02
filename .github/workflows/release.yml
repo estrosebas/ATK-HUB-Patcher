@@ -1,0 +1,118 @@
+name: Release Patcher
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versión semver sin 'v' (ej: 1.1.0)"
+        required: true
+        type: string
+      notes:
+        description: "Resumen corto para manifest.json (se muestra en el auto-updater)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build, Generate Manifest & Publish Release
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve release version and tag
+        id: meta
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            $ver = "${{ inputs.version }}".Trim().TrimStart('v', 'V')
+            $tag = "v$ver"
+            $notes = "${{ inputs.notes }}".Trim()
+          } else {
+            $tag = "${{ github.ref_name }}".Trim()
+            $ver = $tag.TrimStart('v', 'V')
+            $notes = (git tag -l --format="%(contents:subject)" $tag 2>$null)
+            if (-not $notes) { $notes = "Actualización $tag de ATK HUB Patcher." }
+          }
+          if ($ver -notmatch '^\d+\.\d+\.\d+$') {
+            throw "Versión inválida '$ver'. Usa formato MAJOR.MINOR.PATCH (ej: 1.1.0)."
+          }
+          "version=$ver" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          "tag=$tag" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          "notes=$notes" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          Write-Host "Releasing $tag (version=$ver)"
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Sync version into Cargo.toml & rebuild payload
+        run: |
+          $ver = "${{ steps.meta.outputs.version }}"
+          $cargoPath = "patcher\Cargo.toml"
+          $cargo = Get-Content $cargoPath -Raw -Encoding UTF8
+          $cargo = $cargo -replace '(?m)^version\s*=\s*"[^"]+"', "version = `"$ver`""
+          Set-Content $cargoPath $cargo -NoNewline -Encoding UTF8
+          bun scripts/export_patcher_payload.mjs
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: patcher
+
+      - name: Run tests & compile release EXE
+        env:
+          ATK_PATCHER_REPO: ${{ github.repository }}
+        run: |
+          cargo test --manifest-path patcher/Cargo.toml
+          cargo build --release --manifest-path patcher/Cargo.toml
+
+      - name: Stage release artifacts & generate manifest.json
+        run: |
+          $ver = "${{ steps.meta.outputs.version }}"
+          $notes = "${{ steps.meta.outputs.notes }}"
+          New-Item -ItemType Directory -Force -Path "release-dist" | Out-Null
+          $dstExe = "release-dist\ATK-HUB-Patcher.exe"
+          Copy-Item "patcher\target\release\ATK-HUB-Patcher.exe" $dstExe -Force
+
+          $info = (Get-Item $dstExe).VersionInfo
+          Write-Host "Embedded FileVersion:    $($info.FileVersion)"
+          Write-Host "Embedded ProductVersion: $($info.ProductVersion)"
+          if ($info.FileVersion -ne "$ver.0") {
+            throw "PE FileVersion mismatch: expected $ver.0, got $($info.FileVersion)"
+          }
+
+          bun scripts/generate_manifest.mjs `
+            --exe $dstExe `
+            --version $ver `
+            --repo "${{ github.repository }}" `
+            --out-dir "release-dist" `
+            --notes "$notes"
+
+          Get-Content "release-dist\manifest.json"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: ATK HUB Patcher ${{ steps.meta.outputs.tag }}
+          generate_release_notes: true
+          make_latest: true
+          files: |
+            release-dist/ATK-HUB-Patcher.exe
+            release-dist/manifest.json
+            release-dist/SHA256SUMS.txt

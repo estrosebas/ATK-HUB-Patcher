@@ -1,0 +1,2782 @@
+[
+  {
+    "id": 1668,
+    "zh": "选择灯效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1669,
+    "zh": "无效的 JSON 格式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1670,
+    "zh": "设备不匹配：文件对应「",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1671,
+    "zh": ")，当前设备 VID:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1672,
+    "zh": "（期望: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1673,
+    "zh": "加载布局设置需完整配置：macros 字段缺失或格式不正确",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1674,
+    "zh": "macros 最多 16 个，实际 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1675,
+    "zh": " 个",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1676,
+    "zh": "macros 中含有非字符串元素",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1677,
+    "zh": "macros 格式不正确（应为数组）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1678,
+    "zh": "该文件是键盘定义文件（含键位图 layouts.keymap），不是键位备份。请使用从改键页导出的、包含 layers 键码的布局文件，或先在改键页配置后导出再加载。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1679,
+    "zh": "键位数据缺失或为空（需包含 layers 或 keymap 键码数据）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1680,
+    "zh": "layers 字段缺失或为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1681,
+    "zh": " 层格式错误（应为数组）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1682,
+    "zh": " 层中含有非字符串键码",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1683,
+    "zh": "设备 API 未就绪，请先连接设备并进入改键页加载一次后再试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1684,
+    "zh": "当前设备不支持通过布局文件写入键位（缺少 setKey 接口）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1685,
+    "zh": "宏写入失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1686,
+    "zh": "键位数据缺失",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1687,
+    "zh": "无法获取设备矩阵行列数，请先在改键页加载一次设备数据后再试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1688,
+    "zh": "写入键位 layer=",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1689,
+    "zh": " 失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1690,
+    "zh": "请选择 VIA 键盘定义或键位备份 JSON（需含 name / layers / layouts 之一）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1691,
+    "zh": "文件不符合",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1692,
+    "zh": "确认替换",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1693,
+    "zh": "确认用「",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1694,
+    "zh": "此文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1695,
+    "zh": "」替换本地保存的布局配置？（不会写入设备，如需写入设备请使用「加载布局」）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1696,
+    "zh": "已更新本地保存的布局配置。如需写入键盘，请使用「加载布局」并选择含键码的布局文件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1697,
+    "zh": "确认加载",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1698,
+    "zh": "确认将「",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1699,
+    "zh": "此布局",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1700,
+    "zh": "」写入设备？（宏和所有层的按键映射将被覆盖）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1701,
+    "zh": "加载成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1702,
+    "zh": "布局已成功写入设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1703,
+    "zh": "应用布局时出错：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1704,
+    "zh": "应用布局时出错，请检查设备连接",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1705,
+    "zh": "保存当前布局",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1706,
+    "zh": "加载布局设置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1707,
+    "zh": "加载",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1708,
+    "zh": "替换布局配置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1709,
+    "zh": "替换",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1710,
+    "zh": "加载中",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1711,
+    "zh": "正在读取设备数据...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1712,
+    "zh": "加载数据失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1713,
+    "zh": "保存成功!",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1714,
+    "zh": "保存失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1715,
+    "zh": "空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1716,
+    "zh": "校准说明",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1717,
+    "zh": "扳机校准为上电自动校准",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1718,
+    "zh": " (如手动校准时漏校扳机时，扳机上电自动校准)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1719,
+    "zh": "摇杆+体感 校准",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1720,
+    "zh": "1. 开机状态下，手柄长按",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1721,
+    "zh": "手柄通道指示灯LED1和LED2交替闪烁亮灯进入摇杆校准状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1722,
+    "zh": "手柄通道指示灯LED1+LED3和LED2+LED4交替闪烁亮灯进入摇杆校准状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1723,
+    "zh": "2. 摇杆校准时，手柄左摇杆和右摇杆最大旋转2~3圈",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1724,
+    "zh": "3. 左右扳机键在全行程状态下，按压到底 2 ~3次",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1725,
+    "zh": "4. 手柄放置在水平桌面后，按",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1726,
+    "zh": "完成校准 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1727,
+    "zh": "立即",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1728,
+    "zh": "手柄已连接: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1729,
+    "zh": "未知手柄",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1730,
+    "zh": "请连接游戏手柄",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1731,
+    "zh": "LT (左扳机)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1732,
+    "zh": "力度: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1733,
+    "zh": "已按下",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1734,
+    "zh": "未按下",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1735,
+    "zh": "RT (右扳机)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1736,
+    "zh": "测试结果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1737,
+    "zh": "右摇杆X轴反向",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1738,
+    "zh": "右摇杆Y轴反向",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1739,
+    "zh": "左摇杆X轴反向",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1740,
+    "zh": "左摇杆Y轴反向",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1741,
+    "zh": "产品外观预览",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1742,
+    "zh": "手柄固件版本：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1743,
+    "zh": "图表加载失败，请重试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1744,
+    "zh": "关闭连击",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1745,
+    "zh": "将所有连击按键关闭，是否继续？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1746,
+    "zh": "将所有改建设置恢复为默认值，是否继续？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1747,
+    "zh": "将当前改建设置恢复为默认值，是否继续？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1748,
+    "zh": "宏已保存",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1749,
+    "zh": "保存宏失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1750,
+    "zh": " 查看详情 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1751,
+    "zh": " 此宏文件为空，请先在宏设置中编辑 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1752,
+    "zh": "对话 #",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1753,
+    "zh": "当前设备类型：手柄\\n",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1754,
+    "zh": "AI生成宏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1755,
+    "zh": "网络请求失败，建议点击\"新建对话\"重新开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1756,
+    "zh": "AI 服务异常: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1757,
+    "zh": "未知",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1758,
+    "zh": "AI返回的数据不是手柄宏格式，请确保AI返回包含macro_name和macro字段的手柄宏数据",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1759,
+    "zh": "AI返回的数据格式不正确，请重新生成手柄宏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1760,
+    "zh": "创建失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1761,
+    "zh": "切换失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1762,
+    "zh": "切换配置失败: 配置项无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1763,
+    "zh": "切换配置失败: 未找到该配置或配置数据无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1764,
+    "zh": "切换配置成功至",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1765,
+    "zh": "切换配置失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1766,
+    "zh": "配置不存在或已损坏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1767,
+    "zh": "宏数据格式无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1768,
+    "zh": "未找到 id ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1769,
+    "zh": " 对应的宏，无法更新",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1770,
+    "zh": " 对应的宏，无法删除",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1771,
+    "zh": "不支持的鼠标类型",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1772,
+    "zh": "正在应用配置...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1773,
+    "zh": "配置数据不完整，无法应用",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1774,
+    "zh": "应用失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1775,
+    "zh": " 模式，正在重新加载数据...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1776,
+    "zh": "（演示模式）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1777,
+    "zh": "缺少必要参数：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1778,
+    "zh": "（图片原始尺寸和容器尺寸均需传入）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1779,
+    "zh": " 必须是正数（当前值：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1780,
+    "zh": "返回",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1781,
+    "zh": "我知道了",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1782,
+    "zh": "继续",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1783,
+    "zh": "演示模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1784,
+    "zh": "正在加载设备数据",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1785,
+    "zh": "无法解析设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1786,
+    "zh": "接收器配对",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1787,
+    "zh": "固件升级入口",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1788,
+    "zh": "关闭精选推荐",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1789,
+    "zh": "关闭此次精选推荐，您可以在设置页面永久开启或关闭精选推荐",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1790,
+    "zh": "manifest 需 kind=local-bundle 且提供 bundleZipUrl",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1791,
+    "zh": "本地 bundle 仅 Electron 环境支持",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1792,
+    "zh": "主进程未返回 bundlePath",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1793,
+    "zh": "manifest 需 kind=via-json 且提供 configUrl",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1794,
+    "zh": "下载配置失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1795,
+    "zh": "manifest 需 kind=remote-web 且提供 entryUrl",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1796,
+    "zh": "未找到该插件的安装记录，请刷新插件市场后重试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1797,
+    "zh": "删除插件目录失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1798,
+    "zh": "VIA JSON 内容异常，请重新加载正确的JSON文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1799,
+    "zh": "VIA 配置键盘，需加载JSON格式文件使用",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1800,
+    "zh": "VIA JSON 异常",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1801,
+    "zh": "当前设备保存的 VIA JSON 内容异常，已清除本地缓存。请重新选择正确的 JSON 文件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1802,
+    "zh": "重新选择",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1803,
+    "zh": "当前设备保存的 VIA JSON 无法读取，已清除本地缓存。请重新选择正确的 JSON 文件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1804,
+    "zh": "当前设备保存的 VIA JSON 格式异常，需包含 matrix.rows / matrix.cols 及 layouts.keymap。请重新选择正确的 JSON 文件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1805,
+    "zh": "格式错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1806,
+    "zh": "」不是有效的 VIA definition JSON（需包含 matrix.rows/cols 及 layouts.keymap）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1807,
+    "zh": "确认上传",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1808,
+    "zh": "确认使用文件「",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1809,
+    "zh": "」并进入配置？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1810,
+    "zh": "JSON 解析失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1811,
+    "zh": "」不是有效的 JSON 文件，请重新选择。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1812,
+    "zh": " 立即加载 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1813,
+    "zh": "正在连接…",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1814,
+    "zh": "灯光秀",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1815,
+    "zh": "速度应为 30–300 BPM",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1816,
+    "zh": "休止",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1817,
+    "zh": "缺少音符时值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1818,
+    "zh": "音符时值应大于 0 且不超过 128 拍",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1819,
+    "zh": "普通音 · 白色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1820,
+    "zh": "升调 · 粉色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1821,
+    "zh": "降调 · 绿色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1822,
+    "zh": "半音 · 蓝色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1823,
+    "zh": "红黄蓝",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1824,
+    "zh": "绿蓝粉",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1825,
+    "zh": "普通 · 不按鼠标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1826,
+    "zh": "低八度 · 左键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1827,
+    "zh": "高八度 · 右键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1828,
+    "zh": "升半音 · 中键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1829,
+    "zh": "无法识别：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1830,
+    "zh": "未命名曲谱",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1831,
+    "zh": "一步一步，把旋律拼出来",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1832,
+    "zh": "不用会弹琴。点音符听声音，排好顺序，再试听整段。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1833,
+    "zh": "曲名",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1834,
+    "zh": "给这段旋律起个名字",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1835,
+    "zh": "备注",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1836,
+    "zh": "来源、作者或练习心得",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1837,
+    "zh": "旋律画布 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1838,
+    "zh": " 个音符 / 休止",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1839,
+    "zh": "点击选中并试听 · 拖动调整顺序 · 新音符插在选中项后",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1840,
+    "zh": "从第一个音开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1841,
+    "zh": "点击下方 1–7 添加音符，也可以展开文字谱粘贴已有简谱。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1842,
+    "zh": " 个，",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1843,
+    "zh": " 拍",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1844,
+    "zh": "添加音符",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1845,
+    "zh": " 点击试听",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1846,
+    "zh": "新增音调",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1847,
+    "zh": "新增时值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1848,
+    "zh": "添加到末尾",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1849,
+    "zh": "音符设置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1850,
+    "zh": "音调",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1851,
+    "zh": "时值（拍）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1852,
+    "zh": "2 拍表示把这个音持续两拍；休止表示不发声。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1853,
+    "zh": "← 前移",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1854,
+    "zh": "后移 →",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1855,
+    "zh": "复制音符",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1856,
+    "zh": "删除音符",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1857,
+    "zh": "选中画布上的音符，可以改音高、调时值。手机上也能用前移 / 后移调整顺序。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1858,
+    "zh": "■ 停止试听",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1859,
+    "zh": "▶ 试听整段",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1860,
+    "zh": "从选中处听",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1861,
+    "zh": "速度 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1862,
+    "zh": " 秒",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1863,
+    "zh": "文字谱 / 粘贴简谱",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1864,
+    "zh": "支持数字或按键；↑ 高音、↓ 低音、# 半音，- 休止，— 延音。例如：1 1 5:2 - 6↑。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1865,
+    "zh": "用文字谱替换画布（可撤销）",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1866,
+    "zh": "口风琴试听 · ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1867,
+    "zh": "MIDI 转为当前跟练旋律编辑",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1868,
+    "zh": "保存后可跟练",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1869,
+    "zh": "应用到演奏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1870,
+    "zh": "保存曲谱",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1871,
+    "zh": "设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1872,
+    "zh": "MIDI 数据不完整",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1873,
+    "zh": "MIDI 区块长度超出文件范围",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1874,
+    "zh": "MIDI 变长整数超过 4 字节",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1875,
+    "zh": "MIDI SMPTE 时间格式无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1876,
+    "zh": "MIDI 每拍精度不能为 0",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1877,
+    "zh": "曲谱序列",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1878,
+    "zh": "无法保存删除结果，请检查浏览器存储权限后重试。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1879,
+    "zh": "屏幕与声音模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1880,
+    "zh": "关闭演奏声音",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1881,
+    "zh": "暂停",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1882,
+    "zh": "继续演奏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1883,
+    "zh": "开始跟练",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1884,
+    "zh": "开始演奏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1885,
+    "zh": "后台监听启动失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1886,
+    "zh": "自由演奏：按下音符键即可发声",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1887,
+    "zh": "保存失败，请检查浏览器存储权限；编谱内容仍保留在工坊中。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1888,
+    "zh": "曲谱已保存到本机",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1889,
+    "zh": "曲谱已应用，可以开始跟练",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1890,
+    "zh": "当前浏览器不支持连接键盘，请使用 Chrome 或 Edge",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1891,
+    "zh": "未找到可用键盘。请在弹窗中选择 ATK 键盘，并确认已用数据线连接。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1892,
+    "zh": "设备识别失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1893,
+    "zh": "先按住对应鼠标键，再按亮起的琴键。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1894,
+    "zh": "左键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1895,
+    "zh": "右键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1896,
+    "zh": "中键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1897,
+    "zh": "导入曲谱",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1898,
+    "zh": "不是有效的 MIDI 文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1899,
+    "zh": "MIDI 文件头无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1900,
+    "zh": "MIDI 音轨区块无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1901,
+    "zh": "轨道 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1902,
+    "zh": "MIDI 缺少运行状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1903,
+    "zh": "MIDI 速度事件长度无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1904,
+    "zh": "MIDI 速度不能为 0",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1905,
+    "zh": "MIDI 含不支持的系统事件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1906,
+    "zh": "MIDI 事件数据无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1907,
+    "zh": "MIDI 中没有可识别的音符",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1908,
+    "zh": "MIDI 解析失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1909,
+    "zh": "曲谱中有超出当前按键音域的音符，请选择其他轨道或使用自动演奏试听。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1910,
+    "zh": "已暂停",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1911,
+    "zh": "无法开始后台控制：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1912,
+    "zh": " · 下一拍 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1913,
+    "zh": "设备不可用，请重新扫描或检查固件版本",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1914,
+    "zh": "设备布局中未找到 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1915,
+    "zh": " 键，无法联动灯效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1916,
+    "zh": "设备缺少灯位布局",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1917,
+    "zh": "灯效发送失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1918,
+    "zh": "提示灯已停止，未能恢复原灯效，请在设备页重新选择灯效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1919,
+    "zh": "壁纸缺少下载地址",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1920,
+    "zh": "后退",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1921,
+    "zh": "前进",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1922,
+    "zh": "键盘测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1923,
+    "zh": "鼠标测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1924,
+    "zh": "HID 设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1925,
+    "zh": "按键历史",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1926,
+    "zh": "按下任意键开始测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1927,
+    "zh": "已测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1928,
+    "zh": "总键数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1929,
+    "zh": "重置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1930,
+    "zh": "由于浏览器 API 限制，部分按键无法触发",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1931,
+    "zh": "按下次数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1932,
+    "zh": "抬起次数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1933,
+    "zh": "最小按下间隔",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1934,
+    "zh": "最小按下-抬起",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1935,
+    "zh": "双击次数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1936,
+    "zh": "滚轮 ↑",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1937,
+    "zh": "滚轮 ↓",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1938,
+    "zh": "≈ 回报率",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1939,
+    "zh": "双击阈值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1940,
+    "zh": "在此区域内操作鼠标进行测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1941,
+    "zh": "鼠标位置追踪 & 异常检测说明",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1942,
+    "zh": "实时坐标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1943,
+    "zh": "滚轮测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1944,
+    "zh": " 位置 X: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1945,
+    "zh": "滚动滚轮移动浮标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1946,
+    "zh": "异常检测",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1947,
+    "zh": "检测窗口: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1948,
+    "zh": "正常双击: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1949,
+    "zh": "异常双击: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1950,
+    "zh": " 检测到 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1951,
+    "zh": " 次异常双击 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1952,
+    "zh": "已支持",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1953,
+    "zh": " 个接口)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1954,
+    "zh": "断开",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1955,
+    "zh": "切换设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1956,
+    "zh": "选择设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1957,
+    "zh": "点击「选择设备」开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1958,
+    "zh": " 接口",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1959,
+    "zh": "选择 HID 设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1960,
+    "zh": "未发现 HID 设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1961,
+    "zh": " 个接口",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1962,
+    "zh": " 确认 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1963,
+    "zh": "探索",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1964,
+    "zh": "曲谱演奏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1965,
+    "zh": "托盘View",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1966,
+    "zh": "未找到设备类型 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1967,
+    "zh": " 的处理器",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1968,
+    "zh": "[BYKB] 主页 connect 超时",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1969,
+    "zh": "演示配置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1970,
+    "zh": "未选择文件",
+    "ctx": "device-data-io-BnGUAznm.js"
+  },
+  {
+    "id": 1971,
+    "zh": "setting.Hex80刷固件工具",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1972,
+    "zh": "setting.EDGE63刷固件工具",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1973,
+    "zh": "setting.RS6刷固件工具",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1974,
+    "zh": "图层_1",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1975,
+    "zh": "图层 1",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1976,
+    "zh": "请求参数有误，请检查后重试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1977,
+    "zh": "登录已过期，请重新登录",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1978,
+    "zh": "没有权限执行此操作",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1979,
+    "zh": "请求的内容不存在",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1980,
+    "zh": "请求超时，请稍后重试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1981,
+    "zh": "操作过于频繁，请稍后再试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1982,
+    "zh": "服务器繁忙，请稍后重试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1983,
+    "zh": "请求失败，请稍后重试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1984,
+    "zh": "网络连接失败，请检查网络后重试",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1985,
+    "zh": "首页卡片",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1986,
+    "zh": "设备侧边栏",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1987,
+    "zh": "顶部导航栏",
+    "ctx": "event-DkVXqcRF.js"
+  },
+  {
+    "id": 1988,
+    "zh": "将下列文本翻译为中文，只输出译文：",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1989,
+    "zh": "用要点列表总结下列文本：",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1990,
+    "zh": "润色下列文本，保持原意，只输出结果：",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1991,
+    "zh": "【演示】未配置 AI 地址。",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1992,
+    "zh": "[自定义]",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1993,
+    "zh": "AI 请求失败: ",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1994,
+    "zh": "AI 返回格式无效",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1995,
+    "zh": "划词（HUB 外）",
+    "ctx": "FloatingSelectionOverlayPage-SpnACQEq.js"
+  },
+  {
+    "id": 1996,
+    "zh": "翻译",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 1997,
+    "zh": "总结",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 1998,
+    "zh": "润色",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 1999,
+    "zh": "搜索",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 2000,
+    "zh": "划词翻译默认关闭（请在设置中启用）",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 2001,
+    "zh": "主进程未能保存划词开关，请重试",
+    "ctx": "floatingToolbar.store-DP2zAdTQ.js"
+  },
+  {
+    "id": 2002,
+    "zh": "划词展示（HUB 选区 / 划选松手 / 复制后 / 辅助快捷键）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2003,
+    "zh": "双击 Ctrl 显示（约 450ms 内连按两次 Ctrl）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2004,
+    "zh": "IPC 正常（主进程已响应）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2005,
+    "zh": "IPC 失败：",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2006,
+    "zh": "当前不是 Electron 壳，主进程 IPC 不可用。请用 ATK HUB 客户端打开。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2007,
+    "zh": "【HUB 页面选区】长度 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2008,
+    "zh": "已读到选区 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2009,
+    "zh": "当前无选区：请先在 HUB 里用鼠标拖选一段文字，再点本按钮",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2010,
+    "zh": "【剪贴板】长度 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2011,
+    "zh": "剪贴板长度 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2012,
+    "zh": "（请先在任意软件 Ctrl+C 复制，再点本按钮）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2013,
+    "zh": "已获取主进程状态",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2014,
+    "zh": "模拟复制得到 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2015,
+    "zh": "未取到文本：请确认前台窗口里有选区，或先在外部 Ctrl+C 后用「读取剪贴板」",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2016,
+    "zh": "主进程拒绝预览",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2017,
+    "zh": "已请求主进程弹出独立浮窗。请看屏幕是否出现置顶小窗（可能被其它窗口挡住）。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2018,
+    "zh": "仅 Electron 客户端可弹出真实独立浮窗。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2019,
+    "zh": "划词翻译已关闭（请勾选「启用划词翻译」）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2020,
+    "zh": "HUB 内：选中文本即弹出；其它软件：已关闭（请开启「在其它软件中启用划词翻译」）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2021,
+    "zh": "HUB 内：选中文本即弹出（已关闭，与「双击 Ctrl」互斥）；其它软件：双击 Ctrl 取词",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2022,
+    "zh": "划选松手",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2023,
+    "zh": "复制后",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2024,
+    "zh": "辅助快捷键 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2025,
+    "zh": "（仅 HUB 内划词；其它软件未开取词方式）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2026,
+    "zh": "（请至少开启一项：划选松手 / 复制后 / 辅助快捷键）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2027,
+    "zh": "HUB 内：选中文本即弹出；其它软件：",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2028,
+    "zh": "请先勾选「启用划词翻译」",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2029,
+    "zh": "注册失败",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2030,
+    "zh": "已保存辅助快捷键 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2031,
+    "zh": "已保存快捷键组合；需勾选「可选：辅助快捷键」后才会注册生效",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2032,
+    "zh": "请使用 Ctrl/⌘、Shift、Alt 与字母或 F 键等组合（勿单键）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2033,
+    "zh": "跟随选区",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2034,
+    "zh": "顶部固定",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2035,
+    "zh": "底部固定",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2036,
+    "zh": "跟随 Hub",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2037,
+    "zh": "深色",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2038,
+    "zh": "浅色",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2039,
+    "zh": "HUB 内划词（与有道一致：只选中就出现）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2040,
+    "zh": " 在 HUB 页面里",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2041,
+    "zh": "鼠标划选文字松手后",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2042,
+    "zh": "即出现紧贴选区的小条，",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2043,
+    "zh": "无需 Ctrl+C、无需额外快捷键",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2044,
+    "zh": "。若未出现，请确认已勾选「在 HUB 窗口内选中文本时自动弹出」，且位置设为「跟随选区」。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2045,
+    "zh": "其它软件里划词（仅 Windows，对标有道）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2046,
+    "zh": "推荐",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2047,
+    "zh": "：开启「",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2048,
+    "zh": "划选松手即取词",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2049,
+    "zh": "」——在其它窗口里用鼠标",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2050,
+    "zh": "拖选文字并松开左键",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2051,
+    "zh": "，HUB 会模拟 Ctrl+C 并弹窗（需 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2052,
+    "zh": " 依赖），行为接近有道「只选中就出条」。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2053,
+    "zh": " 开启「在其它软件中启用划词翻译」后，在下方",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2054,
+    "zh": "下拉框",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2055,
+    "zh": "中选择",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2056,
+    "zh": "划词展示",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2057,
+    "zh": "或",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2058,
+    "zh": "双击 Ctrl",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2059,
+    "zh": "（二选一）。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2060,
+    "zh": "点选即写入主进程并生效",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2061,
+    "zh": "，本弹窗",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2062,
+    "zh": "没有单独「保存」按钮",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2063,
+    "zh": " 选「划词」时可组合复制后 / 辅助快捷键；选「双击 Ctrl」时其它软件侧仅双击取词，并自动关闭 HUB 内选区弹出。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2064,
+    "zh": " 部分游戏/全屏软件可能拦截钩子或模拟按键；若无效请关闭冲突软件或改用复制。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2065,
+    "zh": "启用划词翻译（总开关：关闭后 HUB 内与其它软件均不取词）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2066,
+    "zh": "在其它软件中启用划词翻译（主进程；需先开启上方总开关）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2067,
+    "zh": "其它软件取词方式（二选一）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2068,
+    "zh": "切换后立即生效，无需保存",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2069,
+    "zh": " 当前为",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2070,
+    "zh": "：在约 450ms 内连按两次左/右 Ctrl，对前台选区模拟复制并弹出（HUB 内走页面条，外部走独立置顶浮窗）。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2071,
+    "zh": "在 HUB 窗口内选中文本时自动弹出（默认开启）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2072,
+    "zh": " 划词展示下：默认「划选松手」即可弹窗；可选复制后 / 辅助快捷键。依赖 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2073,
+    "zh": "（主进程诊断里 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2074,
+    "zh": " 应为 true）。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2075,
+    "zh": "划选松手即取词（HUB 外）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2076,
+    "zh": "：在其它软件里",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2077,
+    "zh": "拖选文字后松开左键",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2078,
+    "zh": "即模拟复制并弹窗（依赖 uiohook-napi，安装后需重启 HUB）。若与拖拽冲突可关闭。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2079,
+    "zh": "取词后恢复剪贴板",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2080,
+    "zh": "（默认开）：划词 / 双击 Ctrl 取词会模拟复制，会改写剪贴板。开启后会在取词前快照、取词后还原，",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2081,
+    "zh": "保留你此前复制的内容",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2082,
+    "zh": "。若你希望剪贴板始终等于当前选区（与手动 Ctrl+C 一致），可关闭此项。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2083,
+    "zh": "复制后自动弹出",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2084,
+    "zh": "（默认关）：在其它软件里 Ctrl+C 后根据剪贴板打开小窗。仅划词时请勿勾选，避免与「仅划选唤醒」冲突。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2085,
+    "zh": "可选：辅助快捷键（划选后按一次组合键，由 HUB 模拟 Ctrl+C）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2086,
+    "zh": "辅助快捷键（点击输入框后按下组合键）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2087,
+    "zh": "例如 Ctrl+Shift+F12",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2088,
+    "zh": " 当前注册：",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2089,
+    "zh": "固定显示至手动关闭（关闭自动隐藏计时）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2090,
+    "zh": "工具按钮",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2091,
+    "zh": "位置",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2092,
+    "zh": "主题",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2093,
+    "zh": "缩放",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2094,
+    "zh": "自动隐藏（毫秒，0=仅随选区消失）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2095,
+    "zh": "AI 基地址（留空则演示模式）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2096,
+    "zh": "AI 路径",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2097,
+    "zh": "API Key（可选，本地存储）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2098,
+    "zh": "排查：能否取到划词内容（请按顺序试）",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2099,
+    "zh": "：点「测试主进程通信」——失败则未在 Electron 内或未正确打包主进程。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2100,
+    "zh": "② HUB 内选区",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2101,
+    "zh": "：在本窗口",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2102,
+    "zh": "先拖选一段字",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2103,
+    "zh": "，再点「读取当前页面选区」——应显示字数与正文。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2104,
+    "zh": "③ 剪贴板",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2105,
+    "zh": "：打开记事本，选中字并按 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2106,
+    "zh": "，回到 HUB 点「读取系统剪贴板」——应能看到刚复制的内容。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2107,
+    "zh": "④ 模拟复制",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2108,
+    "zh": "：在记事本选中字，",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2109,
+    "zh": "不要点 HUB",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2110,
+    "zh": "，按已开启的辅助快捷键（或 Alt+Tab 保持记事本前台后尽快点下面按钮仍可能失败）；最稳是③。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2111,
+    "zh": "⑤ 真窗预览",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2112,
+    "zh": "：点",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2113,
+    "zh": "「弹出真实独立浮窗」",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2114,
+    "zh": "——主进程 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2115,
+    "zh": "，与剪贴板无关。本按钮会",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2116,
+    "zh": "临时出现在任务栏/Alt+Tab",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2117,
+    "zh": "（标题「划词 · 独立浮窗」），便于查找；正式划词浮窗默认仍不在任务栏。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2118,
+    "zh": " 测试主进程通信 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2119,
+    "zh": " 读取当前页面选区 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2120,
+    "zh": " 读取系统剪贴板 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2121,
+    "zh": " 主进程状态 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2122,
+    "zh": " 执行一次模拟复制并读剪贴板 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2123,
+    "zh": " 弹出真实独立浮窗（主进程） ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2124,
+    "zh": "诊断结果将显示在这里。也可打开开发者工具 (F12) 查看 [floating-toolbar] 日志。",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2125,
+    "zh": " 说明：其它软件取词方式请在「其它软件取词方式」下拉框中选择；HUB 内为选区检测；划词模式下可组合划选松手 / 复制后 / 辅助快捷键。 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2126,
+    "zh": " 恢复默认 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2127,
+    "zh": " 完成 ",
+    "ctx": "FloatingToolbarSettingsDialog-CDUJ9MA9.js"
+  },
+  {
+    "id": 2128,
+    "zh": "文件不是有效的 GIF 动画。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2129,
+    "zh": "GIF 没有可用的动画帧。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2130,
+    "zh": "GIF 分辨率过大，请缩小后导入。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2131,
+    "zh": "GIF 动画帧尺寸无效。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2132,
+    "zh": "GIF 动画过于复杂，请缩小尺寸或减少帧数后导入。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2133,
+    "zh": "GIF 画布初始化失败。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2134,
+    "zh": "导入 GIF",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2135,
+    "zh": "GIF 动画解析失败，文件可能已损坏。",
+    "ctx": "gif-import-Cb_-dH_2.js"
+  },
+  {
+    "id": 2136,
+    "zh": "待机",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2137,
+    "zh": "向右跑",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2138,
+    "zh": "向左跑",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2139,
+    "zh": "挥手",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2140,
+    "zh": "跳跃",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2141,
+    "zh": "沮丧",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2142,
+    "zh": "等待",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2143,
+    "zh": "原地跑",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2144,
+    "zh": "思考",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2145,
+    "zh": "用 Skill 生成桌宠素材",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2146,
+    "zh": "准备一张角色图片，让支持绘图的 AI 帮你制作动作素材。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2147,
+    "zh": "前往插件市场",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2148,
+    "zh": "获取 Skill：前往插件市场，查找“桌宠素材生成器 Skill”，下载素材包。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2149,
+    "zh": "添加到 AI：解压下载包，将包含 SKILL.md 的文件夹导入支持 Skills 的 AI 客户端；具体方式以该客户端说明为准。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2150,
+    "zh": "开始生成：提供一张角色参考图，并告诉 AI“使用 desktop-pet-materials 生成桌宠素材”。无需另填 API Key，AI 本身需要具备图片生成能力。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2151,
+    "zh": "检查并上传：检查透明边缘、内部镂空和动作效果，确认符合下方上传规格，再回到这里替换形象。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2152,
+    "zh": "素材已保存至：{path}",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2153,
+    "zh": "使用默认素材作为参考，通过 Skill 或提示词生成形象，检查后再上传。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2154,
+    "zh": "默认 ABY 素材",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2155,
+    "zh": "完整动画图集，可作为尺寸与动作排布参考。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2156,
+    "zh": "下载素材",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2157,
+    "zh": "AI 生成提示词",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2158,
+    "zh": "包含图片规格、动作流程与透明背景要求。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2159,
+    "zh": "复制提示词",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2160,
+    "zh": "查看提示词",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2161,
+    "zh": "上传自定义形象",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2162,
+    "zh": "PNG / WebP · 1536×1872 像素 · 8列9行 · 每帧192×208 · 不超过4 MB",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2163,
+    "zh": "正在上传…",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2164,
+    "zh": "选择图片并替换",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2165,
+    "zh": "提示词已复制。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2166,
+    "zh": "复制失败，请展开提示词后手动选择复制。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2167,
+    "zh": "素材下载失败，请重试。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2168,
+    "zh": "替换失败：请选择 PNG 或 WebP 图片。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2169,
+    "zh": "替换失败：图片不能超过 4 MB。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2170,
+    "zh": "替换失败：图片无法读取，请检查文件是否损坏。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2171,
+    "zh": "图片尺寸为 {width}×{height}，请使用 1536×1872 的完整动画图集（8 列 × 9 行，每帧 192×208）。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2172,
+    "zh": "形象替换失败，请重试；若仍失败，请更新或重启客户端。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2173,
+    "zh": "替换形象",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2174,
+    "zh": "互动与提示",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2175,
+    "zh": "桌面行为",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2176,
+    "zh": "正在加载宠物…",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2177,
+    "zh": "宠物加载失败，请重试显示；若仍失败，请重启客户端。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2178,
+    "zh": "选择你的小伙伴，用动作陪伴你的桌面时光。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2179,
+    "zh": "选择宠物",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2180,
+    "zh": "显示宠物",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2181,
+    "zh": "隐藏宠物",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2182,
+    "zh": "显示大小",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2183,
+    "zh": "始终置顶",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2184,
+    "zh": "鼠标穿透",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2185,
+    "zh": "自动切换动作",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2186,
+    "zh": "动作",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2187,
+    "zh": "重置位置",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2188,
+    "zh": "跟随键鼠互动",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2189,
+    "zh": "显示按键提示",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2190,
+    "zh": "独立显示按下的键名，不受「跟随键鼠互动」开关影响。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2191,
+    "zh": "等级",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2192,
+    "zh": "宠物名称",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2193,
+    "zh": "修改名字",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2194,
+    "zh": "给小伙伴取个名字",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2195,
+    "zh": "从一个专属名字开始，让它陪伴你的每一天。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2196,
+    "zh": "修改名字不会影响等级和成长进度。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2197,
+    "zh": "输入宠物名字",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2198,
+    "zh": "支持 1–20 个字符",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2199,
+    "zh": "请输入 1–20 个字符的名字，不含控制字符。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2200,
+    "zh": "保存名字",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2201,
+    "zh": "正在保存…",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2202,
+    "zh": "名字保存失败，请重试。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2203,
+    "zh": "显示桌面等级",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2204,
+    "zh": "陪伴成长",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2205,
+    "zh": "称号说明",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2206,
+    "zh": "称号随等级自动解锁，每只宠物独立成长。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2207,
+    "zh": "当前",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2208,
+    "zh": "已达到最高等级，感谢一路陪伴",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2209,
+    "zh": "初来乍到",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2210,
+    "zh": "熟悉伙伴",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2211,
+    "zh": "默契搭档",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2212,
+    "zh": "形影不离",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2213,
+    "zh": "最佳拍档",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2214,
+    "zh": "升到 Lv.{level}！",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2215,
+    "zh": "快速升级",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2216,
+    "zh": "重播升级特效",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2217,
+    "zh": "仅测试环境：显示宠物后，每次提升一级；满级可重播特效。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2218,
+    "zh": "按下键盘或鼠标按键时跳跃，移动鼠标时跟随跑动。停止操作后恢复原动作，开启鼠标穿透也能响应。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2219,
+    "zh": "键鼠监听暂不可用，请隐藏后重新显示宠物，或重启客户端。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2220,
+    "zh": "单击跳跃 · 双击挥手 · 按住拖动 · 右键设置",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2221,
+    "zh": "开启穿透后无法点击或拖动伙伴，可在此关闭穿透或重置位置。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2222,
+    "zh": "当前客户端未连接到桌宠功能，请更新客户端后重试。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2223,
+    "zh": "重新连接",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  }
+]

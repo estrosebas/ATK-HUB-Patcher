@@ -1,0 +1,3133 @@
+[
+  {
+    "id": 1566,
+    "zh": "THX 空间音效",
+    "en": "THX Spatial Audio",
+    "pt": "Áudio espacial THX"
+  },
+  {
+    "id": 1567,
+    "zh": "空间音效与场景增强",
+    "en": "Spatial audio and presets",
+    "pt": "Áudio espacial e predefinições"
+  },
+  {
+    "id": 1568,
+    "zh": "音频驱动",
+    "en": "Audio driver",
+    "pt": "Driver de áudio"
+  },
+  {
+    "id": 1569,
+    "zh": "卸载",
+    "en": "Uninstall",
+    "pt": "Desinstalar"
+  },
+  {
+    "id": 1570,
+    "zh": "将卸载 {target} 及其匹配的残留驱动包，相关音效将停用。这也可能影响使用同一驱动的有线和接收器连接。设备可能短暂断开，请等待卸载完成。",
+    "en": "This removes {target} and matching leftover driver packages and disables its effects. Wired and receiver connections using the same driver may also be affected. The device may briefly disconnect. Wait for removal to finish.",
+    "pt": "Isso remove {target} e os pacotes residuais correspondentes e desativa seus efeitos. Conexões por cabo e receptor que usam o mesmo driver também podem ser afetadas. O dispositivo pode desconectar brevemente. Aguarde a conclusão."
+  },
+  {
+    "id": 1571,
+    "zh": "驱动及匹配残留已卸载。可重新连接设备使用系统默认音频，或前往其他设置安装音效驱动。",
+    "en": "The driver and matching leftovers were removed. Reconnect to use system audio, or install an audio driver in Other Settings.",
+    "pt": "O driver e os resíduos correspondentes foram removidos. Reconecte para usar o áudio do sistema ou instale um driver de áudio em Outras configurações."
+  },
+  {
+    "id": 1572,
+    "zh": "驱动已卸载",
+    "en": "Driver uninstalled",
+    "pt": "Driver desinstalado"
+  },
+  {
+    "id": 1573,
+    "zh": "正在准备卸载工具",
+    "en": "Preparing removal tools",
+    "pt": "Preparando ferramentas de remoção"
+  },
+  {
+    "id": 1574,
+    "zh": "驱动已卸载，Windows 建议重启以完成后续处理。可以稍后重启。",
+    "en": "The driver was removed. Windows recommends a restart to finish processing. You can restart later.",
+    "pt": "Driver removido. O Windows recomenda reiniciar para concluir. Você pode reiniciar mais tarde."
+  },
+  {
+    "id": 1575,
+    "zh": "正在卸载驱动",
+    "en": "Uninstalling driver",
+    "pt": "Desinstalando driver"
+  },
+  {
+    "id": 1576,
+    "zh": "卸载 {target}？",
+    "en": "Uninstall {target}?",
+    "pt": "Desinstalar {target}?"
+  },
+  {
+    "id": 1577,
+    "zh": "待检测",
+    "en": "Not checked",
+    "pt": "Não verificado"
+  },
+  {
+    "id": 1578,
+    "zh": "无法确认驱动状态，请重新检测或前往其他设置",
+    "en": "Cannot confirm driver status. Check again or open Other settings.",
+    "pt": "Não foi possível confirmar o estado. Verifique novamente ou abra Outras configurações."
+  },
+  {
+    "id": 1579,
+    "zh": "正在检查安装结果",
+    "en": "Checking the installation result",
+    "pt": "Verificando o resultado da instalação"
+  },
+  {
+    "id": 1580,
+    "zh": "正在确认旧驱动已卸载",
+    "en": "Checking that the old driver was removed",
+    "pt": "Verificando se o driver antigo foi removido"
+  },
+  {
+    "id": 1581,
+    "zh": "查看状态",
+    "en": "View status",
+    "pt": "Ver status"
+  },
+  {
+    "id": 1582,
+    "zh": "正在执行当前步骤，耗时取决于 Windows",
+    "en": "Running this step. Duration depends on Windows.",
+    "pt": "Executando esta etapa. A duração depende do Windows."
+  },
+  {
+    "id": 1583,
+    "zh": "高",
+    "en": "High",
+    "pt": "Alto"
+  },
+  {
+    "id": 1584,
+    "zh": "历史固件",
+    "en": "Historical Firmware",
+    "pt": "Firmware histórico"
+  },
+  {
+    "id": 1585,
+    "zh": "历史版本",
+    "en": "Historical Versions",
+    "pt": "Versões históricas"
+  },
+  {
+    "id": 1586,
+    "zh": "桌宠",
+    "en": "Desktop Pet",
+    "pt": "Pet de desktop"
+  },
+  {
+    "id": 1587,
+    "zh": "混轴",
+    "en": "Hybrid Shaft",
+    "pt": "Eixo híbrido"
+  },
+  {
+    "id": 1588,
+    "zh": "我已阅读并同意",
+    "en": "I Have Read and Agree",
+    "pt": "Li e concordo"
+  },
+  {
+    "id": 1589,
+    "zh": "导入配置",
+    "en": "Import Config",
+    "pt": "Importar configuração"
+  },
+  {
+    "id": 1590,
+    "zh": "导入配置失败无法匹配数据",
+    "en": "Import Config Failed, Data Mismatch",
+    "pt": "Falha ao importar configuração, dados não correspondentes"
+  },
+  {
+    "id": 1591,
+    "zh": "导入中",
+    "en": "Importing",
+    "pt": "Importando"
+  },
+  {
+    "id": 1592,
+    "zh": "导入成功",
+    "en": "Importing Success",
+    "pt": "Importação bem-sucedida"
+  },
+  {
+    "id": 1593,
+    "zh": "全局",
+    "en": "All",
+    "pt": "Global"
+  },
+  {
+    "id": 1594,
+    "zh": "全局设置",
+    "en": "All Setting",
+    "pt": "Configurações globais"
+  },
+  {
+    "id": 1595,
+    "zh": "BUG反馈",
+    "en": "Bug Feedback",
+    "pt": "Feedback de bug"
+  },
+  {
+    "id": 1596,
+    "zh": "键盘校准",
+    "en": "Keyboard Calibration",
+    "pt": "Calibração do teclado"
+  },
+  {
+    "id": 1597,
+    "zh": "灯效颜色",
+    "en": "Light Effect Color",
+    "pt": "Cor do Efeito de Luz"
+  },
+  {
+    "id": 1598,
+    "zh": "配置管理",
+    "en": "Configuration Management",
+    "pt": "Gerenciamento de Configurações"
+  },
+  {
+    "id": 1599,
+    "zh": "游戏预设",
+    "en": "Game Presets",
+    "pt": "Predefinições de Jogo"
+  },
+  {
+    "id": 1600,
+    "zh": "常规参数",
+    "en": "General Parameters",
+    "pt": "Parâmetros gerais"
+  },
+  {
+    "id": 1601,
+    "zh": "手柄模式",
+    "en": "Controller Mode",
+    "pt": "Modo de Controle"
+  },
+  {
+    "id": 1602,
+    "zh": "耳机",
+    "en": "Headset",
+    "pt": "Fones de Ouvido"
+  },
+  {
+    "id": 1603,
+    "zh": "耳机配置",
+    "en": "Headset Configuration",
+    "pt": "Configuração do Headset"
+  },
+  {
+    "id": 1604,
+    "zh": "手柄",
+    "en": "Controller",
+    "pt": "Controle"
+  },
+  {
+    "id": 1605,
+    "zh": "手柄配置",
+    "en": "Controller Configuration",
+    "pt": "Configuração do Controle"
+  },
+  {
+    "id": 1606,
+    "zh": "键盘配置",
+    "en": "Keyboard Configuration",
+    "pt": "Configuração do Teclado"
+  },
+  {
+    "id": 1607,
+    "zh": "灯光设置",
+    "en": "Light Setting",
+    "pt": "Configuração de Iluminação"
+  },
+  {
+    "id": 1608,
+    "zh": "灯光秀",
+    "en": "Light Show",
+    "pt": "Show de Luz"
+  },
+  {
+    "id": 1609,
+    "zh": "灯效模式",
+    "en": "Lighting Effect Mode",
+    "pt": "Modo de Efeito de Iluminação"
+  },
+  {
+    "id": 1610,
+    "zh": "鼠标",
+    "en": "Mouse",
+    "pt": "Mouse"
+  },
+  {
+    "id": 1611,
+    "zh": "高级设置",
+    "en": "Advanced Settings",
+    "pt": "Configurações avançadas"
+  },
+  {
+    "id": 1612,
+    "zh": "鼠标配置",
+    "en": "Mouse Configuration",
+    "pt": "Configuração do Mouse"
+  },
+  {
+    "id": 1613,
+    "zh": "参数设置",
+    "en": "Parameter Settings",
+    "pt": "Configurações de parâmetros"
+  },
+  {
+    "id": 1614,
+    "zh": "轴体更换注意事项",
+    "en": "Precautions for Axis Replacement",
+    "pt": "Preocupações com a substituição do eixo"
+  },
+  {
+    "id": 1615,
+    "zh": "RGB动画",
+    "en": "RGB Animation",
+    "pt": "Animação RGB"
+  },
+  {
+    "id": 1616,
+    "zh": "首页",
+    "en": "Home",
+    "pt": "Início"
+  },
+  {
+    "id": 1617,
+    "zh": "屏幕设置",
+    "en": "Screen Settings",
+    "pt": "Configurações da tela"
+  },
+  {
+    "id": 1618,
+    "zh": "声音设置",
+    "en": "Sound Settings",
+    "pt": "Configurações de som"
+  },
+  {
+    "id": 1619,
+    "zh": "虚拟7.1音效",
+    "en": "Virtual 7.1 Sound",
+    "pt": "Som virtual 7.1"
+  },
+  {
+    "id": 1620,
+    "zh": "触发设置",
+    "en": "Trigger Settings",
+    "pt": "Configurações do gatilho"
+  },
+  {
+    "id": 1621,
+    "zh": "使用指南",
+    "en": "User Guide",
+    "pt": "Guia de uso"
+  },
+  {
+    "id": 1622,
+    "zh": "音量/均衡器",
+    "en": "Volume/Equalizer",
+    "pt": "Volume/Equalizador"
+  },
+  {
+    "id": 1623,
+    "zh": "键盘固件版本",
+    "en": "Keyboard Firmware Version",
+    "pt": "Versão do firmware do teclado"
+  },
+  {
+    "id": 1624,
+    "zh": "DPI循环",
+    "en": "DPI Cycle",
+    "pt": "Ciclo DPI"
+  },
+  {
+    "id": 1625,
+    "zh": "DPI按键",
+    "en": "DPI Key",
+    "pt": "Tecla DPI"
+  },
+  {
+    "id": 1626,
+    "zh": "灯光模式前进",
+    "en": "Advance Light Mode",
+    "pt": "Avançar modo de luz"
+  },
+  {
+    "id": 1627,
+    "zh": "高级键开关模式",
+    "en": "Advanced Key Switch Mode",
+    "pt": "Modo Avançado de Chave de Tecla"
+  },
+  {
+    "id": 1628,
+    "zh": "媒体",
+    "en": "Media",
+    "pt": "Mídia"
+  },
+  {
+    "id": 1629,
+    "zh": "背光开关",
+    "en": "Backlight Switch",
+    "pt": "Interruptor de Luz de Fundo"
+  },
+  {
+    "id": 1630,
+    "zh": "后退",
+    "en": "Back",
+    "pt": "Retroceder"
+  },
+  {
+    "id": 1631,
+    "zh": "蓝牙1",
+    "en": "Bluetooth 1",
+    "pt": "Bluetooth 1"
+  },
+  {
+    "id": 1632,
+    "zh": "蓝牙2",
+    "en": "Bluetooth 2",
+    "pt": "Bluetooth 2"
+  },
+  {
+    "id": 1633,
+    "zh": "蓝牙3",
+    "en": "Bluetooth 3",
+    "pt": "Bluetooth 3"
+  },
+  {
+    "id": 1634,
+    "zh": "亮度-",
+    "en": "Brightness-",
+    "pt": "Brilho-"
+  },
+  {
+    "id": 1635,
+    "zh": "亮度+",
+    "en": "Brightness+",
+    "pt": "Brilho+"
+  },
+  {
+    "id": 1636,
+    "zh": "组合键",
+    "en": "Combination Key",
+    "pt": "Tecla de Combinaison"
+  },
+  {
+    "id": 1637,
+    "zh": "同时按下两个或多个键以执行特定功能的操作",
+    "en": "Operation where two or more keys are pressed simultaneously to perform a specific function",
+    "pt": "Operação na qual duas ou mais teclas são pressionadas simultaneamente para executar uma função específica"
+  },
+  {
+    "id": 1638,
+    "zh": "同时按下最多两个键以执行特定功能的操作",
+    "en": "Operation where up to two keys are pressed simultaneously to perform a specific function",
+    "pt": "Operação na qual até duas teclas são pressionadas simultaneamente para executar uma função específica"
+  },
+  {
+    "id": 1639,
+    "zh": "计算器",
+    "en": "Calculator",
+    "pt": "Calculadora"
+  },
+  {
+    "id": 1640,
+    "zh": "板载配置",
+    "en": "Config File",
+    "pt": "Arquivo de Configuração"
+  },
+  {
+    "id": 1641,
+    "zh": "板载配置循环",
+    "en": "Config File Cycle",
+    "pt": "Ciclo de Arquivo de Configuração"
+  },
+  {
+    "id": 1642,
+    "zh": "切换板载配置{index}",
+    "en": "Switch Config File {index}",
+    "pt": "Alternar Arquivo de Configuração {index}"
+  },
+  {
+    "id": 1643,
+    "zh": "板载配置-",
+    "en": "Config File-",
+    "pt": "Arquivo de Configuração-"
+  },
+  {
+    "id": 1644,
+    "zh": "板载配置+",
+    "en": "Config File+",
+    "pt": "Arquivo de Configuração+"
+  },
+  {
+    "id": 1645,
+    "zh": "新建快捷指令",
+    "en": "Create Macro",
+    "pt": "Criar Macro"
+  },
+  {
+    "id": 1646,
+    "zh": "禁用",
+    "en": "Disable",
+    "pt": "Desativar"
+  },
+  {
+    "id": 1647,
+    "zh": "文件夹",
+    "en": "Explorer",
+    "pt": "Explorer"
+  },
+  {
+    "id": 1648,
+    "zh": "收藏夹",
+    "en": "Favorites",
+    "pt": "Favoritos"
+  },
+  {
+    "id": 1649,
+    "zh": "火力键",
+    "en": "Flame Key",
+    "pt": "Tecla Flame"
+  },
+  {
+    "id": 1650,
+    "zh": "根据设置的间隔和次数持续设置按键，在游戏中实现快速连发操作",
+    "en": "Continuously activate the key according to the set interval and number of times to achieve rapid consecutive presses in games",
+    "pt": "Ative a tecla continuamente de acordo com o intervalo e o número de vezes configurados para obter presses rápidos consecutivos em jogos"
+  },
+  {
+    "id": 1651,
+    "zh": "功能键",
+    "en": "Function Keys",
+    "pt": "Teclas de Função"
+  },
+  {
+    "id": 1652,
+    "zh": "默认功能",
+    "en": "Default Function",
+    "pt": "Função Padrão"
+  },
+  {
+    "id": 1653,
+    "zh": "主页",
+    "en": "Homepage",
+    "pt": "Página Inicial"
+  },
+  {
+    "id": 1654,
+    "zh": "键盘用户键",
+    "en": "Keyboard User Keys",
+    "pt": "Teclas de Usuário do Teclado"
+  },
+  {
+    "id": 1655,
+    "zh": "按键",
+    "en": "Key",
+    "pt": "Tecla"
+  },
+  {
+    "id": 1656,
+    "zh": "灯效功能键",
+    "en": "Light Effect Key",
+    "pt": "Tecla de Efeito de Luz"
+  },
+  {
+    "id": 1657,
+    "zh": "键盘",
+    "en": "Keyboard",
+    "pt": "Teclado"
+  },
+  {
+    "id": 1658,
+    "zh": "灯光",
+    "en": "Lighting",
+    "pt": "Iluminação"
+  },
+  {
+    "id": 1659,
+    "zh": "启动台（macOS）",
+    "en": "Launchpad (macOS)",
+    "pt": "Launchpad (macOS)"
+  },
+  {
+    "id": 1660,
+    "zh": "层功能键",
+    "en": "Layer Function Key",
+    "pt": "Tecla de Função de Camada"
+  },
+  {
+    "id": 1661,
+    "zh": "左键",
+    "en": "Left Button",
+    "pt": "Botão Esquerdo"
+  },
+  {
+    "id": 1662,
+    "zh": "功能键效果",
+    "en": "Function Key Effect",
+    "pt": "Efeito da Tecla de Função"
+  },
+  {
+    "id": 1663,
+    "zh": "灯光亮度-",
+    "en": "Light Brightness-",
+    "pt": "Brilho da Luz-"
+  },
+  {
+    "id": 1664,
+    "zh": "灯光亮度+",
+    "en": "Light Brightness+",
+    "pt": "Brilho da Luz+"
+  },
+  {
+    "id": 1665,
+    "zh": "灯效颜色切换",
+    "en": "Light Effect Color Switch",
+    "pt": "Alternador de Cor do Efeito de Luz"
+  },
+  {
+    "id": 1666,
+    "zh": "灯效方向切换",
+    "en": "Light Effect Direction Switch",
+    "pt": "Alternador de Direção do Efeito de Luz"
+  },
+  {
+    "id": 1667,
+    "zh": "灯效速度-",
+    "en": "Light Effect Speed-",
+    "pt": "Velocidade do Efeito de Luz-"
+  },
+  {
+    "id": 1668,
+    "zh": "灯效速度+",
+    "en": "Light Effect Speed+",
+    "pt": "Velocidade do Efeito de Luz+"
+  },
+  {
+    "id": 1669,
+    "zh": "灯光模式切换",
+    "en": "Light Mode Switch",
+    "pt": "Alternar Modo de Luz"
+  },
+  {
+    "id": 1670,
+    "zh": "Mac模式",
+    "en": "Mac Mode",
+    "pt": "Modo Mac"
+  },
+  {
+    "id": 1671,
+    "zh": "快捷指令",
+    "en": "Shortcut Command",
+    "pt": "Atalho"
+  },
+  {
+    "id": 1672,
+    "zh": "邮件",
+    "en": "Mail",
+    "pt": "E-mail"
+  },
+  {
+    "id": 1673,
+    "zh": "播放器",
+    "en": "Media Player",
+    "pt": "Reprodutor de Mídia"
+  },
+  {
+    "id": 1674,
+    "zh": "中键",
+    "en": "Middle Key",
+    "pt": "Tecla do Meio"
+  },
+  {
+    "id": 1675,
+    "zh": "调度中心（macOS）",
+    "en": "Mission Control (macOS)",
+    "pt": "Mission Control (macOS)"
+  },
+  {
+    "id": 1676,
+    "zh": "鼠标键盘",
+    "en": "Mouse & Keyboard",
+    "pt": "Mouse e Teclado"
+  },
+  {
+    "id": 1677,
+    "zh": "多媒体",
+    "en": "Multimedia",
+    "pt": "Multimídia"
+  },
+  {
+    "id": 1678,
+    "zh": "静音",
+    "en": "Mute",
+    "pt": "Mudo"
+  },
+  {
+    "id": 1679,
+    "zh": "我的电脑",
+    "en": "My Computer",
+    "pt": "Meu Computador"
+  },
+  {
+    "id": 1680,
+    "zh": "下一首",
+    "en": "Next Track",
+    "pt": "Próxima faixa"
+  },
+  {
+    "id": 1681,
+    "zh": "播放/暂停",
+    "en": "Play/Pause",
+    "pt": "Tocar/Pausar"
+  },
+  {
+    "id": 1682,
+    "zh": "上一首",
+    "en": "Previous Track",
+    "pt": "Faixa anterior"
+  },
+  {
+    "id": 1683,
+    "zh": "配置切换",
+    "en": "Profile Switch",
+    "pt": "Trocar perfil"
+  },
+  {
+    "id": 1684,
+    "zh": "录制快捷指令",
+    "en": "Record Macro",
+    "pt": "Gravar macro"
+  },
+  {
+    "id": 1685,
+    "zh": "切换轮询率",
+    "en": "Switch Report Rate",
+    "pt": "Alternar taxa de relatório"
+  },
+  {
+    "id": 1686,
+    "zh": "轮询率循环",
+    "en": "Report Rate Loop",
+    "pt": "Loop taxa de relatório"
+  },
+  {
+    "id": 1687,
+    "zh": "切换轮询率{index}",
+    "en": "Switch Report Rate{index}",
+    "pt": "Alternar taxa de relatório{index}"
+  },
+  {
+    "id": 1688,
+    "zh": "轮询率-",
+    "en": "Report Rate-",
+    "pt": "Taxa de relatório-"
+  },
+  {
+    "id": 1689,
+    "zh": "轮询率+",
+    "en": "Report Rate+",
+    "pt": "Taxa de relatório+"
+  },
+  {
+    "id": 1690,
+    "zh": "恢复出厂设置",
+    "en": "Restore Factory Settings",
+    "pt": "Restaurar configurações de fábrica"
+  },
+  {
+    "id": 1691,
+    "zh": "恢复配置设置",
+    "en": "Restore Profile Settings",
+    "pt": "Restaurar configurações do perfil"
+  },
+  {
+    "id": 1692,
+    "zh": "灯光模式后退",
+    "en": "Reverse Light Mode",
+    "pt": "Modo de luz reversão"
+  },
+  {
+    "id": 1693,
+    "zh": "右键",
+    "en": "Right Click",
+    "pt": "Clique direito"
+  },
+  {
+    "id": 1694,
+    "zh": "左滚",
+    "en": "Roll Left",
+    "pt": "Rolar para a esquerda"
+  },
+  {
+    "id": 1695,
+    "zh": "右滚",
+    "en": "Roll Right",
+    "pt": "Rolar para a direita"
+  },
+  {
+    "id": 1696,
+    "zh": "RT模式",
+    "en": "RT Mode",
+    "pt": "Modo RT"
+  },
+  {
+    "id": 1697,
+    "zh": "屏幕亮度-",
+    "en": "Screen Brightness-",
+    "pt": "Brilho da tela-"
+  },
+  {
+    "id": 1698,
+    "zh": "屏幕亮度+",
+    "en": "Screen Brightness+",
+    "pt": "Brilho da tela+"
+  },
+  {
+    "id": 1699,
+    "zh": "休眠",
+    "en": "Sleep",
+    "pt": "Dormir"
+  },
+  {
+    "id": 1700,
+    "zh": "狙击",
+    "en": "Snipe",
+    "pt": "Sniper"
+  },
+  {
+    "id": 1701,
+    "zh": "特殊",
+    "en": "Special",
+    "pt": "Especial"
+  },
+  {
+    "id": 1702,
+    "zh": "停止",
+    "en": "Stop",
+    "pt": "Parar"
+  },
+  {
+    "id": 1703,
+    "zh": "网页停止",
+    "en": "Stop Loading",
+    "pt": "Parar Carregamento"
+  },
+  {
+    "id": 1704,
+    "zh": "停止播放",
+    "en": "Stop Playback",
+    "pt": "Parar Reprodução"
+  },
+  {
+    "id": 1705,
+    "zh": "系统",
+    "en": "System",
+    "pt": "Sistema"
+  },
+  {
+    "id": 1706,
+    "zh": "系统电源",
+    "en": "System Power",
+    "pt": "Energia Sistema"
+  },
+  {
+    "id": 1707,
+    "zh": "系统休眠",
+    "en": "System Sleep",
+    "pt": "Dormir Sistema"
+  },
+  {
+    "id": 1708,
+    "zh": "系统唤醒",
+    "en": "System Wake",
+    "pt": "Acordar Sistema"
+  },
+  {
+    "id": 1709,
+    "zh": "切换配置",
+    "en": "Toggle Config",
+    "pt": "Alternar Configuração"
+  },
+  {
+    "id": 1710,
+    "zh": "音量-",
+    "en": "Volume-",
+    "pt": "Volume-"
+  },
+  {
+    "id": 1711,
+    "zh": "音量+",
+    "en": "Volume+",
+    "pt": "Volume+"
+  },
+  {
+    "id": 1712,
+    "zh": "唤醒",
+    "en": "Wake",
+    "pt": "Acordar"
+  },
+  {
+    "id": 1713,
+    "zh": "网页后退",
+    "en": "Web Back",
+    "pt": "Web Voltar"
+  },
+  {
+    "id": 1714,
+    "zh": "网页前进",
+    "en": "Web Forward",
+    "pt": "Web Avançar"
+  },
+  {
+    "id": 1715,
+    "zh": "鼠标滚轮",
+    "en": "Mouse Wheel",
+    "pt": "Roda do Mouse"
+  },
+  {
+    "id": 1716,
+    "zh": "下滚",
+    "en": "Wheel Down",
+    "pt": "Roda Baixo"
+  },
+  {
+    "id": 1717,
+    "zh": "上滚",
+    "en": "Wheel Up",
+    "pt": "Roda Cima"
+  },
+  {
+    "id": 1718,
+    "zh": "Win锁定",
+    "en": "Win Lock",
+    "pt": "Bloqueio Win"
+  },
+  {
+    "id": 1719,
+    "zh": "Win模式",
+    "en": "Win Mode",
+    "pt": "Modo Win"
+  },
+  {
+    "id": 1720,
+    "zh": "2.4G无线",
+    "en": "2.4G Wireless",
+    "pt": "2.4G sem fio"
+  },
+  {
+    "id": 1721,
+    "zh": "按键区域",
+    "en": "Key Area",
+    "pt": "Área das teclas"
+  },
+  {
+    "id": 1722,
+    "zh": "键位布局",
+    "en": "Key Layout",
+    "pt": "Layout das teclas"
+  },
+  {
+    "id": 1723,
+    "zh": "设置 Caps Lock 按键指示灯颜色",
+    "en": "Set Caps Lock key indicator color",
+    "pt": "Defina a cor do indicador da tecla Caps Lock"
+  },
+  {
+    "id": 1724,
+    "zh": "设置 Scroll Lock 按键指示灯颜色",
+    "en": "Set Scroll Lock key indicator color",
+    "pt": "Defina a cor do indicador da tecla Scroll Lock"
+  },
+  {
+    "id": 1725,
+    "zh": "设置 Win Lock 按键指示灯颜色",
+    "en": "Set Win Lock key indicator color",
+    "pt": "Defina a cor do indicador da tecla Win Lock"
+  },
+  {
+    "id": 1726,
+    "zh": "战斧手柄",
+    "en": "AXE战斧Handle",
+    "pt": "Controle AXE"
+  },
+  {
+    "id": 1727,
+    "zh": "战斧Pro手柄",
+    "en": "AXE Pro战斧Handle",
+    "pt": "Controle AXE Pro"
+  },
+  {
+    "id": 1728,
+    "zh": "已绑定，点击左侧可选择该快捷指令编辑或恢复默认",
+    "en": "Bound, click left to edit or restore default",
+    "pt": "Vinculado, clique esquerdo para editar ou restaurar padrão"
+  },
+  {
+    "id": 1729,
+    "zh": "校准说明",
+    "en": "Calibration Info",
+    "pt": "Informações de calibração"
+  },
+  {
+    "id": 1730,
+    "zh": "取消编辑",
+    "en": "Cancel Macro Edit",
+    "pt": "Cancelar edição do macro"
+  },
+  {
+    "id": 1731,
+    "zh": "关闭全部连击按键",
+    "en": "Close All Repeat Hits",
+    "pt": "Fechar todos os cliques repetidos"
+  },
+  {
+    "id": 1732,
+    "zh": "按键连击",
+    "en": "Repeat Hits",
+    "pt": "Cliques repetidos"
+  },
+  {
+    "id": 1733,
+    "zh": "连击速度（全局）",
+    "en": "Repeat Speed (Global)",
+    "pt": "Velocidade dos cliques repetidos (global)"
+  },
+  {
+    "id": 1734,
+    "zh": "慢-200ms",
+    "en": "Slow - 200ms",
+    "pt": "Lento - 200ms"
+  },
+  {
+    "id": 1735,
+    "zh": "快-50ms",
+    "en": "Fast - 50ms",
+    "pt": "Rápido - 50ms"
+  },
+  {
+    "id": 1736,
+    "zh": "中-80ms",
+    "en": "Medium - 80ms",
+    "pt": "Médio - 80ms"
+  },
+  {
+    "id": 1737,
+    "zh": "点击将当前选中的快捷指令绑定到此键",
+    "en": "Click to bind selected macro to this key",
+    "pt": "Clique para vincular a macro selecionada a esta tecla"
+  },
+  {
+    "id": 1738,
+    "zh": "点击恢复默认按键",
+    "en": "Click to restore default key",
+    "pt": "Clique para restaurar a tecla padrão"
+  },
+  {
+    "id": 1739,
+    "zh": "确定要关闭快捷指令编辑吗?",
+    "en": "Are you sure you want to close the macro editor?",
+    "pt": "Tem certeza que deseja fechar o editor de macros?"
+  },
+  {
+    "id": 1740,
+    "zh": "确认删除",
+    "en": "Confirm Delete",
+    "pt": "Confirmar exclusão"
+  },
+  {
+    "id": 1741,
+    "zh": "确定要删除快捷指令 \"{name}\" 吗？",
+    "en": "Are you sure you want to delete the macro \"{name}\"?",
+    "pt": "Tem certeza que deseja deletar a macro \"{name}\"?"
+  },
+  {
+    "id": 1742,
+    "zh": "连接手柄",
+    "en": "Connect Gamepad",
+    "pt": "Conectar controle"
+  },
+  {
+    "id": 1743,
+    "zh": "手柄功能互换",
+    "en": "Controller Function Switch",
+    "pt": "Alternar função do controle"
+  },
+  {
+    "id": 1744,
+    "zh": "十字键",
+    "en": "D-Pad",
+    "pt": "Cruz direcional"
+  },
+  {
+    "id": 1745,
+    "zh": "删除失败: {error}",
+    "en": "Delete failed: {error}",
+    "pt": "Exclusão falhou: {error}"
+  },
+  {
+    "id": 1746,
+    "zh": "删除快捷指令",
+    "en": "Delete Macro",
+    "pt": "Deletar macro"
+  },
+  {
+    "id": 1747,
+    "zh": "删除后将无法恢复，请谨慎操作！",
+    "en": "Cannot restore after deletion, please proceed with caution!",
+    "pt": "Não é possível recuperar após exclusão, por favor proceda com cautela!"
+  },
+  {
+    "id": 1748,
+    "zh": "力度",
+    "en": "Force",
+    "pt": "Força"
+  },
+  {
+    "id": 1749,
+    "zh": "手柄已连接",
+    "en": "Gamepad Connected",
+    "pt": "Controle conectado"
+  },
+  {
+    "id": 1750,
+    "zh": "未识别到手柄请点击按钮后转动摇杆",
+    "en": "Gamepad not detected, please click the button and move the joystick",
+    "pt": "Controle não detectado, por favor clique no botão e mova o joystick"
+  },
+  {
+    "id": 1751,
+    "zh": "按住",
+    "en": "Hold",
+    "pt": "Segurar"
+  },
+  {
+    "id": 1752,
+    "zh": "指示灯",
+    "en": "Indicator Light",
+    "pt": "Luz Indicadora"
+  },
+  {
+    "id": 1753,
+    "zh": "插入手柄按键",
+    "en": "Insert Gamepad Key",
+    "pt": "Inserir Tecla do Gamepad"
+  },
+  {
+    "id": 1754,
+    "zh": "间隔时间",
+    "en": "Interval Time",
+    "pt": "Tempo de Intervalo"
+  },
+  {
+    "id": 1755,
+    "zh": "按键映射-辅助键",
+    "en": "Key Mapping - Auxiliary Key",
+    "pt": "Mapeamento de Teclas - Tecla Auxiliar"
+  },
+  {
+    "id": 1756,
+    "zh": "按键映射-按键",
+    "en": "Key Mapping - Keys",
+    "pt": "Mapeamento de Teclas - Teclas"
+  },
+  {
+    "id": 1757,
+    "zh": "下",
+    "en": "Down",
+    "pt": "Baixo"
+  },
+  {
+    "id": 1758,
+    "zh": "左",
+    "en": "Left",
+    "pt": "Esquerda"
+  },
+  {
+    "id": 1759,
+    "zh": "右",
+    "en": "Right",
+    "pt": "Direita"
+  },
+  {
+    "id": 1760,
+    "zh": "上",
+    "en": "Up",
+    "pt": "Cima"
+  },
+  {
+    "id": 1761,
+    "zh": "LT (左扳机)",
+    "en": "LT (Left Trigger)",
+    "pt": "LT (Gatilho Esquerdo)"
+  },
+  {
+    "id": 1762,
+    "zh": "灯光亮度",
+    "en": "Light Brightness",
+    "pt": "Brilho da Luz"
+  },
+  {
+    "id": 1763,
+    "zh": "灯光颜色",
+    "en": "Light Color",
+    "pt": "Cor da Luz"
+  },
+  {
+    "id": 1764,
+    "zh": "彩色",
+    "en": "Colorful",
+    "pt": "Colorido"
+  },
+  {
+    "id": 1765,
+    "zh": "灯光模式",
+    "en": "Light Mode",
+    "pt": "Modo de Luz"
+  },
+  {
+    "id": 1766,
+    "zh": "快捷指令操作数量不能超过{count}个",
+    "en": "The number of macro operations cannot exceed {count}",
+    "pt": "O número de ações do macro não pode exceder {count}"
+  },
+  {
+    "id": 1767,
+    "zh": "请先保存快捷指令后再绑定按键",
+    "en": "Please save the macro first before binding to a key",
+    "pt": "Por favor, salve o macro primeiro antes de vinculá-lo a uma tecla"
+  },
+  {
+    "id": 1768,
+    "zh": "录制中无法绑定按键，请先结束录制",
+    "en": "Cannot bind key while recording. Please stop recording first",
+    "pt": "Não é possível vincular tecla durante a gravação. Por favor, pare a gravação primeiro"
+  },
+  {
+    "id": 1769,
+    "zh": "快捷指令名称不能为空",
+    "en": "Macro name is required",
+    "pt": "O nome da macro é obrigatório"
+  },
+  {
+    "id": 1770,
+    "zh": "快捷指令录制成功",
+    "en": "Macro recorded successfully",
+    "pt": "A macro foi gravada com sucesso"
+  },
+  {
+    "id": 1771,
+    "zh": "快捷指令名称修改失败：存在相同名称的快捷指令",
+    "en": "Failed to rename macro: A macro with the same name exists",
+    "pt": "Falha ao renomear a macro: existe uma macro com o mesmo nome"
+  },
+  {
+    "id": 1772,
+    "zh": "快捷指令名称修改失败：最多支持16个字符",
+    "en": "Failed to rename macro: Maximum 16 characters supported",
+    "pt": "Falha ao renomear a macro: até 16 caracteres são suportados"
+  },
+  {
+    "id": 1773,
+    "zh": "快捷指令命名修改成功",
+    "en": "Macro renamed successfully",
+    "pt": "A macro foi renomeada com sucesso"
+  },
+  {
+    "id": 1774,
+    "zh": "保存失败: {error}",
+    "en": "Save failed: {error}",
+    "pt": "Falha ao salvar: {error}"
+  },
+  {
+    "id": 1775,
+    "zh": "快捷指令保存失败，请重试",
+    "en": "Failed to save macro, please try again",
+    "pt": "Falha ao salvar a macro, por favor tente novamente"
+  },
+  {
+    "id": 1776,
+    "zh": "快捷指令保存成功",
+    "en": "Macro saved successfully",
+    "pt": "A macro foi salva com sucesso"
+  },
+  {
+    "id": 1777,
+    "zh": "快捷指令设置",
+    "en": "Macro Settings",
+    "pt": "Configurações da macro"
+  },
+  {
+    "id": 1778,
+    "zh": "快捷指令类型不能为空",
+    "en": "Macro type is required",
+    "pt": "O tipo da macro é obrigatório"
+  },
+  {
+    "id": 1779,
+    "zh": "无操作休眠（分钟）",
+    "en": "No Operation Sleep (Minutes)",
+    "pt": "Dormir sem operação (minutos)"
+  },
+  {
+    "id": 1780,
+    "zh": "未按下",
+    "en": "Not Pressed",
+    "pt": "Não pressionado"
+  },
+  {
+    "id": 1781,
+    "zh": "关",
+    "en": "Off",
+    "pt": "Desligado"
+  },
+  {
+    "id": 1782,
+    "zh": "开",
+    "en": "On",
+    "pt": "Ligado"
+  },
+  {
+    "id": 1783,
+    "zh": "请连接游戏手柄",
+    "en": "Please connect a gamepad",
+    "pt": "Por favor, conecte um gamepad"
+  },
+  {
+    "id": 1784,
+    "zh": "已按下",
+    "en": "Pressed",
+    "pt": "Pressionado"
+  },
+  {
+    "id": 1785,
+    "zh": "将所有改建设置恢复为默认值，是否继续？",
+    "en": "Restore all modified settings to default, continue?",
+    "pt": "Restaurar todas as configurações modificadas para o padrão, continuar?"
+  },
+  {
+    "id": 1786,
+    "zh": "RT (右扳机)",
+    "en": "RT (Right Trigger)",
+    "pt": "RT (Gatilho Direito)"
+  },
+  {
+    "id": 1787,
+    "zh": "摇杆中心形状",
+    "en": "Controller Center Shape",
+    "pt": "Forma do Centro do Joystick"
+  },
+  {
+    "id": 1788,
+    "zh": "开机状态下，长按左摇杆+截屏键2秒，切换摇杆中心圆形/方形。(默认为圆形 )",
+    "en": "Hold left stick + screenshot button for 2 seconds to switch center shape between circle and square (default is circle).",
+    "pt": "Segure o botão + controle esquerdo por 2 segundos para alternar."
+  },
+  {
+    "id": 1789,
+    "zh": "开机状态下，长按T键+截屏键2秒，切换摇杆中心圆形/方形。(默认为圆形 )",
+    "en": "Hold T button + screenshot button for 2 seconds to switch center shape.",
+    "pt": "Segure o botão T + botão de captura de tela por 2 segundos para alternar."
+  },
+  {
+    "id": 1790,
+    "zh": "中点死区",
+    "en": "Dead Zone",
+    "pt": "Zona Morta"
+  },
+  {
+    "id": 1791,
+    "zh": "遥杆中心死区",
+    "en": "Controller Center Dead Zone",
+    "pt": "Morte no Centro do Joystick"
+  },
+  {
+    "id": 1792,
+    "zh": "延迟",
+    "en": "Delay",
+    "pt": "Atraso"
+  },
+  {
+    "id": 1793,
+    "zh": "立即",
+    "en": "Immediate",
+    "pt": "Imediatamente"
+  },
+  {
+    "id": 1794,
+    "zh": "灵敏度曲线",
+    "en": "Sensitivity Curve",
+    "pt": "Curva de Sensibilidade"
+  },
+  {
+    "id": 1795,
+    "zh": "左/右摇杆互换",
+    "en": "Left/Right Stick Swap",
+    "pt": "Trocar Joystick Esquerdo/Direito"
+  },
+  {
+    "id": 1796,
+    "zh": "保存中...",
+    "en": "Saving...",
+    "pt": "Salvando..."
+  },
+  {
+    "id": 1797,
+    "zh": "侧键",
+    "en": "Side Keys",
+    "pt": "Teclas Lateral"
+  },
+  {
+    "id": 1798,
+    "zh": "单色",
+    "en": "Single Color",
+    "pt": "Cor Única"
+  },
+  {
+    "id": 1799,
+    "zh": "正在切换板载配置...",
+    "en": "Switching Onboard Config...",
+    "pt": "Trocando Configuração Onboard..."
+  },
+  {
+    "id": 1800,
+    "zh": "测试结果",
+    "en": "Test Result",
+    "pt": "Resultado do Teste"
+  },
+  {
+    "id": 1801,
+    "zh": "未知手柄",
+    "en": "Unknown Gamepad",
+    "pt": "Gamepad Desconhecido"
+  },
+  {
+    "id": 1802,
+    "zh": "使用手册",
+    "en": "User Guide",
+    "pt": "Guia de Uso"
+  },
+  {
+    "id": 1803,
+    "zh": "震动",
+    "en": "Vibration",
+    "pt": "Vibração"
+  },
+  {
+    "id": 1804,
+    "zh": "震动强度",
+    "en": "Vibration Strength",
+    "pt": "Força da Vibração"
+  },
+  {
+    "id": 1805,
+    "zh": "抬起",
+    "en": "Key Up",
+    "pt": "Levantar Tecla"
+  },
+  {
+    "id": 1806,
+    "zh": "按任意键绑定",
+    "en": "Press any key to bind",
+    "pt": "Pressione Qualquer Tecla para Vincular"
+  },
+  {
+    "id": 1807,
+    "zh": "系统固件快捷键，不可改键",
+    "en": "System firmware shortcut key, cannot be remapped",
+    "pt": "Atalho do firmware do sistema, não pode ser remapeado"
+  },
+  {
+    "id": 1808,
+    "zh": "该按键不可修改",
+    "en": "This key cannot be modified",
+    "pt": "Esta tecla não pode ser modificada"
+  },
+  {
+    "id": 1809,
+    "zh": "当前快捷指令内容为空，请先在【快捷指令设置】中编辑快捷指令内容",
+    "en": "The current macro content is empty. Please edit the macro content first in [Macro Settings].",
+    "pt": "O conteúdo do comando rápido atual está vazio. Edite o conteúdo primeiro nas [Configurações de Comandos Rápidos]."
+  },
+  {
+    "id": 1810,
+    "zh": "未找到匹配的按键",
+    "en": "No matching key found",
+    "pt": "Nenhuma tecla correspondente encontrada"
+  },
+  {
+    "id": 1811,
+    "zh": "确定要恢复默认按键吗？",
+    "en": "Are you sure you want to restore default keys?",
+    "pt": "Tem certeza de que deseja restaurar as teclas padrão?"
+  },
+  {
+    "id": 1812,
+    "zh": "批量同步配置到",
+    "en": "Batch sync configurations to",
+    "pt": "Sincronizar configurações em lote com"
+  },
+  {
+    "id": 1813,
+    "zh": "作者：{name}",
+    "en": "Author: {name}",
+    "pt": "Autor: {name}"
+  },
+  {
+    "id": 1814,
+    "zh": "更新于：{time}",
+    "en": "Updated at: {time}",
+    "pt": "Atualizado em: {time}"
+  },
+  {
+    "id": 1815,
+    "zh": "确定要上传配置到云端吗？ 上传后可在其他设备同步使用",
+    "en": "Are you sure you want to upload config to cloud? After uploading, it can be synced and used on other devices.",
+    "pt": "Tem certeza de que deseja carregar a configuração para a nuvem? Após o upload, ela pode ser sincronizada e usada em outros dispositivos."
+  },
+  {
+    "id": 1816,
+    "zh": "确定要上传以下 {count} 个配置到云端吗？",
+    "en": "Are you sure you want to upload the following {count} configs to cloud?",
+    "pt": "Tem certeza de que deseja carregar as {count} configurações seguintes para a nuvem?"
+  },
+  {
+    "id": 1817,
+    "zh": "上传失败:",
+    "en": "Upload Failed:",
+    "pt": "Falha no Upload:"
+  },
+  {
+    "id": 1818,
+    "zh": "基础设置",
+    "en": "Basic Setup",
+    "pt": "Configuração básica"
+  },
+  {
+    "id": 1819,
+    "zh": "当前自定义灯效数据未就绪",
+    "en": "The custom lighting data is not ready",
+    "pt": "Os dados da iluminação personalizada ainda não estão prontos"
+  },
+  {
+    "id": 1820,
+    "zh": "我的灯效 {index}",
+    "en": "My Lighting {index}",
+    "pt": "Minha iluminação {index}"
+  },
+  {
+    "id": 1821,
+    "zh": "删除预设",
+    "en": "Delete Preset",
+    "pt": "Excluir predefinição"
+  },
+  {
+    "id": 1822,
+    "zh": "删除预设失败",
+    "en": "Failed to delete preset",
+    "pt": "Falha ao excluir a predefinição"
+  },
+  {
+    "id": 1823,
+    "zh": "删除后无法恢复，是否继续？",
+    "en": "This action cannot be undone. Continue?",
+    "pt": "Esta ação não pode ser desfeita. Continuar?"
+  },
+  {
+    "id": 1824,
+    "zh": "删除「{name}」",
+    "en": "Delete \"{name}\"",
+    "pt": "Excluir \"{name}\""
+  },
+  {
+    "id": 1825,
+    "zh": "预设已删除",
+    "en": "Preset deleted",
+    "pt": "Predefinição excluída"
+  },
+  {
+    "id": 1826,
+    "zh": "描述",
+    "en": "Description",
+    "pt": "Descrição"
+  },
+  {
+    "id": 1827,
+    "zh": "可选，用一句话描述这个灯效",
+    "en": "Optional. Describe this lighting preset in one sentence",
+    "pt": "Opcional. Descreva esta iluminação em uma frase"
+  },
+  {
+    "id": 1828,
+    "zh": "设备信息未就绪，暂无法保存预设",
+    "en": "Device information is not ready. The preset cannot be saved yet",
+    "pt": "As informações do dispositivo ainda não estão prontas. A predefinição ainda não pode ser salva"
+  },
+  {
+    "id": 1829,
+    "zh": "我的预设最多保存 {count} 条，请先删除不需要的预设",
+    "en": "You can save up to {count} presets. Delete an unused preset first",
+    "pt": "Você pode salvar até {count} predefinições. Exclua primeiro uma predefinição que não usa"
+  },
+  {
+    "id": 1830,
+    "zh": "手动调色预设",
+    "en": "Manual Color Preset",
+    "pt": "Predefinição de cor manual"
+  },
+  {
+    "id": 1831,
+    "zh": "我的",
+    "en": "Mine",
+    "pt": "Meus"
+  },
+  {
+    "id": 1832,
+    "zh": "请输入预设名称",
+    "en": "Enter a preset name",
+    "pt": "Digite um nome para a predefinição"
+  },
+  {
+    "id": 1833,
+    "zh": "覆盖",
+    "en": "Overwrite",
+    "pt": "Substituir"
+  },
+  {
+    "id": 1834,
+    "zh": "同名预设已存在，是否用当前灯效覆盖？",
+    "en": "A preset with this name already exists. Overwrite it with the current lighting?",
+    "pt": "Já existe uma predefinição com este nome. Substituir pela iluminação atual?"
+  },
+  {
+    "id": 1835,
+    "zh": "覆盖「{name}」",
+    "en": "Overwrite \"{name}\"",
+    "pt": "Substituir \"{name}\""
+  },
+  {
+    "id": 1836,
+    "zh": "快速设置",
+    "en": "Quick Setup",
+    "pt": "Configuração rápida"
+  },
+  {
+    "id": 1837,
+    "zh": "保存当前灯效",
+    "en": "Save Current Lighting",
+    "pt": "Salvar iluminação atual"
+  },
+  {
+    "id": 1838,
+    "zh": "保存预设失败",
+    "en": "Failed to save preset",
+    "pt": "Falha ao salvar a predefinição"
+  },
+  {
+    "id": 1839,
+    "zh": "将当前逐键颜色保存到我的预设",
+    "en": "Save the current per-key colors to My Presets",
+    "pt": "Salvar as cores atuais por tecla em Meus predefinidos"
+  },
+  {
+    "id": 1840,
+    "zh": "已保存到我的预设",
+    "en": "Saved to My Presets",
+    "pt": "Salvo em Meus predefinidos"
+  },
+  {
+    "id": 1841,
+    "zh": "未命名预设",
+    "en": "Untitled Preset",
+    "pt": "Predefinição sem nome"
+  },
+  {
+    "id": 1842,
+    "zh": "已更新我的预设",
+    "en": "My Preset has been updated",
+    "pt": "Minha predefinição foi atualizada"
+  },
+  {
+    "id": 1843,
+    "zh": "该灯效仅支持全彩模式，无法关闭",
+    "en": "This light effect only supports full color mode and cannot be turned off"
+  },
+  {
+    "id": 1844,
+    "zh": "全彩模式下无法调整颜色，点击关闭全彩模式",
+    "en": "Cannot adjust color in full color mode, click to turn off full color mode",
+    "pt": "Não é possível ajustar a cor no modo de cor total. Clique para desativar o modo de cor total."
+  },
+  {
+    "id": 1845,
+    "zh": "该灯效不支持全彩",
+    "en": "This light effect does not support full color",
+    "pt": "Este efeito de luz não suporta cor total"
+  },
+  {
+    "id": 1846,
+    "zh": "灯效应用",
+    "en": "Light Effect Application",
+    "pt": "Aplicativo de Efeito de Luz"
+  },
+  {
+    "id": 1847,
+    "zh": "双灯位",
+    "en": "Dual Light Position",
+    "pt": "Posição de Luz Dupla"
+  },
+  {
+    "id": 1848,
+    "zh": "下灯位",
+    "en": "Lower Light Position",
+    "pt": "Posição de luz inferior"
+  },
+  {
+    "id": 1849,
+    "zh": "上灯位",
+    "en": "Upper Light Position",
+    "pt": "Posição da Luz Superior"
+  },
+  {
+    "id": 1850,
+    "zh": "灯位选择",
+    "en": "LED Target",
+    "pt": "Alvo de LED"
+  },
+  {
+    "id": 1851,
+    "zh": "跟随",
+    "en": "Follow",
+    "pt": "Seguir"
+  },
+  {
+    "id": 1852,
+    "zh": "跟随指针命中的灯位上色；选择双灯位时整键两个灯位一起上色",
+    "en": "Follow paints the LED under the pointer; Dual fills both LED zones on the key",
+    "pt": "Seguir pinta o LED sob o ponteiro; Dual preenche as duas zonas de LED da tecla"
+  },
+  {
+    "id": 1853,
+    "zh": "开机动画",
+    "en": "Startup animation",
+    "pt": "Animação ao ligar"
+  },
+  {
+    "id": 1854,
+    "zh": "键盘通电时播放的灯光动画",
+    "en": "The lighting animation played when the keyboard powers on.",
+    "pt": "Animação de iluminação reproduzida quando o teclado é ligado."
+  },
+  {
+    "id": 1855,
+    "zh": "获取开机动画设置失败",
+    "en": "Failed to read startup animation settings",
+    "pt": "Não foi possível ler as configurações da animação ao ligar"
+  },
+  {
+    "id": 1856,
+    "zh": "设置开机动画失败",
+    "en": "Failed to set startup animation",
+    "pt": "Não foi possível configurar a animação ao ligar"
+  },
+  {
+    "id": 1857,
+    "zh": "浏览器环境，不加载 node-hid 模块",
+    "en": "Browser environment, node-hid module not loaded",
+    "pt": "Ambiente do navegador, módulo node-hid não carregado"
+  },
+  {
+    "id": 1858,
+    "zh": "[Browser] 不支持加载 HID 设备",
+    "en": "[Browser] Loading HID device not supported",
+    "pt": "[Navegador] Carregamento de dispositivo HID não suportado"
+  },
+  {
+    "id": 1859,
+    "zh": "无法加载 node-hid 模块",
+    "en": "Cannot load node-hid module",
+    "pt": "Não é possível carregar o módulo node-hid"
+  },
+  {
+    "id": 1860,
+    "zh": "充电中: {percent}%",
+    "en": "Charging: {percent}%",
+    "pt": "Carregando: {percent}%"
+  },
+  {
+    "id": 1861,
+    "zh": "当前电量: {percent}%",
+    "en": "Current Power: {percent}%",
+    "pt": "Energia Atual: {percent}%"
+  },
+  {
+    "id": 1862,
+    "zh": "重置将清空所有设项，确认要重置吗？",
+    "en": "Reset will clear all settings, are you sure to reset?",
+    "pt": "Redefinir apagará todas as configurações. Tem certeza de que deseja redefinir?"
+  },
+  {
+    "id": 1863,
+    "zh": "重置出厂设置",
+    "en": "Reset Factory Settings",
+    "pt": "Redefinir Configurações de Fábrica"
+  },
+  {
+    "id": 1864,
+    "zh": "更新设备信息无效",
+    "en": "Update Device Info Invalid",
+    "pt": "Atualização de Informações do Dispositivo Inválida"
+  },
+  {
+    "id": 1865,
+    "zh": "取消选中",
+    "en": "Clear Selection",
+    "pt": "Limpar Seleção"
+  },
+  {
+    "id": 1866,
+    "zh": "顶部死区-减少误触，底部死区-减少断触",
+    "en": "Top dead zone - Reduce false triggers, bottom dead zone - Reduce trigger breakage",
+    "pt": "Zona Morta Superior - Reduz falsos toques, Zona Morta Inferior - Reduz desligamentos acidentais"
+  },
+  {
+    "id": 1867,
+    "zh": "极限模式（狂暴模式）",
+    "en": "Extreme Mode (Rage Mode)",
+    "pt": "Modo Extremo (Modo Fúria)"
+  },
+  {
+    "id": 1868,
+    "zh": "开启后RT精度最低可至{min}mm，步进精度最低可至{step}mm",
+    "en": "After turning on, RT accuracy can be as low as {min}mm, step accuracy can be as low as {step}mm",
+    "pt": "Ao ligar, a precisão RT pode chegar a {min}mm e a precisão do passo a {step}mm"
+  },
+  {
+    "id": 1869,
+    "zh": "我已知悉",
+    "en": "I Know",
+    "pt": "Entendi"
+  },
+  {
+    "id": 1870,
+    "zh": "反选按键",
+    "en": "Invert Selection",
+    "pt": "Inverter Seleção"
+  },
+  {
+    "id": 1871,
+    "zh": "抬起 (重置)",
+    "en": "Lift Up (Reset)",
+    "pt": "Levantar (Redefinir)"
+  },
+  {
+    "id": 1872,
+    "zh": "抬起(重置)",
+    "en": "Lift Up (Reset)",
+    "pt": "Levantar (Redefinir)"
+  },
+  {
+    "id": 1873,
+    "zh": "换轴过程中请勿操作键盘！",
+    "en": "Do not operate the keyboard while switching axes!",
+    "pt": "Não opere o teclado durante a troca de eixo!"
+  },
+  {
+    "id": 1874,
+    "zh": "请选择相同轴体行程的按键后再调整",
+    "en": "Please select keys with the same switch travel before adjusting",
+    "pt": "Selecione teclas com o mesmo curso do switch antes de ajustar"
+  },
+  {
+    "id": 1875,
+    "zh": "{title} 应用成功",
+    "en": "{title} Applied Successfully",
+    "pt": "{title} aplicado com sucesso"
+  },
+  {
+    "id": 1876,
+    "zh": "应用后，您的参数将被覆盖，无法恢复。此外，磁轴行程无法调整。",
+    "en": "After applying, your parameters will be overwritten and cannot be restored. In addition, the magnetic axis stroke cannot be adjusted.",
+    "pt": "Após aplicar, seus parâmetros serão substituídos e não poderão ser restaurados. Além disso, o curso do eixo magnético não pode ser ajustado."
+  },
+  {
+    "id": 1877,
+    "zh": "正在应用{title}...",
+    "en": "Applying {title}...",
+    "pt": "Aplicando {title}..."
+  },
+  {
+    "id": 1878,
+    "zh": "正在更新本地配置...",
+    "en": "Updating Local Configuration...",
+    "pt": "Atualizando Configuração Local..."
+  },
+  {
+    "id": 1879,
+    "zh": "正在应用RT配置到设备...",
+    "en": "Applying RT configuration to device...",
+    "pt": "Aplicando configuração RT ao dispositivo..."
+  },
+  {
+    "id": 1880,
+    "zh": "正在应用行程配置到设备...",
+    "en": "Applying travel configuration to device...",
+    "pt": "Aplicando configuração de curso ao dispositivo..."
+  },
+  {
+    "id": 1881,
+    "zh": "复制代码",
+    "en": "Copy Code",
+    "pt": "Copiar Código"
+  },
+  {
+    "id": 1882,
+    "zh": "复制失败",
+    "en": "Copy Failed",
+    "pt": "Falha na Copia"
+  },
+  {
+    "id": 1883,
+    "zh": "复制成功",
+    "en": "Copy Successful",
+    "pt": "Cópia Bem-Sucedida"
+  },
+  {
+    "id": 1884,
+    "zh": "准星代码",
+    "en": "Crosshair Code",
+    "pt": "Código de Mira"
+  },
+  {
+    "id": 1885,
+    "zh": "数据加载",
+    "en": "Data Loading",
+    "pt": "Carregamento de Dados"
+  },
+  {
+    "id": 1886,
+    "zh": "预览图",
+    "en": "Preview",
+    "pt": "Pré-visualização"
+  },
+  {
+    "id": 1887,
+    "zh": "正在预览{title}",
+    "en": "Previewing {title}...",
+    "pt": "Pré-visualizando {title}..."
+  },
+  {
+    "id": 1888,
+    "zh": "保存预设配置",
+    "en": "Save Preset",
+    "pt": "Salvar Predefinição"
+  },
+  {
+    "id": 1889,
+    "zh": "预设切换音效",
+    "en": "Preset Switch Sound",
+    "pt": "Som de Troca de Predefinição"
+  },
+  {
+    "id": 1890,
+    "zh": "按下 (触发)",
+    "en": "Press Down (Trigger)",
+    "pt": "Apertar (Disparador)"
+  },
+  {
+    "id": 1891,
+    "zh": "请先选择上方按键以设置快速触发值",
+    "en": "Please select a key above to set quick trigger value",
+    "pt": "Por favor, selecione uma tecla acima para definir o valor do gatilho rápido"
+  },
+  {
+    "id": 1892,
+    "zh": "快速触发 (RT)",
+    "en": "Rapid Trigger (RT)",
+    "pt": "Rapid Trigger (RT)"
+  },
+  {
+    "id": 1893,
+    "zh": "根据按下或释放按键的意图动态地调整触发键程和重置键程，提升按键输入速度",
+    "en": "Dynamically adjusts trigger travel and reset travel according to intention to press or release key, improving input speed",
+    "pt": "Ajusta dinamicamente o curso do gatilho e o curso de reset de acordo com a intenção de pressionar ou soltar a tecla, melhorando a velocidade de entrada"
+  },
+  {
+    "id": 1894,
+    "zh": "将所有键程设置恢复为默认值，是否继续？",
+    "en": "Reset all travel settings to default?",
+    "pt": "Redefinir todas as configurações de curso para o padrão?"
+  },
+  {
+    "id": 1895,
+    "zh": "键程设置已重置",
+    "en": "Travel settings reset",
+    "pt": "Configurações de curso redefinidas"
+  },
+  {
+    "id": 1896,
+    "zh": "全选按键",
+    "en": "Select All Keys",
+    "pt": "Selecionar Todas as Teclas"
+  },
+  {
+    "id": 1897,
+    "zh": "选择WASD",
+    "en": "Select WASD",
+    "pt": "Selecionar WASD"
+  },
+  {
+    "id": 1898,
+    "zh": "设置成功",
+    "en": "Setting Success",
+    "pt": "Configuração Bem-Sucedida"
+  },
+  {
+    "id": 1899,
+    "zh": "超竞模式",
+    "en": "Super Competitive Mode",
+    "pt": "Modo Super Competitivo"
+  },
+  {
+    "id": 1900,
+    "zh": "已关闭-超竞模式",
+    "en": "Disabled - Super Competitive Mode",
+    "pt": "Desativado - Modo Super Competitivo"
+  },
+  {
+    "id": 1901,
+    "zh": "超竞模式可解除出厂性能约束，将RT精度优化至 0.001mm。该功能为试验级配置，出于设备稳定性考量，仅推荐在极限环境或技术展示场景下开启。",
+    "en": "Super Competitive Mode lifts factory performance limits and optimizes RT accuracy to 0.001mm. This is an experimental setting. For device stability, enable it only in extreme environments or technical demos.",
+    "pt": "O Modo Super Competitivo remove os limites de fábrica e otimiza a precisão RT para 0,001 mm. Configuração experimental: ative apenas em ambientes extremos ou demonstrações técnicas."
+  },
+  {
+    "id": 1902,
+    "zh": "已开启-超竞模式",
+    "en": "Enabled - Super Competitive Mode",
+    "pt": "Ativado - Modo Super Competitivo"
+  },
+  {
+    "id": 1903,
+    "zh": "切换后会切回自定义配置，可以修改预设配置，是否继续？",
+    "en": "After switching, it will return to custom configuration, which you can modify. Continue?",
+    "pt": "Após trocar, voltará à configuração personalizada, modificável. Continuar?"
+  },
+  {
+    "id": 1904,
+    "zh": "已切换到自定义配置",
+    "en": "Switched to Custom Configuration",
+    "pt": "Alternado para Configuração Personalizada"
+  },
+  {
+    "id": 1905,
+    "zh": "触发效果展示",
+    "en": "Trigger Effect Demo",
+    "pt": "Demonstração do Efeito de Gatilho"
+  },
+  {
+    "id": 1906,
+    "zh": "请先选择上方按键以设置行程参数",
+    "en": "Please select the key above to set travel parameters",
+    "pt": "Selecione a tecla acima para definir os parâmetros de deslocamento"
+  },
+  {
+    "id": 1907,
+    "zh": "取消WASD",
+    "en": "Unselect WASD",
+    "pt": "Desmarcar WASD"
+  },
+  {
+    "id": 1908,
+    "zh": "6键无冲",
+    "en": "6-Key Rollover",
+    "pt": "6 Teclas Rollover"
+  },
+  {
+    "id": 1909,
+    "zh": "当前智能识别：{mode}",
+    "en": "Current Smart Detect: {mode}",
+    "pt": "Detecção inteligente atual: {mode}"
+  },
+  {
+    "id": 1910,
+    "zh": "推荐日常使用【智能识别】，键盘将自动检测设备并切换至最佳无冲状态；若在进入主板 BIOS、连接游戏主机或老旧系统时遇到按键失灵，请手动切换至\"强制 6 键\"以确保基础兼容；\"强制全键\"仅供特定需求下锁定使用。",
+    "en": "It is recommended to use \"Smart Detect\" for daily use. The keyboard will automatically detect the device and switch to the optimal anti-ghosting state. If you encounter key failures when entering BIOS, connecting to a game console, or using legacy systems, please manually switch to \"Force 6-Key\" to ensure basic compatibility. \"Force Full-Key\" is only for specific needs.",
+    "pt": "Recomenda-se usar \"Detecção Inteligente\" para uso diário. O teclado detectará automaticamente o dispositivo e alternará para o estado anti-ghosting ideal. Se encontrar falhas de teclas ao acessar o BIOS, conectar a consoles de jogos ou usar sistemas legados, mude manualmente para \"Forçar 6 Teclas\". \"Forçar Todas as Teclas\" é apenas para necessidades específicas."
+  },
+  {
+    "id": 1911,
+    "zh": "强制6键",
+    "en": "Force 6-Key",
+    "pt": "Forçar 6 Teclas"
+  },
+  {
+    "id": 1912,
+    "zh": "强制全键",
+    "en": "Force Full-Key",
+    "pt": "Forçar Todas as Teclas"
+  },
+  {
+    "id": 1913,
+    "zh": "全键无冲",
+    "en": "Full-Key Rollover",
+    "pt": "Todas Teclas Rollover"
+  },
+  {
+    "id": 1914,
+    "zh": "按键无冲模式",
+    "en": "Key Anti-Ghosting Mode",
+    "pt": "Modo Anti-Ghosting de Teclas"
+  },
+  {
+    "id": 1915,
+    "zh": "智能识别",
+    "en": "Smart Detect",
+    "pt": "Detecção Inteligente"
+  },
+  {
+    "id": 1916,
+    "zh": "休眠时间",
+    "en": "Sleep Time",
+    "pt": "Tempo de Sono"
+  },
+  {
+    "id": 1917,
+    "zh": "键盘在静止一段时间后自动进入休眠，降低功耗。你可自由设定休眠前的等待时长。",
+    "en": "The keyboard automatically enters sleep mode after a period of inactivity to reduce power consumption. You can set the waiting time before sleep.",
+    "pt": "O teclado entra automaticamente no modo de sono após inatividade para economizar energia. Você pode definir o tempo de espera antes do sono."
+  },
+  {
+    "id": 1918,
+    "zh": "按下",
+    "en": "Key Down",
+    "pt": "Apertar"
+  },
+  {
+    "id": 1919,
+    "zh": "我知道了",
+    "en": "I Know",
+    "pt": "Entendi"
+  },
+  {
+    "id": 1920,
+    "zh": "灯效",
+    "en": "Lamp Effect",
+    "pt": "Efeito de Luz"
+  },
+  {
+    "id": 1921,
+    "zh": "灯效设置",
+    "en": "Lamp Effect Setting",
+    "pt": "Configuração do Efeito de Luz"
+  },
+  {
+    "id": 1922,
+    "zh": "语言",
+    "en": "Language",
+    "pt": "Idioma"
+  },
+  {
+    "id": 1923,
+    "zh": "最后输入优先级",
+    "en": "Last Input Priority",
+    "pt": "Prioridade da Última Entrada"
+  },
+  {
+    "id": 1924,
+    "zh": "稍后",
+    "en": "Later",
+    "pt": "Mais Tarde"
+  },
+  {
+    "id": 1925,
+    "zh": "最新版本",
+    "en": "Latest Version",
+    "pt": "Última Versão"
+  },
+  {
+    "id": 1926,
+    "zh": "层",
+    "en": "Layer",
+    "pt": "Camada"
+  },
+  {
+    "id": 1927,
+    "zh": "对齐方式",
+    "en": "Align",
+    "pt": "Alinhamento"
+  },
+  {
+    "id": 1928,
+    "zh": "居中",
+    "en": "Center",
+    "pt": "Centralizado"
+  },
+  {
+    "id": 1929,
+    "zh": "布局方向",
+    "en": "Layout Direction",
+    "pt": "Direção do Layout"
+  },
+  {
+    "id": 1930,
+    "zh": "水平间距",
+    "en": "Horizontal Gap",
+    "pt": "Espaçamento Horizontal"
+  },
+  {
+    "id": 1931,
+    "zh": "垂直间距",
+    "en": "Vertical Gap",
+    "pt": "Espaçamento Vertical"
+  },
+  {
+    "id": 1932,
+    "zh": "收起设置",
+    "en": "Hide Advanced",
+    "pt": "Ocultar Avançado"
+  },
+  {
+    "id": 1933,
+    "zh": "内边距",
+    "en": "Padding",
+    "pt": "Preenchimento"
+  },
+  {
+    "id": 1934,
+    "zh": "选择预设布局",
+    "en": "Select Preset Layout",
+    "pt": "Selecionar Layout Padrão"
+  },
+  {
+    "id": 1935,
+    "zh": "高级设置",
+    "en": "Show Advanced",
+    "pt": "Mostrar Avançado"
+  },
+  {
+    "id": 1936,
+    "zh": "布局管理",
+    "en": "Layout Manager",
+    "pt": "Gerenciador de Layout"
+  },
+  {
+    "id": 1937,
+    "zh": "左上",
+    "en": "Top Left",
+    "pt": "Superior Esquerdo"
+  },
+  {
+    "id": 1938,
+    "zh": "右上",
+    "en": "Top Right",
+    "pt": "Superior Direito"
+  },
+  {
+    "id": 1939,
+    "zh": "自动换行",
+    "en": "Wrap",
+    "pt": "Quebra de Linha"
+  },
+  {
+    "id": 1940,
+    "zh": "元素超出容器时自动换行",
+    "en": "Elements wrap automatically when exceeding container",
+    "pt": "Elementos quebram automaticamente ao sair do contêiner"
+  },
+  {
+    "id": 1941,
+    "zh": "圆形布局",
+    "en": "Circle Layout",
+    "pt": "Layout Circular"
+  },
+  {
+    "id": 1942,
+    "zh": "宽松的布局，适合圆形动画",
+    "en": "Loose layout, ideal for circular animations",
+    "pt": "Layout relaxado, ideal para animações circulares"
+  },
+  {
+    "id": 1943,
+    "zh": "紧凑布局",
+    "en": "Compact Layout",
+    "pt": "Layout Compacto"
+  },
+  {
+    "id": 1944,
+    "zh": "最小间距，适合大量元素",
+    "en": "Minimum spacing, ideal for many elements",
+    "pt": "Espaçamento mínimo, ideal para muitos elementos"
+  },
+  {
+    "id": 1945,
+    "zh": "完全自定义的布局配置",
+    "en": "Fully customizable layout configuration",
+    "pt": "Configuração de layout totalmente personalizável"
+  },
+  {
+    "id": 1946,
+    "zh": "网格布局",
+    "en": "Grid Layout",
+    "pt": "Layout de Grade"
+  },
+  {
+    "id": 1947,
+    "zh": "元素按网格排列，适合大多数场景",
+    "en": "Elements in grid, ideal for most scenarios",
+    "pt": "Elementos em grade, ideal para maioria dos cenários"
+  },
+  {
+    "id": 1948,
+    "zh": "水平布局",
+    "en": "Horizontal Layout",
+    "pt": "Layout Horizontal"
+  },
+  {
+    "id": 1949,
+    "zh": "元素水平排列，适合音频频谱",
+    "en": "Elements horizontally, ideal for audio spectrum",
+    "pt": "Elementos horizontalmente, ideal para espectro de áudio"
+  },
+  {
+    "id": 1950,
+    "zh": "宽松布局",
+    "en": "Spacious Layout",
+    "pt": "Layout Espaçoso"
+  },
+  {
+    "id": 1951,
+    "zh": "大间距，适合少量元素",
+    "en": "Large spacing, ideal for few elements",
+    "pt": "Espaçamento largo, ideal para poucos elementos"
+  },
+  {
+    "id": 1952,
+    "zh": "垂直布局",
+    "en": "Vertical Layout",
+    "pt": "Layout Vertical"
+  },
+  {
+    "id": 1953,
+    "zh": "元素垂直排列，适合列表展示",
+    "en": "Elements vertically, ideal for lists",
+    "pt": "Elementos verticalmente, ideal para listas"
+  },
+  {
+    "id": 1954,
+    "zh": "波浪布局",
+    "en": "Wave Layout",
+    "pt": "Layout de Onda"
+  },
+  {
+    "id": 1955,
+    "zh": "紧凑的网格布局，营造波浪效果",
+    "en": "Compact grid, creating wave effect",
+    "pt": "Grade compacta criando efeito de onda"
+  },
+  {
+    "id": 1956,
+    "zh": "当前只有一个左键改了后可能无法点击",
+    "en": "Only remapping one left button may cause failure",
+    "pt": "Remapear apenas um botão esquerdo pode falhar"
+  },
+  {
+    "id": 1957,
+    "zh": "缩小",
+    "en": "Lessen",
+    "pt": "Reduzir"
+  },
+  {
+    "id": 1958,
+    "zh": "灯标区域",
+    "en": "Light Area",
+    "pt": "Área de Luz"
+  },
+  {
+    "id": 1959,
+    "zh": "背景色",
+    "en": "Backcolor",
+    "pt": "Cor de Fundo"
+  },
+  {
+    "id": 1960,
+    "zh": "两泉其美",
+    "en": "Beauty of Two Springs",
+    "pt": "Beleza de Dois Muros"
+  },
+  {
+    "id": 1961,
+    "zh": "花开富贵",
+    "en": "Blossom Prosperity",
+    "pt": "Prosperidade em Flor"
+  },
+  {
+    "id": 1962,
+    "zh": "左右逢源",
+    "en": "Both",
+    "pt": "Ambos"
+  },
+  {
+    "id": 1963,
+    "zh": "单色呼吸",
+    "en": "Monochrome Breath",
+    "pt": "Respiração Monocromática"
+  },
+  {
+    "id": 1964,
+    "zh": "呼吸模式",
+    "en": "Breathing Mode",
+    "pt": "Modo de Respiração"
+  },
+  {
+    "id": 1965,
+    "zh": "流光溢彩",
+    "en": "Brilliant Colorful",
+    "pt": "Brilhante Colorido"
+  },
+  {
+    "id": 1966,
+    "zh": "按键灯",
+    "en": "Button Light",
+    "pt": "Luz dos Botões"
+  },
+  {
+    "id": 1967,
+    "zh": "圣诞",
+    "en": "Christmas",
+    "pt": "Natal"
+  },
+  {
+    "id": 1968,
+    "zh": "彩虹雨滴",
+    "en": "Cloud Burst",
+    "pt": "Chuva de Arco-íris"
+  },
+  {
+    "id": 1969,
+    "zh": "彩色呼吸",
+    "en": "Color Breathing",
+    "pt": "Respiração Colorida"
+  },
+  {
+    "id": 1970,
+    "zh": "颜色更替",
+    "en": "Color Replacement",
+    "pt": "Troca de Cor"
+  },
+  {
+    "id": 1971,
+    "zh": "五彩缤纷",
+    "en": "Colorful",
+    "pt": "Colorido"
+  },
+  {
+    "id": 1972,
+    "zh": "彩带飘动1",
+    "en": "Colorful Ribbon Fluttering 1",
+    "pt": "Fita colorida flutuante 1"
+  },
+  {
+    "id": 1973,
+    "zh": "彩色漩涡",
+    "en": "Colorful Swirls",
+    "pt": "Vórtices coloridos"
+  },
+  {
+    "id": 1974,
+    "zh": "彩色漩涡1",
+    "en": "Colorful Vortex 1",
+    "pt": "Vórtice colorido 1"
+  },
+  {
+    "id": 1975,
+    "zh": "彩色漩涡2",
+    "en": "Colorful Vortex 2",
+    "pt": "Vórtice colorido 2"
+  },
+  {
+    "id": 1976,
+    "zh": "七彩瀑布",
+    "en": "Colorful Waterfall",
+    "pt": "Cachoeira colorida"
+  },
+  {
+    "id": 1977,
+    "zh": "合纵连横",
+    "en": "Connecting Vertically Horizontally",
+    "pt": "Conectando verticalmente e horizontalmente"
+  },
+  {
+    "id": 1978,
+    "zh": "十字架",
+    "en": "Crucifix",
+    "pt": "Cruz"
+  },
+  {
+    "id": 1979,
+    "zh": "数据穿梭",
+    "en": "Data Shuttle",
+    "pt": "Navio de dados"
+  },
+  {
+    "id": 1980,
+    "zh": "数字雨",
+    "en": "Digital Rain",
+    "pt": "Chuva digital"
+  },
+  {
+    "id": 1981,
+    "zh": "点阵屏",
+    "en": "Dot Matrix",
+    "pt": "Matriz de pontos"
+  },
+  {
+    "id": 1982,
+    "zh": "双重漩涡",
+    "en": "Double Vortex",
+    "pt": "Double vórtice"
+  },
+  {
+    "id": 1983,
+    "zh": "龙腾虎跃",
+    "en": "Dragons and Tigers",
+    "pt": "Dragões e Tigres"
+  },
+  {
+    "id": 1984,
+    "zh": "梦幻彩虹",
+    "en": "Dream Rainbow",
+    "pt": "Arco-íris do sonho"
+  },
+  {
+    "id": 1985,
+    "zh": "动态彩虹",
+    "en": "Dynamic Rainbow",
+    "pt": "Arco-íris dinâmico"
+  },
+  {
+    "id": 1986,
+    "zh": "收放自如",
+    "en": "Easy Retract & Release",
+    "pt": "Fácil de retrair e liberar"
+  },
+  {
+    "id": 1987,
+    "zh": "指尖彩虹",
+    "en": "Fingertip Rainbow",
+    "pt": "Arco-íris na ponta dos dedos"
+  },
+  {
+    "id": 1988,
+    "zh": "川流不息",
+    "en": "Flow",
+    "pt": "Fluxo"
+  },
+  {
+    "id": 1989,
+    "zh": "专注",
+    "en": "Focus",
+    "pt": "Foco"
+  },
+  {
+    "id": 1990,
+    "zh": "前景色",
+    "en": "Forecolor",
+    "pt": "Cor da frente"
+  },
+  {
+    "id": 1991,
+    "zh": "前铲灯",
+    "en": "Front Light",
+    "pt": "Luz Frontal"
+  },
+  {
+    "id": 1992,
+    "zh": "幽灵",
+    "en": "Ghost",
+    "pt": "Fantasma"
+  },
+  {
+    "id": 1993,
+    "zh": "心跳乐号",
+    "en": "Heartbeat Melody",
+    "pt": "Música do Batimento Cardíaco"
+  },
+  {
+    "id": 1994,
+    "zh": "一触即发",
+    "en": "Instant Trigger",
+    "pt": "Disparo Instantâneo"
+  },
+  {
+    "id": 1995,
+    "zh": "左右彩虹（静态）",
+    "en": "Left-Right Rainbow (Static)",
+    "pt": "Arco-íris Esquerda-Direita (Estático)"
+  },
+  {
+    "id": 1996,
+    "zh": "左右扫描",
+    "en": "Left-Right Scan",
+    "pt": "Varredura Esquerda-Direita"
+  },
+  {
+    "id": 1997,
+    "zh": "从左至右",
+    "en": "Left to Right",
+    "pt": "Esquerda para Direita"
+  },
+  {
+    "id": 1998,
+    "zh": "正弦光波",
+    "en": "Sine Wave",
+    "pt": "Onda Senoidal"
+  },
+  {
+    "id": 1999,
+    "zh": "LOGO灯",
+    "en": "Logo Light",
+    "pt": "Luz do Logo"
+  },
+  {
+    "id": 2000,
+    "zh": "流星赶月",
+    "en": "Meteor Chasing Moon",
+    "pt": "Meteoro Perseguindo a Lua"
+  },
+  {
+    "id": 2001,
+    "zh": "霓虹",
+    "en": "Neon",
+    "pt": "Neon"
+  },
+  {
+    "id": 2002,
+    "zh": "暗夜烟花",
+    "en": "Night Fireworks",
+    "pt": "Fogos de artifício noturnos"
+  },
+  {
+    "id": 2003,
+    "zh": "单色常亮",
+    "en": "Single Color Constant",
+    "pt": "Luz monocromática constante"
+  },
+  {
+    "id": 2004,
+    "zh": "旋转风车",
+    "en": "Pinwheel",
+    "pt": "Roda de vento"
+  },
+  {
+    "id": 2005,
+    "zh": "光芒四射",
+    "en": "Radiant Radiance",
+    "pt": "Brilho radiante"
+  },
+  {
+    "id": 2006,
+    "zh": "落雨纷纷",
+    "en": "Rain",
+    "pt": "Chuva"
+  },
+  {
+    "id": 2007,
+    "zh": "彩虹流光1",
+    "en": "Rainbow Flow 1",
+    "pt": "Arco-íris fluente 1"
+  },
+  {
+    "id": 2008,
+    "zh": "彩虹流光2",
+    "en": "Rainbow Flow 2",
+    "pt": "Arco-íris fluente 2"
+  },
+  {
+    "id": 2009,
+    "zh": "彩虹流光3",
+    "en": "Rainbow Flow 3",
+    "pt": "Arco-íris fluente 3"
+  },
+  {
+    "id": 2010,
+    "zh": "彩虹流光4",
+    "en": "Rainbow Flow 4",
+    "pt": "Arco-íris fluente 4"
+  },
+  {
+    "id": 2011,
+    "zh": "彩虹交汇",
+    "en": "Rainbow Intersection",
+    "pt": "Interseção do arco-íris"
+  },
+  {
+    "id": 2012,
+    "zh": "彩虹轮盘",
+    "en": "Rainbow Wheel",
+    "pt": "Roda arc-en-ciel"
+  },
+  {
+    "id": 2013,
+    "zh": "雨滴",
+    "en": "Raindrops",
+    "pt": "Gotas de chuva"
+  },
+  {
+    "id": 2014,
+    "zh": "彩带飘动",
+    "en": "Fluttering Ribbons",
+    "pt": "Faixas flutuantes"
+  },
+  {
+    "id": 2015,
+    "zh": "从右至左",
+    "en": "Right to Left",
+    "pt": "Direita para esquerda"
+  },
+  {
+    "id": 2016,
+    "zh": "涟漪扩散",
+    "en": "Ripple Effect",
+    "pt": "Efeito de ondulação"
+  },
+  {
+    "id": 2017,
+    "zh": "旋转乾坤",
+    "en": "Rotation",
+    "pt": "Rotação"
+  },
+  {
+    "id": 2018,
+    "zh": "奔逸绝尘",
+    "en": "Run Fast",
+    "pt": "Correr Rápido"
+  },
+  {
+    "id": 2019,
+    "zh": "扫描",
+    "en": "Scan",
+    "pt": "Varredura"
+  },
+  {
+    "id": 2020,
+    "zh": "蜻蜓点水",
+    "en": "Scratch Surface",
+    "pt": "Raspar a Superfície"
+  },
+  {
+    "id": 2021,
+    "zh": "如影随形",
+    "en": "Shadow Follow",
+    "pt": "Seguir a Sombra"
+  },
+  {
+    "id": 2022,
+    "zh": "双龙出海",
+    "en": "Two Dragons Sail",
+    "pt": "Dois Dragões Navigando"
+  },
+  {
+    "id": 2023,
+    "zh": "侧灯",
+    "en": "Side Light",
+    "pt": "Luz Lateral"
+  },
+  {
+    "id": 2024,
+    "zh": "单点亮",
+    "en": "Single Light Up",
+    "pt": "Luz Única"
+  },
+  {
+    "id": 2025,
+    "zh": "光谱扩散1",
+    "en": "Spectral Diffusion 1",
+    "pt": "Difusão Espectral 1"
+  },
+  {
+    "id": 2026,
+    "zh": "光谱扩散2",
+    "en": "Spectral Diffusion 2",
+    "pt": "Difusão Espectral 2"
+  },
+  {
+    "id": 2027,
+    "zh": "光谱飘动1",
+    "en": "Spectral Fluctuation 1",
+    "pt": "Flutuação Espectral 1"
+  },
+  {
+    "id": 2028,
+    "zh": "光谱飘动2",
+    "en": "Spectral Fluctuation 2",
+    "pt": "Flutuação Espectral 2"
+  },
+  {
+    "id": 2029,
+    "zh": "光谱飘动3",
+    "en": "Spectral Fluctuation 3",
+    "pt": "Flutuação Espectral 3"
+  },
+  {
+    "id": 2030,
+    "zh": "光谱呼吸",
+    "en": "Spectrum Breathing",
+    "pt": "Respiração do Espectro"
+  },
+  {
+    "id": 2031,
+    "zh": "光谱飘动",
+    "en": "Spectrum Float",
+    "pt": "Flutuação do Espectro"
+  },
+  {
+    "id": 2032,
+    "zh": "旋转风暴",
+    "en": "Spinning Storm",
+    "pt": "Tempestade Giratória"
+  },
+  {
+    "id": 2033,
+    "zh": "泉涌奔流",
+    "en": "Spring Surge",
+    "pt": "Corrente de Fonte"
+  },
+  {
+    "id": 2034,
+    "zh": "恒星",
+    "en": "Star",
+    "pt": "Estrela"
+  },
+  {
+    "id": 2035,
+    "zh": "繁星点点",
+    "en": "Starry Night",
+    "pt": "Noite Estrelada"
+  },
+  {
+    "id": 2036,
+    "zh": "常亮模式",
+    "en": "Steady Mode",
+    "pt": "Modo Fixo"
+  },
+  {
+    "id": 2037,
+    "zh": "流光",
+    "en": "Streamer",
+    "pt": "Fluxo de Luz"
+  },
+  {
+    "id": 2038,
+    "zh": "横扫千军",
+    "en": "Sweep Thousands",
+    "pt": "Varre Mil Soldados"
+  },
+  {
+    "id": 2039,
+    "zh": "终端",
+    "en": "Terminal",
+    "pt": "Terminal"
+  },
+  {
+    "id": 2040,
+    "zh": "今日心情",
+    "en": "Today's Mood",
+    "pt": "Humor Hoje"
+  },
+  {
+    "id": 2041,
+    "zh": "打字",
+    "en": "Typing",
+    "pt": "Digitando"
+  },
+  {
+    "id": 2042,
+    "zh": "上下彩虹（静态）",
+    "en": "Up-Down Rainbow",
+    "pt": "Arco-Iris Cima-Baixo"
+  },
+  {
+    "id": 2043,
+    "zh": "漩涡",
+    "en": "Vortex",
+    "pt": "Vórtice"
+  },
+  {
+    "id": 2044,
+    "zh": "雨中漫步",
+    "en": "Walking in Rain",
+    "pt": "Caminhando na Chuva"
+  },
+  {
+    "id": 2045,
+    "zh": "灯效类型",
+    "en": "Light Type",
+    "pt": "Tipo de Luz"
+  },
+  {
+    "id": 2046,
+    "zh": "行",
+    "en": "Line",
+    "pt": "Linha"
+  },
+  {
+    "id": 2047,
+    "zh": "加载固件文件失败",
+    "en": "Load Firmware Failed",
+    "pt": "Falha ao Carregar Firmware"
+  },
+  {
+    "id": 2048,
+    "zh": "加载固件文件...",
+    "en": "Loading Firmware...",
+    "pt": "Carregando Firmware..."
+  },
+  {
+    "id": 2049,
+    "zh": "本地固件",
+    "en": "Local Firmware",
+    "pt": "Firmware Local"
+  },
+  {
+    "id": 2050,
+    "zh": "退出",
+    "en": "Log Out",
+    "pt": "Sair"
+  },
+  {
+    "id": 2051,
+    "zh": "登录",
+    "en": "Log In",
+    "pt": "Entrar"
+  },
+  {
+    "id": 2052,
+    "zh": "登录/注册",
+    "en": "Log In/Sign Up",
+    "pt": "Entrar/Cadastrar"
+  },
+  {
+    "id": 2053,
+    "zh": "登录成功",
+    "en": "Login Successful",
+    "pt": "Login Bem-Sucedido"
+  },
+  {
+    "id": 2054,
+    "zh": "无法设置灯光颜色",
+    "en": "Unable to set lighting color",
+    "pt": "Não é possível definir a cor da luz"
+  },
+  {
+    "id": 2055,
+    "zh": "低",
+    "en": "Low",
+    "pt": "Baixo"
+  },
+  {
+    "id": 2056,
+    "zh": "设备电量过低，请及时充电",
+    "en": "Device battery is too low, please charge in time",
+    "pt": "Bateria do dispositivo muito baixa, carregue logo"
+  },
+  {
+    "id": 2057,
+    "zh": "辅助功能",
+    "en": "Accessibility",
+    "pt": "Acessibilidade"
+  },
+  {
+    "id": 2058,
+    "zh": "系统设置 → 隐私与安全性 → 辅助功能",
+    "en": "System Settings → Privacy & Security → Accessibility",
+    "pt": "Ajustes do Sistema → Privacidade e Segurança → Acessibilidade"
+  },
+  {
+    "id": 2059,
+    "zh": "修改权限后建议完全退出浏览器或重新打开本页。",
+    "en": "After changing permissions, quit the browser completely or reload this page.",
+    "pt": "Após alterar as permissões, feche completamente o navegador ou recarregue esta página."
+  },
+  {
+    "id": 2060,
+    "zh": "在列表中打开对应开关：用 Safari、Chrome 等浏览器访问 HUB 时，请勾选当前浏览器（例如 Google Chrome）。",
+    "en": "Enable the switch for your browser in the list (e.g. Google Chrome when using Chrome).",
+    "pt": "Ative o interruptor do seu navegador na lista (ex.: Google Chrome)."
+  },
+  {
+    "id": 2061,
+    "zh": "不再提示",
+    "en": "Don't show again",
+    "pt": "Não mostrar novamente"
+  },
+  {
+    "id": 2062,
+    "zh": "输入监控",
+    "en": "Input Monitoring",
+    "pt": "Monitoramento de Entrada"
+  },
+  {
+    "id": 2063,
+    "zh": "系统设置 → 隐私与安全性 → 输入监控",
+    "en": "System Settings → Privacy & Security → Input Monitoring",
+    "pt": "Ajustes do Sistema → Privacidade e Segurança → Monitoramento de Entrada"
+  },
+  {
+    "id": 2064,
+    "zh": "部分功能需要系统在「输入监控」或「辅助功能」中允许您当前使用的浏览器。系统设置无法从网页自动打开，请按下方路径手动进入（界面以您当前 macOS 版本为准）。",
+    "en": "Some features require your browser to be allowed under Input Monitoring or Accessibility in System Settings. This page cannot open System Settings automatically—please follow the paths below (wording may vary by macOS version).",
+    "pt": "Alguns recursos exigem que seu navegador seja permitido em Monitoramento de Entrada ou Acessibilidade. Esta página não pode abrir os Ajustes do Sistema automaticamente — siga os caminhos abaixo."
+  },
+  {
+    "id": 2065,
+    "zh": "未检测到设备，请检查是否已授予输入监控或辅助功能权限。",
+    "en": "No device detected. Please check whether Input Monitoring or Accessibility permission is granted.",
+    "pt": "Nenhum dispositivo detectado. Verifique se a permissão de Monitoramento de Entrada ou Acessibilidade foi concedida."
+  },
+  {
+    "id": 2066,
+    "zh": "无法从本页可靠跳转到系统设置，请手动按路径查找；若系统搜索可用，也可在系统设置中搜索「输入监控」。",
+    "en": "System Settings cannot be opened reliably from this page. You can also search for \"Input Monitoring\" in System Settings if search is available.",
+    "pt": "Os Ajustes do Sistema não podem ser abertos de forma confiável a partir desta página. Você também pode pesquisar por \"Monitoramento de Entrada\"."
+  },
+  {
+    "id": 2067,
+    "zh": "重新扫描",
+    "en": "Rescan",
+    "pt": "Escanear novamente"
+  },
+  {
+    "id": 2068,
+    "zh": "macOS 输入监控与辅助功能",
+    "en": "macOS Input Monitoring & Accessibility",
+    "pt": "Monitoramento de Entrada e Acessibilidade do macOS"
+  },
+  {
+    "id": 2069,
+    "zh": "查看帮助文档",
+    "en": "View help docs",
+    "pt": "Ver ajuda"
+  },
+  {
+    "id": 2070,
+    "zh": "松开即停止",
+    "en": "Stop when released",
+    "pt": "Parar ao soltar"
+  },
+  {
+    "id": 2071,
+    "zh": "松开后完成本轮停止",
+    "en": "Stop after completing current cycle",
+    "pt": "Parar após completar o ciclo"
+  },
+  {
+    "id": 2072,
+    "zh": "再次按下后停止",
+    "en": "Stop when pressed again",
+    "pt": "Parar ao pressionar novamente"
+  },
+  {
+    "id": 2073,
+    "zh": "再次按下后完成本轮停止",
+    "en": "Stop after cycle when pressed again",
+    "pt": "Parar após ciclo ao pressionar novamente"
+  },
+  {
+    "id": 2074,
+    "zh": "无停止条件，期间再次按下会立刻重新执行快捷指令",
+    "en": "No stop condition, re-press restarts",
+    "pt": "Sem condição de parada, re-pressionar reinicia"
+  },
+  {
+    "id": 2075,
+    "zh": "无停止条件",
+    "en": "No Stop Condition",
+    "pt": "Sem Condição de Parada"
+  },
+  {
+    "id": 2076,
+    "zh": "内容",
+    "en": "Content",
+    "pt": "Conteúdo"
+  },
+  {
+    "id": 2077,
+    "zh": "循环至按键松开",
+    "en": "Cycle until released",
+    "pt": "Ciclo até soltar"
+  },
+  {
+    "id": 2078,
+    "zh": "循环至按键松开，立即停止",
+    "en": "Cycle until released, stop immediately",
+    "pt": "Ciclo até soltar, parar imediatamente"
+  },
+  {
+    "id": 2079,
+    "zh": "编辑快捷指令名称",
+    "en": "Edit Macro Name",
+    "pt": "Editar Nome do Macro"
+  },
+  {
+    "id": 2080,
+    "zh": "执行",
+    "en": "Execute",
+    "pt": "Executar"
+  },
+  {
+    "id": 2081,
+    "zh": "失败",
+    "en": "Failed",
+    "pt": "Falha"
+  },
+  {
+    "id": 2082,
+    "zh": "存在相同的快捷指令名,请修改快捷指令名",
+    "en": "Duplicate macro name, please modify it",
+    "pt": "Já existe um nome de macro idêntico, por favor modifique o nome"
+  },
+  {
+    "id": 2083,
+    "zh": "按住循环",
+    "en": "Hold to Cycle",
+    "pt": "Segurar para Ciclar"
+  },
+  {
+    "id": 2084,
+    "zh": "按住重复，松开停止",
+    "en": "Hold to Repeat, Release to Stop",
+    "pt": "Segurar para Repetir, Soltar para Parar"
+  },
+  {
+    "id": 2085,
+    "zh": "插入按键按下",
+    "en": "Insert Key Press",
+    "pt": "Inserir Pressionar Tecla"
+  },
+  {
+    "id": 2086,
+    "zh": "请输入一个要插入的键盘按键",
+    "en": "Please input a keyboard key to insert",
+    "pt": "Por favor, digite uma tecla do teclado para inserir"
+  },
+  {
+    "id": 2087,
+    "zh": "插入滚轮滚动",
+    "en": "Insert Scroll",
+    "pt": "Inserir Rolagem"
+  }
+]

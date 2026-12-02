@@ -1,0 +1,20 @@
+# Rust build output
+patcher/target/
+
+# Generated binaries & local test artifacts (published via GitHub Releases)
+release/
+release-dist/
+dist/
+extracted/
+
+# Backups & self-updater temp files
+*.orig.bak
+*.new
+*.old
+
+# Local agent/editor state
+.agents/
+.unslop-anything/
+node_modules/
+.DS_Store
+Thumbs.db

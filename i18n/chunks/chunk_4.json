@@ -1,0 +1,2987 @@
+[
+  {
+    "id": 2088,
+    "zh": "正数向上滚动，负数向下滚动",
+    "en": "Positive values scroll up, negative scroll down",
+    "pt": "Valores positivos rolam para cima, negativos para baixo"
+  },
+  {
+    "id": 2089,
+    "zh": "插入按键松开",
+    "en": "Insert Key Release",
+    "pt": "Inserir Liberação de Tecla"
+  },
+  {
+    "id": 2090,
+    "zh": "循环",
+    "en": "Loop",
+    "pt": "Loop"
+  },
+  {
+    "id": 2091,
+    "zh": "循环到任意键按下",
+    "en": "Loop Until Any Key Press",
+    "pt": "Loop Até Qualquer Tecla"
+  },
+  {
+    "id": 2092,
+    "zh": "循环到此键按下",
+    "en": "Loop Until This Key Press",
+    "pt": "Loop Até Esta Tecla"
+  },
+  {
+    "id": 2093,
+    "zh": "按下一直输出，再次按下输出完本轮后停止",
+    "en": "Hold to Keep Outputting, Press Again to Finish Current Cycle and Stop",
+    "pt": "Segurar para Continuar, Pressione Novamente para Terminar o Ciclo"
+  },
+  {
+    "id": 2094,
+    "zh": "长按一直输出，松开停止输出",
+    "en": "Hold to Keep Outputting, Release to Stop",
+    "pt": "Segurar para Continuar, Soltar para Parar"
+  },
+  {
+    "id": 2095,
+    "zh": "循环至此键按下",
+    "en": "Loop Until This Key Pressed",
+    "pt": "Loop até que esta tecla seja pressionada"
+  },
+  {
+    "id": 2096,
+    "zh": "循环至任意键按下",
+    "en": "Loop Until Any Key Pressed",
+    "pt": "Loop até que qualquer tecla seja pressionada"
+  },
+  {
+    "id": 2097,
+    "zh": "未命名快捷指令",
+    "en": "Unnamed Shortcut",
+    "pt": "Atalho sem nome"
+  },
+  {
+    "id": 2098,
+    "zh": "重复直至任意键按下",
+    "en": "Repeat Until Any Key Pressed",
+    "pt": "Repetir até que qualquer tecla seja pressionada"
+  },
+  {
+    "id": 2099,
+    "zh": "已保存{msg}的录制",
+    "en": "Recording of {msg} saved",
+    "pt": "Gravação de {msg} salva"
+  },
+  {
+    "id": 2100,
+    "zh": "滚轮下滚",
+    "en": "Scroll Down",
+    "pt": "Rolagem para baixo"
+  },
+  {
+    "id": 2101,
+    "zh": "滚轮上滚",
+    "en": "Scroll Up",
+    "pt": "Rolagem para cima"
+  },
+  {
+    "id": 2102,
+    "zh": "开始录制",
+    "en": "Start Recording",
+    "pt": "Iniciar gravação"
+  },
+  {
+    "id": 2103,
+    "zh": "启动方式",
+    "en": "Start Method",
+    "pt": "Modo de Inicialização"
+  },
+  {
+    "id": 2104,
+    "zh": "停止录制",
+    "en": "Stop Recording",
+    "pt": "Parar gravação"
+  },
+  {
+    "id": 2105,
+    "zh": "次",
+    "en": "times",
+    "pt": "vezes"
+  },
+  {
+    "id": 2106,
+    "zh": "次，",
+    "en": "times,",
+    "pt": "vezes,"
+  },
+  {
+    "id": 2107,
+    "zh": "当前快捷指令内容为空，请先在[快捷指令设置]中编辑",
+    "en": "Current shortcut content is empty, please edit in [Shortcut Settings] first.",
+    "pt": "Conteúdo do atalho atual está vazio, por favor edite em [Configurações de Atalhos] primeiro."
+  },
+  {
+    "id": 2108,
+    "zh": "继续导出",
+    "en": "Export anyway",
+    "pt": "Exportar mesmo assim"
+  },
+  {
+    "id": 2109,
+    "zh": "此快捷指令内容为空，是否还要导出？",
+    "en": "This shortcut is empty. Do you still want to export it?",
+    "pt": "Este atalho está vazio. Deseja exportá-lo mesmo assim?"
+  },
+  {
+    "id": 2110,
+    "zh": "导出快捷指令",
+    "en": "Export shortcut",
+    "pt": "Exportar atalho"
+  },
+  {
+    "id": 2111,
+    "zh": "导入快捷指令",
+    "en": "Import shortcut",
+    "pt": "Importar atalho"
+  },
+  {
+    "id": 2112,
+    "zh": "导入后将覆盖当前快捷指令的内容，是否继续？",
+    "en": "Importing will overwrite the contents of the current shortcut. Continue?",
+    "pt": "A importação substituirá o conteúdo do atalho atual. Continuar?"
+  },
+  {
+    "id": 2113,
+    "zh": "选择或新建快捷指令后，即可查看和编辑动作",
+    "en": "Select or create a shortcut to view and edit its actions.",
+    "pt": "Selecione ou crie um atalho para visualizar e editar suas ações."
+  },
+  {
+    "id": 2114,
+    "zh": "AI 生成快捷指令",
+    "en": "AI Generate Shortcut",
+    "pt": "IA Gera Atalho"
+  },
+  {
+    "id": 2115,
+    "zh": "输入你需要生成的指令，让 AI 帮你完成",
+    "en": "Enter the command you need to generate, and AI will help you complete it.",
+    "pt": "Digite o comando que você precisa gerar, e a IA irá ajudá-lo a completá-lo."
+  },
+  {
+    "id": 2116,
+    "zh": "应用",
+    "en": "Apply",
+    "pt": "Aplicar"
+  },
+  {
+    "id": 2117,
+    "zh": "应用将会覆盖当前配置，是否继续?",
+    "en": "Application will overwrite current configuration, continue?",
+    "pt": "A aplicação substituirá a configuração atual, continuar?"
+  },
+  {
+    "id": 2118,
+    "zh": "应用将会添加新的快捷指令配置，是否继续?",
+    "en": "Application will add new shortcut configuration, continue?",
+    "pt": "A aplicação adicionará uma nova configuração de atalhos, continuar?"
+  },
+  {
+    "id": 2119,
+    "zh": "应用将会覆盖当前选中的快捷指令配置，是否继续?",
+    "en": "Application will overwrite selected shortcut configuration, continue?",
+    "pt": "A aplicação substituirá a configuração do atalho selecionado, continuar?"
+  },
+  {
+    "id": 2120,
+    "zh": "已应用到右侧快捷指令列表",
+    "en": "Applied to the right shortcut list",
+    "pt": "Aplicado à lista de atalhos à direita"
+  },
+  {
+    "id": 2121,
+    "zh": "已应用到当前快捷指令配置",
+    "en": "Applied to current shortcut configuration",
+    "pt": "Aplicado à configuração de atalho atual"
+  },
+  {
+    "id": 2122,
+    "zh": "应用快捷指令",
+    "en": "Apply Shortcut",
+    "pt": "Aplicar Atalho"
+  },
+  {
+    "id": 2123,
+    "zh": "改键失败",
+    "en": "Key remapping failed",
+    "pt": "Falha ao remapear a tecla"
+  },
+  {
+    "id": 2124,
+    "zh": "确定清空当前快捷指令的所有动作吗？",
+    "en": "Clear all actions in the current shortcut?",
+    "pt": "Limpar todas as ações do atalho atual?"
+  },
+  {
+    "id": 2125,
+    "zh": "收起",
+    "en": "Collapse",
+    "pt": "Recolher"
+  },
+  {
+    "id": 2126,
+    "zh": "当前指令共 {count} 条",
+    "en": "Current command has {count} items",
+    "pt": "O comando atual tem {count} itens"
+  },
+  {
+    "id": 2127,
+    "zh": "将 {source} 复制到 {target}",
+    "en": "Copy {source} to {target}?",
+    "pt": "Copiar {source} para {target}?"
+  },
+  {
+    "id": 2128,
+    "zh": "当前快捷指令没有录制内容，无法复制",
+    "en": "The current shortcut has no recorded content and cannot be copied.",
+    "pt": "O atalho atual não possui conteúdo gravado e não pode ser copiado."
+  },
+  {
+    "id": 2129,
+    "zh": "没有可用的空快捷指令槽位，无法复制",
+    "en": "No empty shortcut slot is available for copying.",
+    "pt": "Não há espaço vazio para atalhos disponível para copiar."
+  },
+  {
+    "id": 2130,
+    "zh": "已将 {source} 复制到 {target}",
+    "en": "Copied {source} to {target}",
+    "pt": "{source} copiado para {target}"
+  },
+  {
+    "id": 2131,
+    "zh": "创建会话失败",
+    "en": "Failed to create conversation",
+    "pt": "Falha ao criar conversa"
+  },
+  {
+    "id": 2132,
+    "zh": "插入延迟",
+    "en": "Insert Delay",
+    "pt": "Inserir Atraso"
+  },
+  {
+    "id": 2133,
+    "zh": "确定要删除快捷指令 \"{name}\" 吗？\n\n⚠️ 删除后将无法恢复，请谨慎操作！",
+    "en": "Are you sure you want to delete shortcut \"{name}\"?\n\n⚠️ Cannot recover after deletion, please be careful!",
+    "pt": "Tem certeza que deseja excluir o atalho \"{name}\"?\n\n⚠️ Não é possível recuperar após exclusão, por favor, tenha cuidado!"
+  },
+  {
+    "id": 2134,
+    "zh": "正在删除快捷指令 \"{name}\"...",
+    "en": "Deleting shortcut \"{name}\"...",
+    "pt": "Excluindo atalho \"{name}\"..."
+  },
+  {
+    "id": 2135,
+    "zh": "请选择快捷指令进行编辑",
+    "en": "Please select a shortcut to edit",
+    "pt": "Por favor, selecione um atalho para editar"
+  },
+  {
+    "id": 2136,
+    "zh": "暂无快捷指令，点击左侧按钮新建",
+    "en": "No shortcuts yet. Click the button on the left to create one.",
+    "pt": "Nenhum atalho. Clique no botão à esquerda para criar um."
+  },
+  {
+    "id": 2137,
+    "zh": "此快捷指令文件为空，请先在快捷指令设置中编辑",
+    "en": "This shortcut file is empty, please edit it in shortcut settings first",
+    "pt": "Este arquivo de atalho está vazio, por favor edite-o nas configurações de atalho primeiro"
+  },
+  {
+    "id": 2138,
+    "zh": "生成一个快速EQ连点的快捷指令",
+    "en": "Generate a quick EQ click shortcut",
+    "pt": "Gerar um atalho para clique rápido EQ"
+  },
+  {
+    "id": 2139,
+    "zh": "帮我生成一个按下W键然后按Space的跳跃快捷指令",
+    "en": "Generate a jump shortcut: press W then Space",
+    "pt": "Gerar um atalho para salto: pressione W, depois Espaço"
+  },
+  {
+    "id": 2140,
+    "zh": "生成一个1234连续按键的快捷指令",
+    "en": "Generate a shortcut for 1234 consecutive keystrokes",
+    "pt": "Gerar um atalho para 1234 toques consecutivos"
+  },
+  {
+    "id": 2141,
+    "zh": "示例：",
+    "en": "Example:",
+    "pt": "Exemplo:"
+  },
+  {
+    "id": 2142,
+    "zh": "执行次数",
+    "en": "Execution Count",
+    "pt": "Número de execuções"
+  },
+  {
+    "id": 2143,
+    "zh": "执行/停止方式",
+    "en": "Execution / Stop Mode",
+    "pt": "Modo de execução / parada"
+  },
+  {
+    "id": 2144,
+    "zh": "退出对话",
+    "en": "Exit Conversation",
+    "pt": "Sair da conversa"
+  },
+  {
+    "id": 2145,
+    "zh": "展开",
+    "en": "Expand",
+    "pt": "Expandir"
+  },
+  {
+    "id": 2146,
+    "zh": "导出失败",
+    "en": "Export failed",
+    "pt": "Falha na exportação"
+  },
+  {
+    "id": 2147,
+    "zh": "导出成功",
+    "en": "Export successful",
+    "pt": "Exportação concluída"
+  },
+  {
+    "id": 2148,
+    "zh": "全屏",
+    "en": "Full Screen",
+    "pt": "Tela cheia"
+  },
+  {
+    "id": 2149,
+    "zh": "生成一个A键和B键快速连按的快捷指令",
+    "en": "Generate a shortcut for quickly pressing A and B keys in sequence",
+    "pt": "Gere um atalho para pressionar rapidamente as teclas A e B em sequência"
+  },
+  {
+    "id": 2150,
+    "zh": "生成一个按下X键然后按Y键的组合快捷指令",
+    "en": "Generate a combined shortcut for pressing X then Y",
+    "pt": "Gere um atalho combinado para pressionar X, depois Y"
+  },
+  {
+    "id": 2151,
+    "zh": "生成一个上下左右方向键连续按的快捷指令",
+    "en": "Generate a shortcut for pressing up, down, left, right arrow keys in sequence",
+    "pt": "Gere um atalho para pressionar as teclas de seta para cima, baixo, esquerda e direita em sequência"
+  },
+  {
+    "id": 2152,
+    "zh": "正在生成中...",
+    "en": "Generating...",
+    "pt": "Gerando..."
+  },
+  {
+    "id": 2153,
+    "zh": "正在生成\"快捷指令: {query}\"",
+    "en": "Generating \"Macro: {query}\"",
+    "pt": "Gerando \"Atalho: {query}\""
+  },
+  {
+    "id": 2154,
+    "zh": "你好，请输入要生成的快捷指令内容",
+    "en": "Hello, please enter the content of the macro to generate",
+    "pt": "Olá, por favor insira o conteúdo do atalho a ser gerado"
+  },
+  {
+    "id": 2155,
+    "zh": "导入成功，请保存以写入设备",
+    "en": "Import successful. Save to write the shortcut to the device.",
+    "pt": "Importação concluída. Salve para gravar o atalho no dispositivo."
+  },
+  {
+    "id": 2156,
+    "zh": "不同设备型号之间不支持导入",
+    "en": "Importing between different device models is not supported.",
+    "pt": "A importação entre modelos diferentes de dispositivos não é compatível."
+  },
+  {
+    "id": 2157,
+    "zh": "插入键盘按键",
+    "en": "Insert Keyboard Key",
+    "pt": "Inserir tecla do teclado"
+  },
+  {
+    "id": 2158,
+    "zh": "快捷指令列表",
+    "en": "Macro List",
+    "pt": "Lista de atalhos"
+  },
+  {
+    "id": 2159,
+    "zh": "加载历史记录失败",
+    "en": "Failed to load history",
+    "pt": "Falha ao carregar o histórico"
+  },
+  {
+    "id": 2160,
+    "zh": "暂无快捷指令配置",
+    "en": "No macros configured",
+    "pt": "Nenhum atalho configurado"
+  },
+  {
+    "id": 2161,
+    "zh": "快捷指令缺少标识，无法绑定到按键",
+    "en": "This shortcut has no identifier and cannot be assigned to a button.",
+    "pt": "Este atalho não possui identificador e não pode ser atribuído a um botão."
+  },
+  {
+    "id": 2162,
+    "zh": "插入鼠标按键",
+    "en": "Insert Mouse Button",
+    "pt": "Inserir botão do mouse"
+  },
+  {
+    "id": 2163,
+    "zh": "快捷指令名称已存在",
+    "en": "Macro name already exists",
+    "pt": "Nome do atalho já existe"
+  },
+  {
+    "id": 2164,
+    "zh": "快捷指令名称",
+    "en": "Shortcut Name",
+    "pt": "Nome do atalho"
+  },
+  {
+    "id": 2165,
+    "zh": "名称不能为空",
+    "en": "Name required",
+    "pt": "Nome obrigatório"
+  },
+  {
+    "id": 2166,
+    "zh": "没有可应用的快捷指令数据",
+    "en": "No macro data available",
+    "pt": "Nenhum dado de atalho aplicável"
+  },
+  {
+    "id": 2167,
+    "zh": "当前快捷指令没有动作，是否仍要保存？",
+    "en": "This shortcut has no actions. Save anyway?",
+    "pt": "Este atalho não possui ações. Deseja salvar mesmo assim?"
+  },
+  {
+    "id": 2168,
+    "zh": "保存空快捷指令",
+    "en": "Save Empty Shortcut",
+    "pt": "Salvar atalho vazio"
+  },
+  {
+    "id": 2169,
+    "zh": "启动方式：",
+    "en": "Start Mode:",
+    "pt": "Modo de Início:"
+  },
+  {
+    "id": 2170,
+    "zh": "思考中...",
+    "en": "Thinking...",
+    "pt": "Pensando..."
+  },
+  {
+    "id": 2171,
+    "zh": "已完成思考",
+    "en": "Thinking Complete",
+    "pt": "Pensamento Concluído"
+  },
+  {
+    "id": 2172,
+    "zh": "不重复",
+    "en": "No Repeat",
+    "pt": "Não Repetir"
+  },
+  {
+    "id": 2173,
+    "zh": "循环至松开，完成本轮",
+    "en": "Loop Until Release, Complete Round",
+    "pt": "Repetir até Soltar, Concluir Rodada"
+  },
+  {
+    "id": 2174,
+    "zh": "无法识别当前设备方案商",
+    "en": "Unable to identify the current device solution provider.",
+    "pt": "Não foi possível identificar o fornecedor da solução do dispositivo atual."
+  },
+  {
+    "id": 2175,
+    "zh": "当前有未保存的修改，导入后将丢失。",
+    "en": "Unsaved changes will be lost after importing.",
+    "pt": "As alterações não salvas serão perdidas após a importação."
+  },
+  {
+    "id": 2176,
+    "zh": "当前鼠标类型不支持此操作",
+    "en": "This mouse type does not support this operation.",
+    "pt": "Este tipo de mouse não oferece suporte a esta operação."
+  },
+  {
+    "id": 2177,
+    "zh": "可点击键盘图上的按键，进行单键的触发行程和快速触发设置，也可在下方进行全局设置",
+    "en": "Click keys on keyboard diagram for per-key trigger/stroke & quick trigger, or global settings below",
+    "pt": "Clique nas teclas para ajustar gatilho/curso por tecla e gatilho rápido, ou configurações globais abaixo"
+  },
+  {
+    "id": 2178,
+    "zh": "触底始终触发",
+    "en": "Always trigger when bottoming out",
+    "pt": "Sempre disparar ao tocar o fundo"
+  },
+  {
+    "id": 2179,
+    "zh": "全程快速触发",
+    "en": "Full-range Quick Trigger",
+    "pt": "Acionamento rápido de todo o percurso"
+  },
+  {
+    "id": 2180,
+    "zh": "动态重置行程",
+    "en": "Dynamic Reset Travel",
+    "pt": "Distância de redefinição dinâmica"
+  },
+  {
+    "id": 2181,
+    "zh": "动态触发行程",
+    "en": "Dynamic Actuation Travel",
+    "pt": "Distância de ativação dinâmica"
+  },
+  {
+    "id": 2182,
+    "zh": "特殊设置优先级高于全局设置，继续点击键盘图上的按键可多选或取消选择",
+    "en": "Special settings take precedence over global ones, continue clicking keys on the keyboard diagram to select multiple or deselect",
+    "pt": "As configurações especiais têm prioridade sobre as globais. Continue clicando nas teclas no diagrama do teclado para selecionar múltiplas ou desmarcar"
+  },
+  {
+    "id": 2183,
+    "zh": "轴体行程",
+    "en": "Switch Travel",
+    "pt": "Curso do Switch"
+  },
+  {
+    "id": 2184,
+    "zh": "触发行程",
+    "en": "Trigger Travel",
+    "pt": "Trajeto de Disparo"
+  },
+  {
+    "id": 2185,
+    "zh": "跟随全局",
+    "en": "Follow Global",
+    "pt": "Seguir Global"
+  },
+  {
+    "id": 2186,
+    "zh": "当按键按下超过设置的触发行程后，并且已经松开至快速重置状态，重新按下按键达所设置的灵敏度，即可继续触发",
+    "en": "When the key is pressed beyond the set actuation stroke and has been released to the quick reset state, re-pressing the key to the set sensitivity will trigger again",
+    "pt": "Quando a tecla é pressionada além do trajeto de acionamento definido e liberada para o estado de reset rápido, pressioná-la novamente com a sensibilidade definida acionará a resposta novamente"
+  },
+  {
+    "id": 2187,
+    "zh": "当按键按下超过设置的触发行程后，松开按键达到所设置的灵敏度，即可停止触发",
+    "en": "When the key is pressed beyond the set actuation stroke, releasing the key to the set sensitivity will stop the trigger",
+    "pt": "Quando a tecla é pressionada além do trajeto de acionamento definido, liberá-la até a sensibilidade definida interromperá o acionamento"
+  },
+  {
+    "id": 2188,
+    "zh": "按键按下达到触发行程后，才会触发响应，触发行程越低，物理响应速度越快，但更容易误触",
+    "en": "The key only responds after the actuation stroke is reached. A lower actuation stroke means faster physical response but higher risk of accidental triggering",
+    "pt": "A tecla responde apenas após atingir o trajeto de acionamento. Um trajeto de acionamento menor proporciona resposta física mais rápida, mas aumenta o risco de acionamento acidental"
+  },
+  {
+    "id": 2189,
+    "zh": "特殊设置优先级高于全局设置，继续可点击键盘图上的按键可多选",
+    "en": "Special settings have higher priority than global settings. Click on the keys in the keyboard diagram to select multiple",
+    "pt": "Configurações especiais têm prioridade sobre configurações globais. Clique nas teclas no diagrama do teclado para selecionar várias"
+  },
+  {
+    "id": 2190,
+    "zh": "根据按下或释放按键的意图动态地调整触发行程和重置行程",
+    "en": "Dynamically adjust actuation stroke and reset stroke based on the intent of pressing or releasing a key",
+    "pt": "Ajusta dinamicamente o trajeto de acionamento e o trajeto de reset com base na intenção de pressionar ou soltar uma tecla"
+  },
+  {
+    "id": 2191,
+    "zh": "磁轴行程",
+    "en": "Magnetic Stroke",
+    "pt": "Ciclo Magnético"
+  },
+  {
+    "id": 2192,
+    "zh": "关于",
+    "en": "About",
+    "pt": "Sobre"
+  },
+  {
+    "id": 2193,
+    "zh": "设备中心",
+    "en": "Device Center",
+    "pt": "Centro de Dispositivos"
+  },
+  {
+    "id": 2194,
+    "zh": "来到了一个错误的页面",
+    "en": "Wrong Page",
+    "pt": "Página Incorreta"
+  },
+  {
+    "id": 2195,
+    "zh": "插件市场",
+    "en": "Plugin Market",
+    "pt": "Mercado de Plugins"
+  },
+  {
+    "id": 2196,
+    "zh": "设置",
+    "en": "Settings",
+    "pt": "Configurações"
+  },
+  {
+    "id": 2197,
+    "zh": "手动校准",
+    "en": "Manual Calibration",
+    "pt": "Calibração Manual"
+  },
+  {
+    "id": 2198,
+    "zh": "平台公告",
+    "en": "Announcement",
+    "pt": "Comunicado"
+  },
+  {
+    "id": 2199,
+    "zh": "消息更新失败，当前显示缓存内容",
+    "en": "Could not update messages. Showing cached content.",
+    "pt": "Não foi possível atualizar. Exibindo conteúdo em cache."
+  },
+  {
+    "id": 2200,
+    "zh": "关闭提醒",
+    "en": "Dismiss reminder",
+    "pt": "Fechar lembrete"
+  },
+  {
+    "id": 2201,
+    "zh": "暂无消息",
+    "en": "No messages",
+    "pt": "Nenhuma mensagem"
+  },
+  {
+    "id": 2202,
+    "zh": "消息筛选",
+    "en": "Filter messages",
+    "pt": "Filtrar mensagens"
+  },
+  {
+    "id": 2203,
+    "zh": "前往",
+    "en": "Open",
+    "pt": "Abrir"
+  },
+  {
+    "id": 2204,
+    "zh": "有未读消息",
+    "en": "You have unread messages",
+    "pt": "Você tem mensagens não lidas"
+  },
+  {
+    "id": 2205,
+    "zh": "互动消息",
+    "en": "Interactions",
+    "pt": "Interações"
+  },
+  {
+    "id": 2206,
+    "zh": "稍后再说",
+    "en": "Later",
+    "pt": "Mais tarde"
+  },
+  {
+    "id": 2207,
+    "zh": "消息加载失败，请重试",
+    "en": "Could not load messages. Please retry.",
+    "pt": "Não foi possível carregar as mensagens. Tente novamente."
+  },
+  {
+    "id": 2208,
+    "zh": "加载更多",
+    "en": "Load more",
+    "pt": "Carregar mais"
+  },
+  {
+    "id": 2209,
+    "zh": "正在加载消息…",
+    "en": "Loading messages…",
+    "pt": "Carregando mensagens…"
+  },
+  {
+    "id": 2210,
+    "zh": "全部已读",
+    "en": "Mark all as read",
+    "pt": "Marcar todas como lidas"
+  },
+  {
+    "id": 2211,
+    "zh": "{title}，标为已读",
+    "en": "{title}, mark as read",
+    "pt": "{title}, marcar como lida"
+  },
+  {
+    "id": 2212,
+    "zh": "新消息提醒",
+    "en": "New message",
+    "pt": "Nova mensagem"
+  },
+  {
+    "id": 2213,
+    "zh": "（在新窗口打开）",
+    "en": "(opens in a new window)",
+    "pt": "(abre em uma nova janela)"
+  },
+  {
+    "id": 2214,
+    "zh": "暂无更多消息",
+    "en": "No more messages",
+    "pt": "Não há mais mensagens"
+  },
+  {
+    "id": 2215,
+    "zh": "暂无未读消息",
+    "en": "No unread messages",
+    "pt": "Nenhuma mensagem não lida"
+  },
+  {
+    "id": 2216,
+    "zh": "通知",
+    "en": "Notification",
+    "pt": "Notificação"
+  },
+  {
+    "id": 2217,
+    "zh": "{title}，已读",
+    "en": "{title}, read",
+    "pt": "{title}, lida"
+  },
+  {
+    "id": 2218,
+    "zh": "重试",
+    "en": "Retry",
+    "pt": "Tentar novamente"
+  },
+  {
+    "id": 2219,
+    "zh": "用户调研",
+    "en": "User survey",
+    "pt": "Pesquisa com usuários"
+  },
+  {
+    "id": 2220,
+    "zh": "系统通知",
+    "en": "System notification",
+    "pt": "Notificação do sistema"
+  },
+  {
+    "id": 2221,
+    "zh": "消息中心",
+    "en": "Message center",
+    "pt": "Central de mensagens"
+  },
+  {
+    "id": 2222,
+    "zh": "暂时无法获取消息",
+    "en": "Messages are currently unavailable",
+    "pt": "Mensagens indisponíveis no momento"
+  },
+  {
+    "id": 2223,
+    "zh": "未读",
+    "en": "Unread",
+    "pt": "Não lidas"
+  },
+  {
+    "id": 2224,
+    "zh": "请求参数有误，请检查后重试",
+    "en": "Invalid request. Please check and try again"
+  },
+  {
+    "id": 2225,
+    "zh": "没有权限执行此操作",
+    "en": "You do not have permission for this action"
+  },
+  {
+    "id": 2226,
+    "zh": "网络连接失败，请检查网络后重试",
+    "en": "Network error. Please check your connection"
+  },
+  {
+    "id": 2227,
+    "zh": "请求的内容不存在",
+    "en": "The requested content was not found"
+  },
+  {
+    "id": 2228,
+    "zh": "请求失败，请稍后重试",
+    "en": "Request failed. Please try again later"
+  },
+  {
+    "id": 2229,
+    "zh": "服务器繁忙，请稍后重试",
+    "en": "Server is busy. Please try again later"
+  },
+  {
+    "id": 2230,
+    "zh": "请求超时，请稍后重试",
+    "en": "Request timed out. Please try again later"
+  },
+  {
+    "id": 2231,
+    "zh": "操作过于频繁，请稍后再试",
+    "en": "Too many requests. Please try again later"
+  },
+  {
+    "id": 2232,
+    "zh": "登录已过期，请重新登录",
+    "en": "Session expired. Please sign in again"
+  },
+  {
+    "id": 2233,
+    "zh": "当前操作中包含设备正在使用配置请勿删除",
+    "en": "Cannot delete active device config",
+    "pt": "Não delete a configuração em uso"
+  },
+  {
+    "id": 2234,
+    "zh": "云端配置数量不能超过20个",
+    "en": "Cloud config limit: 20",
+    "pt": "Limite de configurações na nuvem: 20"
+  },
+  {
+    "id": 2235,
+    "zh": "配置码与当前设备不匹配",
+    "en": "Config code mismatch",
+    "pt": "Código de configuração não corresponde"
+  },
+  {
+    "id": 2236,
+    "zh": "确定要关闭吗？",
+    "en": "Close?",
+    "pt": "Fechar?"
+  },
+  {
+    "id": 2237,
+    "zh": "创建配置失败",
+    "en": "Config creation failed",
+    "pt": "Falha ao criar configuração"
+  },
+  {
+    "id": 2238,
+    "zh": "新配置 \"{name}\" 创建成功 (ID: {id})",
+    "en": "New config \"{name}\" created (ID: {id})",
+    "pt": "Nova configuração \"{name}\" criada (ID: {id})"
+  },
+  {
+    "id": 2239,
+    "zh": "数据库清理失败",
+    "en": "Database clean failed",
+    "pt": "Falha ao limpar banco de dados"
+  },
+  {
+    "id": 2240,
+    "zh": "数据库清理完成，删除了 {count} 条异常记录",
+    "en": "Database cleaned, {count} records deleted",
+    "pt": "Banco de dados limpo, {count} registros excluídos"
+  },
+  {
+    "id": 2241,
+    "zh": "数据库状态良好，无异常数据",
+    "en": "Database is healthy",
+    "pt": "Banco de dados saudável"
+  },
+  {
+    "id": 2242,
+    "zh": "确定要将云配置删除吗?",
+    "en": "Delete cloud config?",
+    "pt": "Excluir configuração na nuvem?"
+  },
+  {
+    "id": 2243,
+    "zh": "确定要将配置删除吗?",
+    "en": "Delete config?",
+    "pt": "Excluir configuração?"
+  },
+  {
+    "id": 2244,
+    "zh": "请勿删除当前配置",
+    "en": "Cannot delete current config",
+    "pt": "Não delete a configuração atual"
+  },
+  {
+    "id": 2245,
+    "zh": "至少需要保留一个配置，无法删除最后一个配置",
+    "en": "At least one configuration must be kept, the last one cannot be deleted",
+    "pt": "É necessário manter pelo menos uma configuração, a última não pode ser deletada"
+  },
+  {
+    "id": 2246,
+    "zh": "删除成功",
+    "en": "Deletion successful",
+    "pt": "Exclusão bem-sucedida"
+  },
+  {
+    "id": 2247,
+    "zh": "正在删除云配置...",
+    "en": "Deleting cloud configuration...",
+    "pt": "Excluindo configuração da nuvem..."
+  },
+  {
+    "id": 2248,
+    "zh": "正在删除配置...",
+    "en": "Deleting configuration...",
+    "pt": "Excluindo configuração..."
+  },
+  {
+    "id": 2249,
+    "zh": "登录错误",
+    "en": "Login error",
+    "pt": "Erro de login"
+  },
+  {
+    "id": 2250,
+    "zh": "登录超时：3秒内未完成验证",
+    "en": "Login timeout: verification not completed within 3 seconds",
+    "pt": "Tempo limite de login: verificação não concluída em 3 segundos"
+  },
+  {
+    "id": 2251,
+    "zh": "配置重命名成功",
+    "en": "Configuration renamed successfully",
+    "pt": "Configuração renomeada com sucesso"
+  },
+  {
+    "id": 2252,
+    "zh": "配置码可能出现一点错误..",
+    "en": "There may be a little error in the configuration code..",
+    "pt": "O código de configuração pode ter um pequeno erro.."
+  },
+  {
+    "id": 2253,
+    "zh": "配置码已保存至剪贴板",
+    "en": "Configuration code saved to clipboard",
+    "pt": "Código de configuração salvo na área de transferência"
+  },
+  {
+    "id": 2254,
+    "zh": "切换配置失败",
+    "en": "Failed to switch configuration",
+    "pt": "Falha ao alternar configuração"
+  },
+  {
+    "id": 2255,
+    "zh": "切换配置成功至{name}",
+    "en": "Successfully switched configuration to {name}",
+    "pt": "Configuração alternada com sucesso para {name}"
+  },
+  {
+    "id": 2256,
+    "zh": "同步失败",
+    "en": "Sync failed",
+    "pt": "Sincronização falhou"
+  },
+  {
+    "id": 2257,
+    "zh": "成功同步 {count} 个配置到本地",
+    "en": "Successfully synced {count} configurations to local",
+    "pt": "Sucesso ao sincronizar {count} configurações localmente"
+  },
+  {
+    "id": 2258,
+    "zh": "正在同步 {count} 个配置到本地...",
+    "en": "Syncing {count} configurations to local...",
+    "pt": "Sincronizando {count} configurações localmente..."
+  },
+  {
+    "id": 2259,
+    "zh": "上传失败",
+    "en": "Upload failed",
+    "pt": "Falha no upload"
+  },
+  {
+    "id": 2260,
+    "zh": "成功上传 {count} 个配置到云端",
+    "en": "Successfully uploaded {count} configurations to cloud",
+    "pt": "Sucesso ao enviar {count} configurações para a nuvem"
+  },
+  {
+    "id": 2261,
+    "zh": "正在上传 {count} 个配置到云端...",
+    "en": "Uploading {count} configurations to cloud...",
+    "pt": "Enviando {count} configurações para a nuvem..."
+  },
+  {
+    "id": 2262,
+    "zh": "该模式不支持无线",
+    "en": "This mode does not support wireless",
+    "pt": "Este modo não suporta sem fio"
+  },
+  {
+    "id": 2263,
+    "zh": "修改名称",
+    "en": "Modify Name",
+    "pt": "Modificar nome"
+  },
+  {
+    "id": 2264,
+    "zh": "请选择设备型号",
+    "en": "Please select the device model",
+    "pt": "Selecione o modelo do dispositivo"
+  },
+  {
+    "id": 2265,
+    "zh": "关闭升级内容",
+    "en": "Close Upgrade Content",
+    "pt": "Fechar conteúdo da atualização"
+  },
+  {
+    "id": 2266,
+    "zh": "已完成",
+    "en": "Completed",
+    "pt": "Concluído"
+  },
+  {
+    "id": 2267,
+    "zh": "使用数据线连接鼠标和主机",
+    "en": "Connect the mouse and host using a data cable",
+    "pt": "Conecte o mouse e o host usando um cabo de dados"
+  },
+  {
+    "id": 2268,
+    "zh": "升级过程中，请勿拔出任意一端",
+    "en": "During the upgrade, do not unplug either end",
+    "pt": "Durante a atualização, não desconecte nenhum dos terminais"
+  },
+  {
+    "id": 2269,
+    "zh": "设备已选择",
+    "en": "Device Selected",
+    "pt": "Dispositivo selecionado"
+  },
+  {
+    "id": 2270,
+    "zh": "下载进度: {progress}%",
+    "en": "Download Progress: {progress}%",
+    "pt": "Progresso do download: {progress}%"
+  },
+  {
+    "id": 2271,
+    "zh": "固件信息",
+    "en": "Firmware Info",
+    "pt": "Informações do firmware"
+  },
+  {
+    "id": 2272,
+    "zh": "*若要对鼠标进行固件升级，请连接数据线",
+    "en": "*To upgrade the mouse firmware, connect a data cable",
+    "pt": "*Para atualizar o firmware do mouse, conecte um cabo de dados"
+  },
+  {
+    "id": 2273,
+    "zh": "固件写入完成",
+    "en": "Firmware Writing Complete",
+    "pt": "Gravação do firmware concluída"
+  },
+  {
+    "id": 2274,
+    "zh": "进行中",
+    "en": "In Progress",
+    "pt": "Em progresso"
+  },
+  {
+    "id": 2275,
+    "zh": "（请使用Tab键、方向键和回车键完成后续步骤）",
+    "en": "(Please use Tab, arrow, and Enter keys to complete the following steps)",
+    "pt": "(Use as teclas Tab, setas e Enter para completar os passos seguintes)"
+  },
+  {
+    "id": 2276,
+    "zh": "开始升级后，鼠标无法控制移动和点击",
+    "en": "After starting the upgrade, the mouse cannot control movement or clicks",
+    "pt": "Após iniciar a atualização, o mouse não poderá controlar movimento ou cliques"
+  },
+  {
+    "id": 2277,
+    "zh": "准备工作完成",
+    "en": "Preparation Complete",
+    "pt": "Preparação concluída"
+  },
+  {
+    "id": 2278,
+    "zh": "选择要升级的设备",
+    "en": "Select Device to Upgrade",
+    "pt": "Selecione o dispositivo para atualizar"
+  },
+  {
+    "id": 2279,
+    "zh": "选择升级模式",
+    "en": "Select Upgrade Mode",
+    "pt": "Selecione o modo de atualização"
+  },
+  {
+    "id": 2280,
+    "zh": "开始升级",
+    "en": "Start Upgrade",
+    "pt": "Iniciar atualização"
+  },
+  {
+    "id": 2281,
+    "zh": "升级已完成",
+    "en": "Upgrade Completed",
+    "pt": "Atualização concluída"
+  },
+  {
+    "id": 2282,
+    "zh": "升级即将完成",
+    "en": "Upgrade Completing",
+    "pt": "Atualização finalizando"
+  },
+  {
+    "id": 2283,
+    "zh": "固件写入前准备",
+    "en": "Firmware Write Preparation",
+    "pt": "Preparação para gravação de firmware"
+  },
+  {
+    "id": 2284,
+    "zh": "查看升级内容",
+    "en": "View Upgrade Content",
+    "pt": "Ver conteúdo da atualização"
+  },
+  {
+    "id": 2285,
+    "zh": "正在写入固件数据",
+    "en": "Writing Firmware Data",
+    "pt": "Escrevendo Dados do Firmware"
+  },
+  {
+    "id": 2286,
+    "zh": "了解更多",
+    "en": "Learn More",
+    "pt": "Saiba Mais"
+  },
+  {
+    "id": 2287,
+    "zh": "当前快捷指令内容为空，请先在快捷指令设置中编辑快捷指令内容",
+    "en": "The current macro content is empty. Please edit it in the Macro Settings first",
+    "pt": "O conteúdo do macro atual está vazio. Por favor, edite o conteúdo do macro nas configurações de macro primeiro"
+  },
+  {
+    "id": 2288,
+    "zh": "基础模式",
+    "en": "Basic Mode",
+    "pt": "Modo Básico"
+  },
+  {
+    "id": 2289,
+    "zh": "该模式下鼠标传感器处于低性能状态，续航长，适合日常办公",
+    "en": "In this mode, the mouse sensor is in low performance state, long battery life, suitable for daily office use",
+    "pt": "Nesse modo, o sensor do mouse está em estado de baixo desempenho, com longa duração da bateria, ideal para uso no escritório diário"
+  },
+  {
+    "id": 2290,
+    "zh": "ATK绝鲨竞技固件",
+    "en": "ATK Shard Competitive Firmware",
+    "pt": "Firmware Competitivo ATK Shard"
+  },
+  {
+    "id": 2291,
+    "zh": "该模式下鼠标传感器处于高性能状态，扫描频率高，操控更跟手",
+    "en": "In this mode, the mouse sensor is in high performance state, high scanning frequency, more responsive control",
+    "pt": "Nesse modo, o sensor do mouse está em estado de alta performance, com alta frequência de varredura e controle mais responsivo"
+  },
+  {
+    "id": 2292,
+    "zh": "ATK绝鲨竞技固件MAX",
+    "en": "ATK Shard Competitive Firmware MAX",
+    "pt": "Firmware Competitivo ATK Shard MAX"
+  },
+  {
+    "id": 2293,
+    "zh": "该模式下传感器性能将达到极限，静态扫描帧率≥{rate}，延迟进一步降低，移动轨迹更精准",
+    "en": "In this mode, sensor performance reaches the limit, static scan rate ≥ {rate}, latency is further reduced, and movement trajectory is more precise",
+    "pt": "Nesse modo, o desempenho do sensor atinge o limite, a taxa de varredura estática ≥ {rate}, a latência é ainda mais reduzida e a trajetória de movimento é mais precisa"
+  },
+  {
+    "id": 2294,
+    "zh": "请选择需要配对的接收器",
+    "en": "Please choose a receiver to pair",
+    "pt": "Por favor, escolha o receptor para emparelhamento"
+  },
+  {
+    "id": 2295,
+    "zh": "使用该工具可能会导致鼠标变砖，请谨慎使用！！！",
+    "en": "Using this tool may cause mouse bricking, please use with caution!!!",
+    "pt": "O uso desta ferramenta pode levar ao bloqueio do mouse, por favor use com cuidado!!!"
+  },
+  {
+    "id": 2296,
+    "zh": "使用请注意：",
+    "en": "Please note when using:",
+    "pt": "Por favor, note ao usar:"
+  },
+  {
+    "id": 2297,
+    "zh": "刷入2.4g固件时请断开其他鼠标的接收器",
+    "en": "When flashing 2.4G firmware, please disconnect other mouse receivers",
+    "pt": "Ao atualizar o firmware 2.4G, por favor desconecte outros receptores de mouse"
+  },
+  {
+    "id": 2298,
+    "zh": "刷入鼠标固件请断开其他鼠标,仅保留一个需要刷入的鼠标并使用有线连接",
+    "en": "When flashing mouse firmware, please disconnect other mice, only retain one mouse to flash and use wired connection",
+    "pt": "Ao atualizar o firmware do mouse, por favor desconecte outros mouses e mantenha apenas um mouse para atualizar e use a conexão cabiada"
+  },
+  {
+    "id": 2299,
+    "zh": "选择固件",
+    "en": "Select Firmware",
+    "pt": "Selecionar Firmware"
+  },
+  {
+    "id": 2300,
+    "zh": "请选择需要刷入的固件",
+    "en": "Please select the firmware to flash",
+    "pt": "Por favor, selecione o firmware para atualizar"
+  },
+  {
+    "id": 2301,
+    "zh": "鼠标固件工具",
+    "en": "Mouse Firmware Tool",
+    "pt": "Ferramenta de Firmware para Mouse"
+  },
+  {
+    "id": 2302,
+    "zh": "升级异常",
+    "en": "Upgrade Error",
+    "pt": "Atualização falhou"
+  },
+  {
+    "id": 2303,
+    "zh": "正在升级固件请勿插拔鼠标或者移动鼠标",
+    "en": "Upgrading firmware. Do not plug/unplug or move the mouse",
+    "pt": "Atualizando firmware. Não desconecte, conecte ou mova o mouse"
+  },
+  {
+    "id": 2304,
+    "zh": "休眠时间设置",
+    "en": "Sleep Time Setting",
+    "pt": "Configuração de Tempo de Sono"
+  },
+  {
+    "id": 2305,
+    "zh": "鼠标静止一段时间后将自动进入二级休眠，以降低功耗并延长续航时间（接收器指示灯熄灭与此功能无关）",
+    "en": "The mouse will automatically enter secondary sleep after a period of inactivity to reduce power consumption and extend battery life (the receiver indicator light going off is not related to this function)",
+    "pt": "O mouse entrará automaticamente no modo de sono secundário após um período de inatividade para reduzir o consumo de energia e prolongar a duração da bateria (o apagamento da luz indicadora do receptor não está relacionado a esta função)"
+  },
+  {
+    "id": 2306,
+    "zh": "高级模式",
+    "en": "Advanced Mode",
+    "pt": "Modo avançado"
+  },
+  {
+    "id": 2307,
+    "zh": "滚轮防误触、传感器虚拟偏移、动态灵敏度等进阶设置",
+    "en": "Scroll anti-mistouch, sensor virtual offset, dynamic sensitivity, and more",
+    "pt": "Anti-toque acidental da roda, deslocamento virtual do sensor, sensibilidade dinâmica e mais"
+  },
+  {
+    "id": 2308,
+    "zh": "关灯时间设置",
+    "en": "LED Off Time Setting",
+    "pt": "Configuração de Tempo de Extinção de LEDs"
+  },
+  {
+    "id": 2309,
+    "zh": "设置鼠标静止一段时间后，将关闭鼠标灯光。",
+    "en": "Set the time after which the mouse lights will turn off when it is inactive",
+    "pt": "Defina o tempo após o qual as luzes do mouse se apagarão quando estiverem inativas"
+  },
+  {
+    "id": 2310,
+    "zh": "装饰灯",
+    "en": "Decoration Light",
+    "pt": "Luz Decorativa"
+  },
+  {
+    "id": 2311,
+    "zh": "接收器灯效",
+    "en": "Dongle Light Effect",
+    "pt": "Efeito de Luz do Receptor"
+  },
+  {
+    "id": 2312,
+    "zh": "电量梯度灯效",
+    "en": "Battery Gradient Light Effect",
+    "pt": "Efeito de Luz Gradiente da Bateria"
+  },
+  {
+    "id": 2313,
+    "zh": "电池状态：绿色100%，黄色75%，红色15%",
+    "en": "Battery status: Green 100%, Yellow 75%, Red 15%",
+    "pt": "Status da bateria: Verde 100%, Amarelo 75%, Vermelho 15%"
+  },
+  {
+    "id": 2314,
+    "zh": "炫彩常亮",
+    "en": "Colorful Constant Light",
+    "pt": "Luz Constante Colorida"
+  },
+  {
+    "id": 2315,
+    "zh": "彩色流动",
+    "en": "Color Flow",
+    "pt": "Fluxo Colorido"
+  },
+  {
+    "id": 2316,
+    "zh": "轮询率灯效",
+    "en": "Polling Rate Effect",
+    "pt": "Efeito de Taxa de Polling"
+  },
+  {
+    "id": 2317,
+    "zh": "当鼠标连接到接收器时按照不同回报率对应的颜色点亮：黄色(125Hz),橙色(250Hz),红色(500Hz),蓝色(1000Hz),紫色(2000Hz),绿色(4000Hz)，青色（8000Hz）  ",
+    "en": "When the mouse connects to the receiver, it lights up in the color corresponding to the polling rate: Yellow(125Hz), Orange(250Hz), Red(500Hz), Blue(1000Hz), Purple(2000Hz), Green(4000Hz), Cyan(8000Hz)",
+    "pt": "Quando o mouse se conecta ao receptor, acende na cor correspondente à taxa de polling: Amarelo(125Hz), Laranja(250Hz), Vermelho(500Hz), Azul(1000Hz), Roxo(2000Hz), Verde(4000Hz), Ciano(8000Hz)"
+  },
+  {
+    "id": 2318,
+    "zh": "DPI呼吸",
+    "en": "DPI Breathing",
+    "pt": "Respiração DPI"
+  },
+  {
+    "id": 2319,
+    "zh": "点亮",
+    "en": "Light On",
+    "pt": "Acender"
+  },
+  {
+    "id": 2320,
+    "zh": "低压灯效",
+    "en": "Low Battery Effect",
+    "pt": "Efeito de Bateria Fraca"
+  },
+  {
+    "id": 2321,
+    "zh": "电池警告(始终保持熄灭,仅在鼠标低电量时红色闪烁。)",
+    "en": "Battery warning (always off, only blinks red when mouse battery is low)",
+    "pt": "Aviso de Bateria (sempre desligado, pisca vermelho apenas quando a bateria do mouse está baixa)"
+  },
+  {
+    "id": 2322,
+    "zh": "混彩呼吸",
+    "en": "Mixed Color Breathing",
+    "pt": "Respiração de Cores Mistas"
+  },
+  {
+    "id": 2323,
+    "zh": "开启接收器灯效",
+    "en": "Enable receiver light effect",
+    "pt": "Ativar o efeito de luz do receptor"
+  },
+  {
+    "id": 2324,
+    "zh": "静默亮灯时间",
+    "en": "Silent Light Duration",
+    "pt": "Tempo de Luz Silenciosa"
+  },
+  {
+    "id": 2325,
+    "zh": "DPI灯效",
+    "en": "DPI Light Effect",
+    "pt": "Efeito de Luz DPI"
+  },
+  {
+    "id": 2326,
+    "zh": "最亮",
+    "en": "Max Brightness",
+    "pt": "Brilho Máximo"
+  },
+  {
+    "id": 2327,
+    "zh": "最暗",
+    "en": "Min Brightness",
+    "pt": "Brilho Mínimo"
+  },
+  {
+    "id": 2328,
+    "zh": "指动",
+    "en": "Click Light",
+    "pt": "Luz ao clique"
+  },
+  {
+    "id": 2329,
+    "zh": "中等",
+    "en": "Medium",
+    "pt": "Médio"
+  },
+  {
+    "id": 2330,
+    "zh": "最快",
+    "en": "Fastest",
+    "pt": "Mais rápido"
+  },
+  {
+    "id": 2331,
+    "zh": "最慢",
+    "en": "Slowest",
+    "pt": "Mais lento"
+  },
+  {
+    "id": 2332,
+    "zh": "新增档位",
+    "en": "Add DPI Level",
+    "pt": "Adicionar nível DPI"
+  },
+  {
+    "id": 2333,
+    "zh": "DPI即鼠标移速，使用鼠标的DPI按键可快速切换DPI挡位；",
+    "en": "DPI is the mouse movement speed; use the DPI button to quickly switch between DPI levels;",
+    "pt": "O DPI é a velocidade de movimento do mouse; use o botão DPI para alternar rapidamente entre níveis de DPI;"
+  },
+  {
+    "id": 2334,
+    "zh": "通过上方编辑或拖动滑块修改DPI设置",
+    "en": "Modify DPI settings via the editor above or by dragging the slider",
+    "pt": "Modifique as configurações de DPI pelo editor acima ou arrastando o slider"
+  },
+  {
+    "id": 2335,
+    "zh": "灵敏度设置",
+    "en": "Sensitivity Settings",
+    "pt": "Configurações de sensibilidade"
+  },
+  {
+    "id": 2336,
+    "zh": "DPI快捷切换",
+    "en": "DPI Quick Toggle",
+    "pt": "Alternância rápida de DPI"
+  },
+  {
+    "id": 2337,
+    "zh": "用于开关DPI快捷切换功能【长按前进键+后退键3s切换DPI】；针对游戏内改键场景的误触发情况",
+    "en": "Used to enable/disable DPI quick toggle function【Press and hold Forward + Backward for 3s to switch DPI】; prevents accidental triggering when remapping keys in-game",
+    "pt": "Usado para habilitar/desabilitar a função de alternância rápida de DPI【Segure Avançar + Retroceder por 3 segundos para trocar de DPI】; previne disparos acidentais ao remapear teclas em jogos"
+  },
+  {
+    "id": 2338,
+    "zh": "输入速度 (计数/毫秒)",
+    "en": "Input Speed (Counts/ms)",
+    "pt": "Velocidade de entrada (Contagens/ms)"
+  },
+  {
+    "id": 2339,
+    "zh": "鼠标移动速度（计数/毫秒）",
+    "en": "Cursor speed (counts/ms)"
+  },
+  {
+    "id": 2340,
+    "zh": "输出与输入比率",
+    "en": "Output-to-Input Ratio",
+    "pt": "Relação saída/entrada"
+  },
+  {
+    "id": 2341,
+    "zh": "灵敏度倍率",
+    "en": "Sensitivity multiplier"
+  },
+  {
+    "id": 2342,
+    "zh": "经典",
+    "en": "Classic",
+    "pt": "Clássico"
+  },
+  {
+    "id": 2343,
+    "zh": "点击编辑",
+    "en": "Click to Edit",
+    "pt": "Clique para editar"
+  },
+  {
+    "id": 2344,
+    "zh": "编辑自定义曲线",
+    "en": "Edit Custom Curve",
+    "pt": "Editar curva personalizada"
+  },
+  {
+    "id": 2345,
+    "zh": "跳跃",
+    "en": "Jump",
+    "pt": "Pulo"
+  },
+  {
+    "id": 2346,
+    "zh": "选择模式",
+    "en": "Select Mode",
+    "pt": "Selecionar modo"
+  },
+  {
+    "id": 2347,
+    "zh": "自然",
+    "en": "Natural",
+    "pt": "Natural"
+  },
+  {
+    "id": 2348,
+    "zh": "点{n}",
+    "en": "Point {n}",
+    "pt": "Ponto {n}"
+  },
+  {
+    "id": 2349,
+    "zh": "比率",
+    "en": "Scale",
+    "pt": "Escala"
+  },
+  {
+    "id": 2350,
+    "zh": "输入速度预览",
+    "en": "Input Speed Preview",
+    "pt": "Visualização da Velocidade de Entrada"
+  },
+  {
+    "id": 2351,
+    "zh": "鼠标进行移动操作时，页面将实时显示输入速率，方便按需调整参数",
+    "en": "When moving the mouse, the page will display the input speed in real time for easy adjustment of parameters as needed",
+    "pt": "Quando você mover o mouse, a página exibirá a velocidade de entrada em tempo real para facilitar o ajuste dos parâmetros conforme necessário"
+  },
+  {
+    "id": 2352,
+    "zh": "根据鼠标移动速度动态调整输出灵敏度",
+    "en": "Dynamically adjust output sensitivity based on mouse movement speed",
+    "pt": "Ajustar sensibilidade de saída dinamicamente com base na velocidade do movimento do mouse"
+  },
+  {
+    "id": 2353,
+    "zh": "动态DPI曲线",
+    "en": "Dynamic DPI Curve",
+    "pt": "Curva DPI Dinâmica"
+  },
+  {
+    "id": 2354,
+    "zh": "输出比率",
+    "en": "Output Ratio",
+    "pt": "Relação de saída"
+  },
+  {
+    "id": 2355,
+    "zh": "输入速度",
+    "en": "Input Speed",
+    "pt": "Velocidade de entrada"
+  },
+  {
+    "id": 2356,
+    "zh": "放大视图，显示更细坐标范围",
+    "en": "Zoom in to display a finer coordinate range",
+    "pt": "Aumentar o zoom para exibir um intervalo de coordenadas mais fino"
+  },
+  {
+    "id": 2357,
+    "zh": "曲线预览缩放",
+    "en": "Curve Preview Zoom",
+    "pt": "Zoom de pré-visualização da curva"
+  },
+  {
+    "id": 2358,
+    "zh": "缩小视图，显示更高坐标上限",
+    "en": "Zoom out to display a higher coordinate upper limit",
+    "pt": "Reduzir o zoom para exibir um limite superior de coordenadas mais alto"
+  },
+  {
+    "id": 2359,
+    "zh": "横轴缩放",
+    "en": "X-Axis Zoom",
+    "pt": "Zoom do eixo X"
+  },
+  {
+    "id": 2360,
+    "zh": "纵轴缩放",
+    "en": "Y-Axis Zoom",
+    "pt": "Zoom do eixo Y"
+  },
+  {
+    "id": 2361,
+    "zh": "开启DPI灯效",
+    "en": "Enable DPI Light Effects",
+    "pt": "Habilitar efeitos de luz DPI"
+  },
+  {
+    "id": 2362,
+    "zh": "开启鼠标DPI灯效，但会增加部分功耗。",
+    "en": "Turns on the mouse's DPI light effects, but increases power consumption slightly.",
+    "pt": "Liga os efeitos de luz DPI do mouse, mas aumenta o consumo de energia levemente."
+  },
+  {
+    "id": 2363,
+    "zh": "超远距离模式",
+    "en": "Ultra Long Range Mode",
+    "pt": "Modo de ultra longa distância"
+  },
+  {
+    "id": 2364,
+    "zh": "提升鼠标在远距离情况下的无线性能，但会增加部分功耗",
+    "en": "Improves wireless performance at long distances but increases power consumption",
+    "pt": "Melhora o desempenho sem fio da mouse em distâncias longas, mas aumenta o consumo de energia"
+  },
+  {
+    "id": 2365,
+    "zh": "按键防抖延迟",
+    "en": "Key Debounce Delay",
+    "pt": "Atraso de Antirebote de Teclas"
+  },
+  {
+    "id": 2366,
+    "zh": "可避免鼠标按键快速连点或抖动引发的重复触发或误触发",
+    "en": "Prevents repeated or false triggers from rapid button presses or jitter",
+    "pt": "Evita disparos repetidos ou falsos causados por pressões rápidas ou vibrações das teclas"
+  },
+  {
+    "id": 2367,
+    "zh": "过低的防抖延迟可能会导致按键不稳定，建议将防抖延迟设置到4ms或以上，是否继续设置？",
+    "en": "Too low debounce delay may cause key instability. Recommend ≥4ms. Continue?",
+    "pt": "Atraso de antirebote muito baixo pode causar instabilidade nas teclas. Recomendado ≥4ms. Continuar?"
+  },
+  {
+    "id": 2368,
+    "zh": "LOD静默高度",
+    "en": "LOD Height Tolerance",
+    "pt": "Tolerância de Altura LOD"
+  },
+  {
+    "id": 2369,
+    "zh": "鼠标底部距离接触面最大的工作距离",
+    "en": "Maximum working distance from mouse bottom to surface",
+    "pt": "Distância máxima de trabalho entre o fundo da mouse e a superfície"
+  },
+  {
+    "id": 2370,
+    "zh": "开启超远距离模式，将会提升鼠标在远距离情况下的无线性能，但会增加部分功耗。",
+    "en": "Ultra Long Range Mode improves wireless performance at long distances but increases power consumption",
+    "pt": "Ativar o Modo Ultra-Longa Porta melhora o desempenho sem fio em distâncias longas, mas aumenta o consumo de energia"
+  },
+  {
+    "id": 2371,
+    "zh": "滚动确认时间",
+    "en": "Scroll confirm time"
+  },
+  {
+    "id": 2372,
+    "zh": "有助于游戏中的滚轮误触，开启后第一次触发滚轮默认忽视，需要在设定时间内触发第二次滚轮滚动才会触发滚轮功能",
+    "en": "Helps prevent accidental scroll wheel input during gaming. When enabled, the first scroll wheel trigger is ignored by default, and the scroll function will only activate if triggered again within the set time",
+    "pt": "Ajuda a prevenir acionamentos acidentais da roda do mouse durante jogos. Quando ativado, o primeiro acionamento da roda é ignorado por padrão, e a função de rolagem só é ativada se acionada novamente dentro do tempo definido"
+  },
+  {
+    "id": 2373,
+    "zh": "开启后，第一次滚动会被忽略。在确认时间内再次滚动，第二次才响应",
+    "en": "The first scroll is ignored. A second scroll within the confirm time is accepted"
+  },
+  {
+    "id": 2374,
+    "zh": "BHOP滚轮防误触",
+    "en": "BHOP scroll anti-mistouch"
+  },
+  {
+    "id": 2375,
+    "zh": "滚轮防误触模式",
+    "en": "Scroll Wheel Anti-Mistouch Mode",
+    "pt": "Modo Anti-Toque Acidental da Roda"
+  },
+  {
+    "id": 2376,
+    "zh": "效果",
+    "en": "Effect",
+    "pt": "Efeito"
+  },
+  {
+    "id": 2377,
+    "zh": "移动关灯",
+    "en": "Turn off light when moving",
+    "pt": "Desligar a luz ao se mover"
+  },
+  {
+    "id": 2378,
+    "zh": "开后后将会在鼠标移动自动关闭灯光",
+    "en": "When enabled, the light will automatically turn off when the mouse moves",
+    "pt": "Quando ativado, a luz se apaga automaticamente ao se mover a mouse"
+  },
+  {
+    "id": 2379,
+    "zh": "性能模式",
+    "en": "Performance Mode",
+    "pt": "Modo de Desempenho"
+  },
+  {
+    "id": 2380,
+    "zh": "性能模式可以让您的传感器发挥最佳性能，消耗更多的电力。",
+    "en": "Performance Mode optimizes sensor performance but increases power consumption",
+    "pt": "O Modo de Desempenho permite que o sensor funcione ao máximo, mas aumenta o consumo de energia"
+  },
+  {
+    "id": 2381,
+    "zh": "Windows指针速度",
+    "en": "Windows Pointer Speed",
+    "pt": "Velocidade do Ponteiro Windows"
+  },
+  {
+    "id": 2382,
+    "zh": "此功能与Windows系统设置联动，不与鼠标联动",
+    "en": "This feature links to Windows settings, not mouse settings",
+    "pt": "Essa função está ligada às configurações do Windows, não da mouse"
+  },
+  {
+    "id": 2383,
+    "zh": "设置鼠标与电脑通信频率，提高轮询率可以降低延迟，但会增加部分功耗。",
+    "en": "Sets communication frequency; higher rate reduces delay but increases power consumption",
+    "pt": "Define a frequência de comunicação; taxa mais alta reduz atraso mas aumenta o consumo de energia"
+  },
+  {
+    "id": 2384,
+    "zh": "波纹修正",
+    "en": "Ripple Correction",
+    "pt": "Correção de Ripples"
+  },
+  {
+    "id": 2385,
+    "zh": "对高移速情况下进行算法修正，消除波浪形抖动。",
+    "en": "Algorithm correction for high-speed movement to eliminate wave-like jitter.",
+    "pt": "Correção algoritmica para movimento a alta velocidade, eliminando tremores em forma de onda."
+  },
+  {
+    "id": 2386,
+    "zh": "开启自动模式后在DPI达到9000以上会自动打开",
+    "en": "When auto mode is enabled, it turns on automatically when DPI ≥ 9000.",
+    "pt": "Ao habilitar o modo automático, ele liga automaticamente quando o DPI atinge 9000 ou mais."
+  },
+  {
+    "id": 2387,
+    "zh": "Windows滚轮设置",
+    "en": "Windows Scroll Wheel Settings",
+    "pt": "Configurações da roda de rolagem do Windows"
+  },
+  {
+    "id": 2388,
+    "zh": "滚轮反向",
+    "en": "Reverse scrolling",
+    "pt": "Rolagem invertida"
+  },
+  {
+    "id": 2389,
+    "zh": "开启后反转滚轮的滚动方向",
+    "en": "Reverse the mouse wheel scrolling direction",
+    "pt": "Inverte a direção de rolagem da roda do mouse"
+  },
+  {
+    "id": 2390,
+    "zh": "选择接收器灯效",
+    "en": "Select Receiver Light Effect",
+    "pt": "Selecione o efeito de luz do receptor"
+  },
+  {
+    "id": 2391,
+    "zh": "Y 轴偏移",
+    "en": "Y Offset"
+  },
+  {
+    "id": 2392,
+    "zh": "上下方向",
+    "en": "Up and down"
+  },
+  {
+    "id": 2393,
+    "zh": "X 轴偏移",
+    "en": "X Offset"
+  },
+  {
+    "id": 2394,
+    "zh": "左右方向",
+    "en": "Left and right"
+  },
+  {
+    "id": 2395,
+    "zh": "原始感应点",
+    "en": "Original sensor point"
+  },
+  {
+    "id": 2396,
+    "zh": "自定义传感器的虚拟位置，更契合个人使用习惯",
+    "en": "Set a virtual sensor position that better matches how you hold the mouse"
+  },
+  {
+    "id": 2397,
+    "zh": "坐标范围：−100～100",
+    "en": "Coordinate range: −100 to 100"
+  },
+  {
+    "id": 2398,
+    "zh": "回到原点",
+    "en": "Back to origin"
+  },
+  {
+    "id": 2399,
+    "zh": "虚拟感应点",
+    "en": "Virtual sensor point"
+  },
+  {
+    "id": 2400,
+    "zh": "传感器旋转",
+    "en": "Sensor Rotation",
+    "pt": "Rotação do sensor"
+  },
+  {
+    "id": 2401,
+    "zh": "旋转角度",
+    "en": "Rotation angle"
+  },
+  {
+    "id": 2402,
+    "zh": "在区域内左右水平滑动即可，轨迹会实时校准，满意后点击「完成」",
+    "en": "Slide left-right inside the area. The path calibrates live — tap Done when satisfied",
+    "pt": "Continue deslizando na horizontal. O ângulo atualiza ao vivo — toque em Concluir quando estiver bom"
+  },
+  {
+    "id": 2403,
+    "zh": "校准完成：{angle}°",
+    "en": "Calibration complete: {angle}°",
+    "pt": "Calibração concluída: {angle}°"
+  },
+  {
+    "id": 2404,
+    "zh": "校准准备失败，请重试",
+    "en": "Failed to prepare calibration. Please retry",
+    "pt": "Falha ao preparar a calibração. Tente novamente"
+  },
+  {
+    "id": 2405,
+    "zh": "点击「开始校准」后，在此区域内左右水平滑动即可（无需按住）",
+    "en": "After Start, slide left-right inside this area (no need to hold click)",
+    "pt": "Clique em Iniciar e, nesta área, segure e deslize horizontalmente"
+  },
+  {
+    "id": 2406,
+    "zh": "实时角度：{angle}°",
+    "en": "Live angle: {angle}°",
+    "pt": "Ângulo ao vivo: {angle}°"
+  },
+  {
+    "id": 2407,
+    "zh": "正在准备校准…",
+    "en": "Preparing calibration…",
+    "pt": "Preparando calibração…"
+  },
+  {
+    "id": 2408,
+    "zh": "重新校准",
+    "en": "Retry",
+    "pt": "Tentar novamente"
+  },
+  {
+    "id": 2409,
+    "zh": "开始校准",
+    "en": "Start Calibration",
+    "pt": "Iniciar calibração"
+  },
+  {
+    "id": 2410,
+    "zh": "在框内左右水平滑动即可，系统将大量采集样本并实时校准曲线",
+    "en": "Just slide left-right inside the box — samples are collected heavily and the path is calibrated in real time",
+    "pt": "Segure e deslize horizontalmente para a esquerda e direita na caixa para nivelar o ângulo do sensor"
+  },
+  {
+    "id": 2411,
+    "zh": "校准后",
+    "en": "After"
+  },
+  {
+    "id": 2412,
+    "zh": "校准前",
+    "en": "Before"
+  },
+  {
+    "id": 2413,
+    "zh": "方向校准",
+    "en": "Direction calibration"
+  },
+  {
+    "id": 2414,
+    "zh": "按平时的握持方式左右移动，通过校准稳定调整角度。",
+    "en": "Move left and right with your usual grip so calibration can settle the angle."
+  },
+  {
+    "id": 2415,
+    "zh": "当前调整角度",
+    "en": "Current angle"
+  },
+  {
+    "id": 2416,
+    "zh": "调整方向角度，或通过校准找到合适的方向",
+    "en": "Adjust the angle, or calibrate to find a comfortable direction"
+  },
+  {
+    "id": 2417,
+    "zh": "传感器旋转值已超过可调范围，无法继续调整",
+    "en": "Sensor rotation value exceeds the adjustable range and cannot be adjusted further.",
+    "pt": "O valor de rotação do sensor excede o intervalo ajustável e não pode ser ajustado mais."
+  },
+  {
+    "id": 2418,
+    "zh": "回到0度",
+    "en": "Back to 0°"
+  },
+  {
+    "id": 2419,
+    "zh": "无论使用哪种鼠标抓握方式，都能实现精确的水平移动",
+    "en": "Precise horizontal movement regardless of mouse grip style",
+    "pt": "Movimento horizontal preciso independentemente do estilo de agarre do mouse"
+  },
+  {
+    "id": 2420,
+    "zh": "传感器角度失败",
+    "en": "Sensor angle failed",
+    "pt": "Erro do ângulo do sensor"
+  },
+  {
+    "id": 2421,
+    "zh": "传感器虚拟偏移",
+    "en": "Sensor Virtual Offset",
+    "pt": "Deslocamento Virtual do Sensor"
+  },
+  {
+    "id": 2422,
+    "zh": "通过调节鼠标传感器虚拟中心点位置,让光标轨迹更贴合真实握持与甩动习惯，还原更自然的操控直觉",
+    "en": "Adjusting the virtual center position of the mouse sensor makes the cursor trajectory better fit real holding and swiping habits, restoring more natural intuitive control",
+    "pt": "Ajustar a posição do centro virtual do sensor do mouse faz com que a trajetória do cursor se adapte melhor aos hábitos reais de segura e deslize, restaurando um controle intuitivo mais natural"
+  },
+  {
+    "id": 2423,
+    "zh": "按键SPDT",
+    "en": "Button SPDT",
+    "pt": "Botões SPDT"
+  },
+  {
+    "id": 2424,
+    "zh": "开启SPDT模式进行独立调节,提升按键触发响应速率",
+    "en": "Enable SPDT mode for independent adjustment to improve button trigger response rate",
+    "pt": "Ative o modo SPDT para ajuste independente e melhor taxa de resposta dos botões"
+  },
+  {
+    "id": 2425,
+    "zh": "直线修正",
+    "en": "Straight Line Correction",
+    "pt": "Correção de linha reta"
+  },
+  {
+    "id": 2426,
+    "zh": "修正直线移动鼠标时的偏移抖动,变成绝对直线移动，适用于设计绘图",
+    "en": "Corrects offset jitter when moving the mouse straight for absolute straight movement, ideal for design and drawing.",
+    "pt": "Corrige o tremor de desvio ao mover o mouse em linha reta, obtendo movimento absoluto. Ideal para design e desenho."
+  },
+  {
+    "id": 2427,
+    "zh": "环绕灯组",
+    "en": "Surround Light Group",
+    "pt": "Grupo de Luzes Circundantes"
+  },
+  {
+    "id": 2428,
+    "zh": "移动同步",
+    "en": "Movement Synchronization",
+    "pt": "Sincronização do movimento"
+  },
+  {
+    "id": 2429,
+    "zh": "对鼠标移动进行圆滑算法修正,移动轨迹更准确，增加微小延迟",
+    "en": "Smooths mouse movement with algorithm correction for accurate trajectories, adding minor latency.",
+    "pt": "Suaviza o movimento do mouse com correção algoritmica para trajetórias precisas, adicionando uma latência minima."
+  },
+  {
+    "id": 2430,
+    "zh": "设置转身方向、总次数和完成时间，并绑定到一个按键。",
+    "en": "Set the direction, total count and duration, then assign to one button."
+  },
+  {
+    "id": 2431,
+    "zh": "已绑定",
+    "en": "Assigned"
+  },
+  {
+    "id": 2432,
+    "zh": "总次数",
+    "en": "Total count"
+  },
+  {
+    "id": 2433,
+    "zh": "先在改键中绑定一键转身，再调整转身方向、总次数和完成时间。",
+    "en": "Assign a turn button in Key Assignment, then adjust its direction, count and duration."
+  },
+  {
+    "id": 2434,
+    "zh": "转身方向",
+    "en": "Direction"
+  },
+  {
+    "id": 2435,
+    "zh": "完成时间",
+    "en": "Duration"
+  },
+  {
+    "id": 2436,
+    "zh": "向左",
+    "en": "Left"
+  },
+  {
+    "id": 2437,
+    "zh": "向右",
+    "en": "Right"
+  },
+  {
+    "id": 2438,
+    "zh": "转身",
+    "en": "Turn"
+  },
+  {
+    "id": 2439,
+    "zh": "一键转身只能绑定一个按键，请先取消其他按键上的绑定。",
+    "en": "Only one button can use this action. Remove the existing assignment first."
+  },
+  {
+    "id": 2440,
+    "zh": "立即配对",
+    "en": "Pair Now",
+    "pt": "Parear Agora"
+  },
+  {
+    "id": 2441,
+    "zh": "配对接收器。",
+    "en": "Pair the receiver.",
+    "pt": "Parear o receptor."
+  },
+  {
+    "id": 2442,
+    "zh": "配对接收器",
+    "en": "Pair Receiver",
+    "pt": "Parear Receptor"
+  },
+  {
+    "id": 2443,
+    "zh": "日常办公",
+    "en": "Daily Work",
+    "pt": "Trabalho Diário"
+  },
+  {
+    "id": 2444,
+    "zh": "游戏竞技",
+    "en": "Game Competitive",
+    "pt": "Competição de Jogos"
+  },
+  {
+    "id": 2445,
+    "zh": "续航计算",
+    "en": "Battery Life Calculation",
+    "pt": "Cálculo da Autonomia"
+  },
+  {
+    "id": 2446,
+    "zh": "当前配置下，满电使用设备的参考时间",
+    "en": "Reference time for using the device with a full charge under current settings",
+    "pt": "Tempo de referência para uso do dispositivo com bateria cheia nas configurações atuais"
+  },
+  {
+    "id": 2447,
+    "zh": "鼠标收集信息的频率",
+    "en": "Frequency at which the mouse collects information",
+    "pt": "Frequência com que o mouse coleta informações"
+  },
+  {
+    "id": 2448,
+    "zh": "开启后会发挥传感器的极限性能,降低延迟的同时鼠标轨迹更精确,但消耗更多的电量",
+    "en": "When enabled, the sensor's maximum performance is unlocked, reducing latency and improving mouse tracking accuracy, but increasing power consumption",
+    "pt": "Quando ativado, o sensor funciona em máxima performance, reduzindo latência e melhorando a precisão da trajetória do mouse, mas aumentando o consumo de energia"
+  },
+  {
+    "id": 2449,
+    "zh": "传感器采样率",
+    "en": "Sensor Sampling Rate",
+    "pt": "Taxa de amostragem do sensor"
+  },
+  {
+    "id": 2450,
+    "zh": "正在检查更新",
+    "en": "Checking for updates...",
+    "pt": "Verificando atualizações..."
+  },
+  {
+    "id": 2451,
+    "zh": "鼠标固件版本号",
+    "en": "Mouse firmware version number",
+    "pt": "Número da versão do firmware do mouse"
+  },
+  {
+    "id": 2452,
+    "zh": "固件版本：",
+    "en": "Firmware Version:",
+    "pt": "Versão do Firmware:"
+  },
+  {
+    "id": 2453,
+    "zh": "有新版",
+    "en": "New version available",
+    "pt": "Nova versão disponível"
+  },
+  {
+    "id": 2454,
+    "zh": "固件已为最新版本",
+    "en": "Firmware is already up to date",
+    "pt": "O firmware já está na versão mais recente"
+  },
+  {
+    "id": 2455,
+    "zh": "开始更新\n",
+    "en": "Start Update",
+    "pt": "Iniciar Atualização"
+  },
+  {
+    "id": 2456,
+    "zh": "鼠标固件版本：",
+    "en": "Mouse Firmware Version:",
+    "pt": "Versão do Firmware do Mouse:"
+  },
+  {
+    "id": 2457,
+    "zh": "移动到{targetType}",
+    "en": "Move to {targetType}",
+    "pt": "Mover para {targetType}"
+  },
+  {
+    "id": 2458,
+    "zh": "该预设已导入，是否重新导入并覆盖？",
+    "en": "This preset has been imported. Do you want to re-import and overwrite?",
+    "pt": "Este preset já foi importado. Deseja reimportar e substituir?"
+  },
+  {
+    "id": 2459,
+    "zh": "浏览社区",
+    "en": "Browse Community",
+    "pt": "Navegar na comunidade"
+  },
+  {
+    "id": 2460,
+    "zh": "预设说明",
+    "en": "Preset Description",
+    "pt": "Descrição do preset"
+  },
+  {
+    "id": 2461,
+    "zh": "确定删除该预设吗？",
+    "en": "Are you sure you want to delete this preset?",
+    "pt": "Tem certeza que deseja excluir este preset?"
+  },
+  {
+    "id": 2462,
+    "zh": "+ 自定义标签",
+    "en": "+ Custom Tag",
+    "pt": "+ Etiqueta personalizada"
+  },
+  {
+    "id": 2463,
+    "zh": "自定义标签",
+    "en": "Custom Tag",
+    "pt": "Etiqueta personalizada"
+  },
+  {
+    "id": 2464,
+    "zh": "补充说明预设的设计思路、适用场景或风格",
+    "en": "Add a description of the preset's design concept, use case, or style",
+    "pt": "Complemente a descrição do conceito de design, cenário de uso ou estilo do preset"
+  },
+  {
+    "id": 2465,
+    "zh": "编辑预设",
+    "en": "Edit Preset",
+    "pt": "Editar preset"
+  },
+  {
+    "id": 2466,
+    "zh": "收藏成功",
+    "en": "Added to Favorites",
+    "pt": "Adicionado aos favoritos"
+  },
+  {
+    "id": 2467,
+    "zh": "筛选",
+    "en": "Filter",
+    "pt": "Filtro"
+  },
+  {
+    "id": 2468,
+    "zh": "热度",
+    "en": "Hot",
+    "pt": "Popular"
+  },
+  {
+    "id": 2469,
+    "zh": "已导入",
+    "en": "Imported",
+    "pt": "Importado"
+  },
+  {
+    "id": 2470,
+    "zh": "点赞成功",
+    "en": "Liked successfully",
+    "pt": "Curtido com sucesso"
+  },
+  {
+    "id": 2471,
+    "zh": "立即登录",
+    "en": "Login Now",
+    "pt": "Entrar agora"
+  },
+  {
+    "id": 2472,
+    "zh": "（最多可添加5个标签）",
+    "en": "(Maximum 5 tags)",
+    "pt": "(Máximo 5 etiquetas)"
+  },
+  {
+    "id": 2473,
+    "zh": "（最多可添加5个标签，选填）",
+    "en": "(Maximum 5 tags, optional)",
+    "pt": "(Máximo 5 etiquetas, opcional)"
+  },
+  {
+    "id": 2474,
+    "zh": "多级分类",
+    "en": "Multi-level Category",
+    "pt": "Categoria Multinível"
+  },
+  {
+    "id": 2475,
+    "zh": "我的收藏",
+    "en": "My Collection",
+    "pt": "Minha Coleção"
+  },
+  {
+    "id": 2476,
+    "zh": "我的分享",
+    "en": "My Shares",
+    "pt": "Meus Compartilhamentos"
+  },
+  {
+    "id": 2477,
+    "zh": "暂无预设",
+    "en": "No Presets Yet",
+    "pt": "Nenhum Prédefinido"
+  },
+  {
+    "id": 2478,
+    "zh": "不限类型",
+    "en": "No Type Limit",
+    "pt": "Sem Limite de Tipo"
+  },
+  {
+    "id": 2479,
+    "zh": "没有更多了",
+    "en": "No More",
+    "pt": "Não Há Mais"
+  },
+  {
+    "id": 2480,
+    "zh": "（选填）",
+    "en": "(Optional)",
+    "pt": "(Opcional)"
+  },
+  {
+    "id": 2481,
+    "zh": "请输入标题",
+    "en": "Please Input Title",
+    "pt": "Por Favor, Insira o Título"
+  },
+  {
+    "id": 2482,
+    "zh": "请先登录",
+    "en": "Please Login First",
+    "pt": "Por Favor, Faça Login Primeiro"
+  },
+  {
+    "id": 2483,
+    "zh": "请选择分类",
+    "en": "Please Select Category",
+    "pt": "Por Favor, Selecione uma Categoria"
+  },
+  {
+    "id": 2484,
+    "zh": "请至少选择或添加一个标签",
+    "en": "Please Select or Add At Least One Tag",
+    "pt": "Por Favor, Selecione ou Adicione pelo Menos Uma Tag"
+  },
+  {
+    "id": 2485,
+    "zh": "自定义预设数量已达上限",
+    "en": "Custom Preset Limit Reached",
+    "pt": "Limite de Prédefinidos Personalizados Atingido"
+  },
+  {
+    "id": 2486,
+    "zh": "预设广场",
+    "en": "Preset Square",
+    "pt": "Placa de Prédefinidos"
+  },
+  {
+    "id": 2487,
+    "zh": "评分",
+    "en": "Rating",
+    "pt": "Avaliação"
+  },
+  {
+    "id": 2488,
+    "zh": "重新导入",
+    "en": "Reimport",
+    "pt": "Reimportar"
+  },
+  {
+    "id": 2489,
+    "zh": "选择此预设的适用场景",
+    "en": "Select Application Scenarios for This Preset",
+    "pt": "Selecione os Cenários de Aplicação para Este Prédefinido"
+  },
+  {
+    "id": 2490,
+    "zh": "请选择或添加标签",
+    "en": "Please Select or Add Tag",
+    "pt": "Por Favor, Selecione ou Adicione uma Tag"
+  },
+  {
+    "id": 2491,
+    "zh": "分享预设",
+    "en": "Share Preset",
+    "pt": "Compartilhar Prédefinido"
+  },
+  {
+    "id": 2492,
+    "zh": "分享到预设广场",
+    "en": "Share to Preset Square",
+    "pt": "Compartilhar na Placa de Prédefinidos"
+  },
+  {
+    "id": 2493,
+    "zh": "标签",
+    "en": "Tag",
+    "pt": "Tag"
+  },
+  {
+    "id": 2494,
+    "zh": "标题长度需在1-15个字符之间",
+    "en": "Title length must be between 1 and 15 characters",
+    "pt": "O comprimento do título deve ser de 1 a 15 caracteres"
+  },
+  {
+    "id": 2495,
+    "zh": "标题不能包含特殊字符",
+    "en": "Title cannot contain special characters",
+    "pt": "O título não pode conter caracteres especiais"
+  },
+  {
+    "id": 2496,
+    "zh": "预设名称（1-15个字符，不含特殊字符）",
+    "en": "Preset name (1–15 characters, no special characters)",
+    "pt": "Nome do preset (1–15 caracteres, sem caracteres especiais)"
+  },
+  {
+    "id": 2497,
+    "zh": "更新于：",
+    "en": "Updated at:",
+    "pt": "Atualizado em:"
+  },
+  {
+    "id": 2498,
+    "zh": "授权 / 刷新键盘",
+    "en": "Authorize / refresh keyboard"
+  },
+  {
+    "id": 2499,
+    "zh": "按节拍自动发声，同时点亮对应按键。",
+    "en": "Notes play on the beat while the matching keys light up."
+  },
+  {
+    "id": 2500,
+    "zh": "自动演奏",
+    "en": "Auto play"
+  },
+  {
+    "id": 2501,
+    "zh": "听旋律，看按键",
+    "en": "Listen and watch"
+  },
+  {
+    "id": 2502,
+    "zh": "切到其他应用后继续响应",
+    "en": "Keep responding after switching apps"
+  },
+  {
+    "id": 2503,
+    "zh": "拍",
+    "en": "beats"
+  },
+  {
+    "id": 2504,
+    "zh": "Beta 版",
+    "en": "Beta"
+  },
+  {
+    "id": 2505,
+    "zh": "整块上半区 · 先按住左键",
+    "en": "Upper block · hold left button"
+  },
+  {
+    "id": 2506,
+    "zh": "整块上半区 · 先按住中键",
+    "en": "Upper block · hold middle button"
+  },
+  {
+    "id": 2507,
+    "zh": "普通音 · 无需鼠标",
+    "en": "Normal note · no mouse"
+  },
+  {
+    "id": 2508,
+    "zh": "整块上半区 · 先按住右键",
+    "en": "Upper block · hold right button"
+  },
+  {
+    "id": 2509,
+    "zh": "可先用屏幕练习 · 授权后连接键盘灯光",
+    "en": "Practice on screen first · authorize to connect keyboard lights"
+  },
+  {
+    "id": 2510,
+    "zh": "网页版需在 Chrome / Edge 中授权后才能连接键盘。",
+    "en": "The web version requires Chrome or Edge permission to connect a keyboard."
+  },
+  {
+    "id": 2511,
+    "zh": "网页版练习需保持页面在前台",
+    "en": "The web version must stay in the foreground for practice"
+  },
+  {
+    "id": 2512,
+    "zh": "切换到其他应用后，浏览器无法接收全局键盘输入；需要后台跟练请使用 Electron 桌面端。",
+    "en": "Browsers cannot receive global keyboard input after switching apps; use the Electron desktop app for background practice."
+  },
+  {
+    "id": 2513,
+    "zh": "网页版跟练提示",
+    "en": "Web practice"
+  },
+  {
+    "id": 2514,
+    "zh": "更换设备",
+    "en": "Change device"
+  },
+  {
+    "id": 2515,
+    "zh": "收起设备",
+    "en": "Hide device"
+  },
+  {
+    "id": 2516,
+    "zh": "确认删除",
+    "en": "Delete"
+  },
+  {
+    "id": 2517,
+    "zh": "当前曲谱",
+    "en": "Current score"
+  },
+  {
+    "id": 2518,
+    "zh": "删除曲谱 {title}",
+    "en": "Delete score {title}"
+  },
+  {
+    "id": 2519,
+    "zh": "确定删除《{title}》？将删除本机保存的这份曲谱，原始导入文件不受影响。",
+    "en": "Delete “{title}”? This removes the local copy; the imported source file is not affected."
+  },
+  {
+    "id": 2520,
+    "zh": "删除曲谱",
+    "en": "Delete score"
+  },
+  {
+    "id": 2521,
+    "zh": "曲谱已删除",
+    "en": "Score deleted"
+  },
+  {
+    "id": 2522,
+    "zh": "可直接用声音和屏幕练习 · 接入键盘后自动识别",
+    "en": "Practice with sound and screen · keyboard detected when connected"
+  },
+  {
+    "id": 2523,
+    "zh": "键盘灯光 + 声音",
+    "en": "Keyboard lights + sound"
+  },
+  {
+    "id": 2524,
+    "zh": "灯光提示已就绪 · 开始后自动亮起当前音符",
+    "en": "Lighting ready · the current note lights up when you start"
+  },
+  {
+    "id": 2525,
+    "zh": "降调 · 左键",
+    "en": "Lower · left button"
+  },
+  {
+    "id": 2526,
+    "zh": "先按住左键，再按琴键",
+    "en": "Hold left button, then press the key"
+  },
+  {
+    "id": 2527,
+    "zh": "曲谱工坊",
+    "en": "Score workshop"
+  },
+  {
+    "id": 2528,
+    "zh": "导入或编辑一段曲谱后，即可开始。",
+    "en": "Import or edit a score to get started."
+  },
+  {
+    "id": 2529,
+    "zh": "统一色",
+    "en": "Single color"
+  },
+  {
+    "id": 2530,
+    "zh": "跟随亮灯的按键",
+    "en": "Follow the lit keys"
+  },
+  {
+    "id": 2531,
+    "zh": "开启声音后，直接按键演奏；配合鼠标改变音调。",
+    "en": "Turn on sound and press the keys; hold a mouse button to change pitch."
+  },
+  {
+    "id": 2532,
+    "zh": "Z X C V B N M , · 八个按键；先按住鼠标再按琴键改变音调。",
+    "en": "Eight keys: Z X C V B N M ,. Hold a mouse button before a key to change pitch."
+  },
+  {
+    "id": 2533,
+    "zh": "自由演奏",
+    "en": "Free play"
+  },
+  {
+    "id": 2534,
+    "zh": "直接按键，即兴发声",
+    "en": "Play keys freely"
+  },
+  {
+    "id": 2535,
+    "zh": "正在自由演奏",
+    "en": "Free play active"
+  },
+  {
+    "id": 2536,
+    "zh": "随心，弹一段。",
+    "en": "Play whatever comes to mind."
+  },
+  {
+    "id": 2537,
+    "zh": "导入自己的曲谱，跟随键盘灯光练习，或即兴演奏。",
+    "en": "Import your own score, follow the keyboard lights, or play freely."
+  },
+  {
+    "id": 2538,
+    "zh": "让每个按键，都有旋律。",
+    "en": "Give every key a melody."
+  },
+  {
+    "id": 2539,
+    "zh": "导入曲谱",
+    "en": "Import score"
+  },
+  {
+    "id": 2540,
+    "zh": "播放音源",
+    "en": "Instrument"
+  },
+  {
+    "id": 2541,
+    "zh": "琴键",
+    "en": "Key"
+  },
+  {
+    "id": 2542,
+    "zh": "琴键颜色",
+    "en": "Key color"
+  },
+  {
+    "id": 2543,
+    "zh": "左键",
+    "en": "Left"
+  },
+  {
+    "id": 2544,
+    "zh": "左键 · 降调",
+    "en": "Left button · lower"
+  },
+  {
+    "id": 2545,
+    "zh": "我的曲谱",
+    "en": "My scores"
+  },
+  {
+    "id": 2546,
+    "zh": "导入 MIDI 或新建一段属于自己的旋律。",
+    "en": "Import a MIDI file or create your own melody."
+  },
+  {
+    "id": 2547,
+    "zh": "曲谱仅保存在本机",
+    "en": "Scores are saved locally"
+  },
+  {
+    "id": 2548,
+    "zh": "联动键盘",
+    "en": "Linked keyboard"
+  },
+  {
+    "id": 2549,
+    "zh": "听听这首曲子",
+    "en": "Listen to the score"
+  },
+  {
+    "id": 2550,
+    "zh": "本地曲谱",
+    "en": "Local score"
+  },
+  {
+    "id": 2551,
+    "zh": "让灵感变成旋律",
+    "en": "Turn inspiration into a melody"
+  },
+  {
+    "id": 2552,
+    "zh": "口风琴",
+    "en": "Melodica"
+  },
+  {
+    "id": 2553,
+    "zh": "中键",
+    "en": "Middle"
+  },
+  {
+    "id": 2554,
+    "zh": "中键 · 半音",
+    "en": "Middle button · semitone"
+  },
+  {
+    "id": 2555,
+    "zh": "先按住中键，再按琴键",
+    "en": "Hold middle button, then press the key"
+  },
+  {
+    "id": 2556,
+    "zh": "导入后按简谱 1–7 对应 Z–M。主旋律在高音区时会全程升调：先按住右键，再按亮起的琴键。",
+    "en": "Imported numbered notes map 1–7 to Z–M. High-register melodies stay raised: hold the right mouse button before the lit key."
+  },
+  {
+    "id": 2557,
+    "zh": "鼠标灯区",
+    "en": "Mouse light zones"
+  },
+  {
+    "id": 2558,
+    "zh": "新建曲谱",
+    "en": "New score"
+  },
+  {
+    "id": 2559,
+    "zh": "下一按键提示",
+    "en": "Next-key hint"
+  },
+  {
+    "id": 2560,
+    "zh": "无需曲谱",
+    "en": "No score needed"
+  },
+  {
+    "id": 2561,
+    "zh": "普通音",
+    "en": "Normal note"
+  },
+  {
+    "id": 2562,
+    "zh": "直接按琴键",
+    "en": "Press the key"
+  },
+  {
+    "id": 2563,
+    "zh": "风琴",
+    "en": "Organ"
+  },
+  {
+    "id": 2564,
+    "zh": "配色方案",
+    "en": "Palette"
+  },
+  {
+    "id": 2565,
+    "zh": "绿蓝粉",
+    "en": "Green / blue / pink"
+  },
+  {
+    "id": 2566,
+    "zh": "自定义",
+    "en": "Custom"
+  },
+  {
+    "id": 2567,
+    "zh": "红黄蓝",
+    "en": "Red / yellow / blue"
+  },
+  {
+    "id": 2568,
+    "zh": "暂停 / 继续（自由演奏为关闭）",
+    "en": "Pause / resume with F8 (disabled for free play)"
+  },
+  {
+    "id": 2569,
+    "zh": "钢琴",
+    "en": "Piano"
+  },
+  {
+    "id": 2570,
+    "zh": "演奏方式",
+    "en": "Play mode"
+  },
+  {
+    "id": 2571,
+    "zh": "播放声音",
+    "en": "Play sound"
+  },
+  {
+    "id": 2572,
+    "zh": "正在演奏",
+    "en": "Playing"
+  },
+  {
+    "id": 2573,
+    "zh": "Z–, 是琴键。要升、降或半音时，先按住对应鼠标键，再按琴键。",
+    "en": "Z–, are the piano keys. Hold the matching mouse button before pressing a key for pitch changes."
+  },
+  {
+    "id": 2574,
+    "zh": "跟着练习",
+    "en": "Practice"
+  },
+  {
+    "id": 2575,
+    "zh": "亮哪个按哪个",
+    "en": "Press the lit key"
+  },
+  {
+    "id": 2576,
+    "zh": "彩色",
+    "en": "Rainbow"
+  },
+  {
+    "id": 2577,
+    "zh": "准备就绪",
+    "en": "Ready"
+  },
+  {
+    "id": 2578,
+    "zh": "准备好后，点击下方开始。",
+    "en": "When you are ready, press the button below to begin."
+  },
+  {
+    "id": 2579,
+    "zh": "刷新设备",
+    "en": "Refresh device"
+  },
+  {
+    "id": 2580,
+    "zh": "记住你的选择，下次自动连接。",
+    "en": "Your choice will be remembered for the next session."
+  },
+  {
+    "id": 2581,
+    "zh": "右键",
+    "en": "Right"
+  },
+  {
+    "id": 2582,
+    "zh": "右键 · 升调",
+    "en": "Right button · higher"
+  },
+  {
+    "id": 2583,
+    "zh": "保存",
+    "en": "Save"
+  },
+  {
+    "id": 2584,
+    "zh": "正在识别设备…",
+    "en": "Scanning devices…"
+  },
+  {
+    "id": 2585,
+    "zh": "曲谱操作",
+    "en": "Score actions"
+  },
+  {
+    "id": 2586,
+    "zh": "仅屏幕与声音（不联动键盘）",
+    "en": "Screen and sound only (no keyboard lights)"
+  },
+  {
+    "id": 2587,
+    "zh": "屏幕提示 + 声音",
+    "en": "Screen hints + sound"
+  },
+  {
+    "id": 2588,
+    "zh": "速度",
+    "en": "Speed"
+  },
+  {
+    "id": 2589,
+    "zh": "合成器",
+    "en": "Synthesizer"
+  },
+  {
+    "id": 2590,
+    "zh": "内置合成音色，不使用外部采样文件",
+    "en": "Built-in synthesis; no external samples are used"
+  },
+  {
+    "id": 2591,
+    "zh": "曲谱演奏（Beta 版）",
+    "en": "Music Score (Beta)"
+  },
+  {
+    "id": 2592,
+    "zh": "先按住左键，再按",
+    "en": "Hold left button, then press"
+  },
+  {
+    "id": 2593,
+    "zh": "先按住中键，再按",
+    "en": "Hold middle button, then press"
+  },
+  {
+    "id": 2594,
+    "zh": "直接按",
+    "en": "Press the key"
+  },
+  {
+    "id": 2595,
+    "zh": "先按住右键，再按",
+    "en": "Hold right button, then press"
+  },
+  {
+    "id": 2596,
+    "zh": "未命名曲谱",
+    "en": "Untitled score"
+  },
+  {
+    "id": 2597,
+    "zh": "升调 · 右键",
+    "en": "Higher · right button"
+  },
+  {
+    "id": 2598,
+    "zh": "先按住右键，再按琴键",
+    "en": "Hold right button, then press the key"
+  },
+  {
+    "id": 2599,
+    "zh": "音量",
+    "en": "Volume"
+  },
+  {
+    "id": 2600,
+    "zh": "等待你的演奏",
+    "en": "Waiting for you"
+  },
+  {
+    "id": 2601,
+    "zh": "错误按键反馈音",
+    "en": "Wrong-key feedback"
+  },
+  {
+    "id": 2602,
+    "zh": "上半区整块",
+    "en": "Upper area block"
+  },
+  {
+    "id": 2603,
+    "zh": "左 / 中 / 右分区",
+    "en": "Left / middle / right zones"
+  },
+  {
+    "id": 2604,
+    "zh": "为导入的配置取一个新的名称",
+    "en": "Give the imported configuration a new name",
+    "pt": "Dê um novo nome à configuração importada"
+  },
+  {
+    "id": 2605,
+    "zh": "需要重启应用以完成更新",
+    "en": "Need to restart the app to complete the update",
+    "pt": "É necessário reiniciar o app para completar a atualização"
+  },
+  {
+    "id": 2606,
+    "zh": "抵消模式",
+    "en": "Neutral Mode",
+    "pt": "Modo Neutro"
+  },
+  {
+    "id": 2607,
+    "zh": "新建",
+    "en": "New",
+    "pt": "Novo"
+  },
+  {
+    "id": 2608,
+    "zh": "有新版本",
+    "en": "New Version Available",
+    "pt": "Nova Versão Disponível"
+  },
+  {
+    "id": 2609,
+    "zh": "检测到新版本，请前往下载",
+    "en": "New version detected, please go to download",
+    "pt": "Nova versão detectada, por favor vá para download"
+  }
+]

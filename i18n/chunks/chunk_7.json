@@ -1,0 +1,3114 @@
+[
+  {
+    "id": 3654,
+    "zh": "基础颜色用于生成所有透明度变化的颜色，包括文本、边框、背景等。浅色主题建议使用深色作为基础色，深色主题建议使用浅色作为基础色。",
+    "en": "The base color is used to generate all colors with transparency variations, including text, borders, backgrounds, etc. For light themes, it is recommended to use a dark base color; for dark themes, use a light base color.",
+    "pt": "A cor base é usada para gerar todas as cores com variações de transparência, incluindo texto, bordas, fundos e mais. Para temas claros, recomende-se usar uma cor base escura; para temas escuros, use uma cor base clara."
+  },
+  {
+    "id": 3655,
+    "zh": "已选用",
+    "en": "Selected",
+    "pt": "Selecionado"
+  },
+  {
+    "id": 3656,
+    "zh": "不支持的格式，请使用 woff2、woff、ttf 或 otf。",
+    "en": "Unsupported format. Please use woff2, woff, ttf, or otf.",
+    "pt": "Formato não suportado. Use woff2, woff, ttf ou otf."
+  },
+  {
+    "id": 3657,
+    "zh": "当前文件",
+    "en": "Current File",
+    "pt": "Arquivo Atual"
+  },
+  {
+    "id": 3658,
+    "zh": "文件过大，请选择不超过 15MB 的字体文件。",
+    "en": "File too large. Please select a font file under 15MB.",
+    "pt": "Arquivo muito grande. Selecione um arquivo de fonte com menos de 15MB."
+  },
+  {
+    "id": 3659,
+    "zh": "请确保您对上传的字体拥有合法使用权。因使用未授权字体产生的纠纷由您自行承担。",
+    "en": "Please ensure you have legal rights to use the uploaded font. Disputes arising from unlicensed use are your responsibility.",
+    "pt": "Certifique-se de ter direitos legais para usar a fonte carregada. Disputas de uso não autorizado são de sua responsabilidade."
+  },
+  {
+    "id": 3660,
+    "zh": "字体加载失败，请尝试其他格式或文件。",
+    "en": "Font load failed. Please try another format or file.",
+    "pt": "Falha ao Carregar Fonte. Tente outro formato ou arquivo."
+  },
+  {
+    "id": 3661,
+    "zh": "请先上传字体文件后再选择「自定义字体」。",
+    "en": "Please upload a font file first, then select “Custom Font”.",
+    "pt": "Carregue um arquivo de fonte primeiro, depois selecione «Fonte Personalizada»."
+  },
+  {
+    "id": 3662,
+    "zh": "使用已上传的自定义字体",
+    "en": "Use uploaded custom font",
+    "pt": "Use a Fonte Personalizada Carregada"
+  },
+  {
+    "id": 3663,
+    "zh": "默认（OPPO Sans + HarmonyOS）",
+    "en": "Default (OPPO Sans + HarmonyOS)",
+    "pt": "Padrão (OPPO Sans + HarmonyOS)"
+  },
+  {
+    "id": 3664,
+    "zh": "HarmonyOS 优先",
+    "en": "HarmonyOS Priority",
+    "pt": "HarmonyOS Prioritário"
+  },
+  {
+    "id": 3665,
+    "zh": "跟随系统界面字体",
+    "en": "Follow System UI Font",
+    "pt": "Seguir a Fonte da Interface do Sistema"
+  },
+  {
+    "id": 3666,
+    "zh": "示例：ALL FOR GAMING  为游戏而生",
+    "en": "Sample: ALL FOR GAMING  All for Gaming",
+    "pt": "Exemplo: ALL FOR GAMING  Todo para Gaming"
+  },
+  {
+    "id": 3667,
+    "zh": "移除自定义字体",
+    "en": "Remove custom font",
+    "pt": "Remover fonte personalizada"
+  },
+  {
+    "id": 3668,
+    "zh": "已移除自定义字体",
+    "en": "Custom font removed",
+    "pt": "Fonte personalizada removida"
+  },
+  {
+    "id": 3669,
+    "zh": "选择内置字体或上传自有字体文件（网页与客户端共用）",
+    "en": "Select built-in font or upload your own font file (shared between web and desktop apps)",
+    "pt": "Selecione uma fonte integrada ou faça upload do seu próprio arquivo de fonte (compartilhado entre web e desktop)"
+  },
+  {
+    "id": 3670,
+    "zh": "以下为全局界面字体设置，切换后立即生效。上传的字体仅保存在本机浏览器或客户端存储中。",
+    "en": "The following are global interface font settings that take effect immediately after switching. Uploaded fonts are only saved in the browser or desktop app storage on this device.",
+    "pt": "Abaixo estão as configurações globais de fonte da interface, que entram em vigor imediatamente após a troca. Fontes carregadas são armazenadas apenas no navegador ou armazenamento do aplicativo desktop deste dispositivo."
+  },
+  {
+    "id": 3671,
+    "zh": "字体设置",
+    "en": "Font settings",
+    "pt": "Configurações de fonte"
+  },
+  {
+    "id": 3672,
+    "zh": "上传字体文件",
+    "en": "Upload font file",
+    "pt": "Fazer upload de arquivo de fonte"
+  },
+  {
+    "id": 3673,
+    "zh": "支持 .woff2、.woff、.ttf、.otf，单文件不超过 15MB。",
+    "en": "Supports .woff2, .woff, .ttf, .otf, single file ≤ 15MB.",
+    "pt": "Suporta .woff2, .woff, .ttf, .otf, arquivo único ≤ 15MB."
+  },
+  {
+    "id": 3674,
+    "zh": "字体已应用",
+    "en": "Font applied",
+    "pt": "Fonte aplicada"
+  },
+  {
+    "id": 3675,
+    "zh": "自定义字体",
+    "en": "Custom fonts",
+    "pt": "Fontes personalizadas"
+  },
+  {
+    "id": 3676,
+    "zh": "图片自定义",
+    "en": "Image custom",
+    "pt": "Imagem personalizada"
+  },
+  {
+    "id": 3677,
+    "zh": "浅色",
+    "en": "Light",
+    "pt": "Claro"
+  },
+  {
+    "id": 3678,
+    "zh": "更换背景",
+    "en": "Replace background",
+    "pt": "Substituir fundo"
+  },
+  {
+    "id": 3679,
+    "zh": "重置默认",
+    "en": "Reset to default",
+    "pt": "Redefinir padrão"
+  },
+  {
+    "id": 3680,
+    "zh": "系统个性化",
+    "en": "System personalization",
+    "pt": "Personalização do sistema"
+  },
+  {
+    "id": 3681,
+    "zh": "上传图片",
+    "en": "Upload image",
+    "pt": "Fazer upload de imagem"
+  },
+  {
+    "id": 3682,
+    "zh": "主题皮肤",
+    "en": "Theme skin",
+    "pt": "Tema"
+  },
+  {
+    "id": 3683,
+    "zh": "删除背景",
+    "en": "Delete Background",
+    "pt": "Excluir Fundo"
+  },
+  {
+    "id": 3684,
+    "zh": "确定要删除该自定义背景吗？",
+    "en": "Are you sure you want to delete this custom background?",
+    "pt": "Tem certeza que deseja excluir este fundo personalizado?"
+  },
+  {
+    "id": 3685,
+    "zh": "图片大小不能超过 5MB!",
+    "en": "Image size cannot exceed 5MB!",
+    "pt": "O tamanho da imagem não pode exceder 5MB!"
+  },
+  {
+    "id": 3686,
+    "zh": "加载主题数据中...",
+    "en": "Loading theme data...",
+    "pt": "Carregando dados do tema..."
+  },
+  {
+    "id": 3687,
+    "zh": "没有文件数据",
+    "en": "No File Data",
+    "pt": "Sem Dados do Arquivo"
+  },
+  {
+    "id": 3688,
+    "zh": "只能选择图片文件",
+    "en": "Only Image Files",
+    "pt": "Apenas Arquivos de Imagem"
+  },
+  {
+    "id": 3689,
+    "zh": "ATK-黑金",
+    "en": "ATK-BlackGold",
+    "pt": "ATK-PretoOuro"
+  },
+  {
+    "id": 3690,
+    "zh": "ATK-金属",
+    "en": "ATK-Metal",
+    "pt": "ATK-Metal"
+  },
+  {
+    "id": 3691,
+    "zh": "全部显示器",
+    "en": "All Monitors",
+    "pt": "Todos os Monitores"
+  },
+  {
+    "id": 3692,
+    "zh": "已应用",
+    "en": "Applied",
+    "pt": "Aplicado"
+  },
+  {
+    "id": 3693,
+    "zh": "壁纸应用失败",
+    "en": "Failed to apply wallpaper",
+    "pt": "Falha ao aplicar o papel de parede"
+  },
+  {
+    "id": 3694,
+    "zh": "壁纸应用成功",
+    "en": "Wallpaper applied",
+    "pt": "Papel de parede aplicado"
+  },
+  {
+    "id": 3695,
+    "zh": "aspas立绘"
+  },
+  {
+    "id": 3696,
+    "zh": "音频响应",
+    "en": "Audio Response",
+    "pt": "Resposta de áudio"
+  },
+  {
+    "id": 3697,
+    "zh": "背景效果自定义",
+    "en": "Custom Background Effects",
+    "pt": "Efeitos de fundo personalizados"
+  },
+  {
+    "id": 3698,
+    "zh": "模糊度",
+    "en": "Blur",
+    "pt": "Desfoque"
+  },
+  {
+    "id": 3699,
+    "zh": "亮度",
+    "en": "Brightness",
+    "pt": "Brilho"
+  },
+  {
+    "id": 3700,
+    "zh": "取消壁纸",
+    "en": "Clear Wallpaper",
+    "pt": "Limpar Papel de Parede"
+  },
+  {
+    "id": 3701,
+    "zh": "确定要清除当前壁纸设置吗？",
+    "en": "Are you sure you want to clear the current wallpaper settings?",
+    "pt": "Tem certeza que deseja limpar as configurações atuais do papel de parede?"
+  },
+  {
+    "id": 3702,
+    "zh": "检测到主题内容更新: {id}",
+    "en": "Theme content update detected: {id}",
+    "pt": "Atualização de conteúdo do tema detectada: {id}"
+  },
+  {
+    "id": 3703,
+    "zh": "对比度",
+    "en": "Contrast",
+    "pt": "Contraste"
+  },
+  {
+    "id": 3704,
+    "zh": "向左旋转",
+    "en": "Rotate left",
+    "pt": "Girar à esquerda"
+  },
+  {
+    "id": 3705,
+    "zh": "向右旋转",
+    "en": "Rotate right",
+    "pt": "Girar à direita"
+  },
+  {
+    "id": 3706,
+    "zh": "裁切皮肤",
+    "en": "Crop Skin",
+    "pt": "Recortar skin"
+  },
+  {
+    "id": 3707,
+    "zh": "拖动或缩放图片以调整裁切区域",
+    "en": "Drag or zoom the image to adjust the crop area",
+    "pt": "Arraste ou amplie a imagem para ajustar a área de recorte"
+  },
+  {
+    "id": 3708,
+    "zh": "放大",
+    "en": "Zoom in",
+    "pt": "Ampliar"
+  },
+  {
+    "id": 3709,
+    "zh": "缩小",
+    "en": "Zoom out",
+    "pt": "Reduzir"
+  },
+  {
+    "id": 3710,
+    "zh": "当前数据状态: 默认主题 {defaultCount} 个，用户主题 {userCount} 个",
+    "en": "Current Data Status: {defaultCount} Default Themes, {userCount} User Themes",
+    "pt": "Status atual dos dados: {defaultCount} temas padrão, {userCount} temas de usuário"
+  },
+  {
+    "id": 3711,
+    "zh": "自定义皮肤",
+    "en": "Custom Skin",
+    "pt": "Skin personalizada"
+  },
+  {
+    "id": 3712,
+    "zh": "自定义壁纸",
+    "en": "Custom Wallpaper",
+    "pt": "Papel de parede personalizado"
+  },
+  {
+    "id": 3713,
+    "zh": "删除皮肤",
+    "en": "Delete Skin",
+    "pt": "Excluir skin"
+  },
+  {
+    "id": 3714,
+    "zh": "确定删除这张自定义皮肤吗？",
+    "en": "Are you sure you want to delete this custom skin?",
+    "pt": "Tem certeza de que deseja excluir esta skin personalizada?"
+  },
+  {
+    "id": 3715,
+    "zh": "删除壁纸",
+    "en": "Delete Wallpaper",
+    "pt": "Excluir papel de parede"
+  },
+  {
+    "id": 3716,
+    "zh": "确定要删除壁纸\"{title}\"吗？",
+    "en": "Are you sure you want to delete the wallpaper \"{title}\"?",
+    "pt": "Tem certeza que deseja excluir o papel de parede \"{title}\"?"
+  },
+  {
+    "id": 3717,
+    "zh": "系统桌面设置",
+    "en": "System Desktop Settings",
+    "pt": "Configurações da área de trabalho"
+  },
+  {
+    "id": 3718,
+    "zh": "动态",
+    "en": "Dynamic",
+    "pt": "Dinâmico"
+  },
+  {
+    "id": 3719,
+    "zh": "首次访问，需要初始化默认主题",
+    "en": "First visit, default themes need to be initialized",
+    "pt": "Primeira visita, os temas padrão precisam ser inicializados"
+  },
+  {
+    "id": 3720,
+    "zh": "字体颜色（{theme}）",
+    "en": "Font Color ({theme})",
+    "pt": "Cor da fonte ({theme})"
+  },
+  {
+    "id": 3721,
+    "zh": "灰度",
+    "en": "Grayscale",
+    "pt": "Escala de cinza"
+  },
+  {
+    "id": 3722,
+    "zh": "HUB主题个性化",
+    "en": "HUB Theme Personalization",
+    "pt": "Personalização do tema HUB"
+  },
+  {
+    "id": 3723,
+    "zh": "色相旋转",
+    "en": "Hue Rotation",
+    "pt": "Rotação de matiz"
+  },
+  {
+    "id": 3724,
+    "zh": "图标库",
+    "en": "Icon Library",
+    "pt": "Biblioteca de ícones"
+  },
+  {
+    "id": 3725,
+    "zh": "图标库已替换",
+    "en": "Icon library applied",
+    "pt": "Biblioteca de ícones aplicada"
+  },
+  {
+    "id": 3726,
+    "zh": "图标库替换失败",
+    "en": "Failed to apply icon library",
+    "pt": "Falha ao aplicar a biblioteca de ícones"
+  },
+  {
+    "id": 3727,
+    "zh": "驱动内置默认图标库",
+    "en": "Built-in default icon library",
+    "pt": "Biblioteca de ícones padrão integrada"
+  },
+  {
+    "id": 3728,
+    "zh": "图标库获取失败",
+    "en": "Failed to load icon libraries",
+    "pt": "Falha ao carregar as bibliotecas de ícones"
+  },
+  {
+    "id": 3729,
+    "zh": "正在获取图标库...",
+    "en": "Loading icon libraries...",
+    "pt": "Carregando bibliotecas de ícones..."
+  },
+  {
+    "id": 3730,
+    "zh": "当前图标库缺少可替换图标",
+    "en": "This icon library has no replaceable icons",
+    "pt": "Esta biblioteca de ícones não tem ícones substituíveis"
+  },
+  {
+    "id": 3731,
+    "zh": "已恢复默认图标",
+    "en": "Default icons restored",
+    "pt": "Ícones padrão restaurados"
+  },
+  {
+    "id": 3732,
+    "zh": "主题数据初始化失败",
+    "en": "Failed to Initialize Theme Data",
+    "pt": "Falha na inicialização dos dados do tema"
+  },
+  {
+    "id": 3733,
+    "zh": "利维坦",
+    "en": "Leviathan",
+    "pt": "Leviathan"
+  },
+  {
+    "id": 3734,
+    "zh": "加载主题失败",
+    "en": "Failed to Load Theme",
+    "pt": "Falha ao carregar o tema"
+  },
+  {
+    "id": 3735,
+    "zh": "检测到缺失的默认主题: {id}",
+    "en": "Detected Missing Default Theme: {id}",
+    "pt": "Tema padrão faltando detectado: {id}"
+  },
+  {
+    "id": 3736,
+    "zh": "我的壁纸",
+    "en": "My Wallpaper",
+    "pt": "Meus papéis de parede"
+  },
+  {
+    "id": 3737,
+    "zh": "发现新的主题内容，已自动更新！",
+    "en": "New theme content discovered, automatically updated!",
+    "pt": "Novo conteúdo de tema descoberto, atualizado automaticamente!"
+  },
+  {
+    "id": 3738,
+    "zh": "产品外观预览",
+    "en": "Product Appearance Preview",
+    "pt": "Pré-visualização da aparência do produto"
+  },
+  {
+    "id": 3739,
+    "zh": "推荐壁纸",
+    "en": "Recommended Wallpaper",
+    "pt": "Papel de parede recomendado"
+  },
+  {
+    "id": 3740,
+    "zh": "选择显示器",
+    "en": "Select Monitor",
+    "pt": "Selecionar monitor"
+  },
+  {
+    "id": 3741,
+    "zh": "已选中显示器",
+    "en": "Selected Monitors",
+    "pt": "Monitores selecionados"
+  },
+  {
+    "id": 3742,
+    "zh": "银翎",
+    "en": "Silver Feather",
+    "pt": "Pluma de prata"
+  },
+  {
+    "id": 3743,
+    "zh": "皮肤已删除",
+    "en": "Skin deleted",
+    "pt": "Skin excluída"
+  },
+  {
+    "id": 3744,
+    "zh": "皮肤名称",
+    "en": "Skin Name",
+    "pt": "Nome da skin"
+  },
+  {
+    "id": 3745,
+    "zh": "请输入皮肤名称",
+    "en": "Enter a skin name",
+    "pt": "Digite um nome para a skin"
+  },
+  {
+    "id": 3746,
+    "zh": "皮肤上传失败",
+    "en": "Failed to upload skin",
+    "pt": "Falha ao enviar skin"
+  },
+  {
+    "id": 3747,
+    "zh": "皮肤上传成功",
+    "en": "Skin uploaded successfully",
+    "pt": "Skin enviada com sucesso"
+  },
+  {
+    "id": 3748,
+    "zh": "为游戏而生",
+    "en": "Born for Gaming",
+    "pt": "Feito para games"
+  },
+  {
+    "id": 3749,
+    "zh": "检测到默认主题需要更新，正在同步...",
+    "en": "Default theme needs update, syncing...",
+    "pt": "Tema padrão precisa ser atualizado, sincronizando..."
+  },
+  {
+    "id": 3750,
+    "zh": "主题色",
+    "en": "Theme Color",
+    "pt": "Cor do tema"
+  },
+  {
+    "id": 3751,
+    "zh": "主题数量变化：{existing} → {default}",
+    "en": "Theme count change: {existing} → {default}",
+    "pt": "Alteração no número de temas: {existing} → {default}"
+  },
+  {
+    "id": 3752,
+    "zh": "主题模式",
+    "en": "Theme Mode",
+    "pt": "Modo do tema"
+  },
+  {
+    "id": 3753,
+    "zh": "鸭嘴兽",
+    "en": "Duckbill",
+    "pt": "Bico de pato"
+  },
+  {
+    "id": 3754,
+    "zh": "主题已是最新版本",
+    "en": "Theme is up to date",
+    "pt": "O tema está atualizado"
+  },
+  {
+    "id": 3755,
+    "zh": "未命名图标库",
+    "en": "Untitled Icon Library",
+    "pt": "Biblioteca de ícones sem nome"
+  },
+  {
+    "id": 3756,
+    "zh": "不支持的格式",
+    "en": "Unsupported format",
+    "pt": "Formato não suportado"
+  },
+  {
+    "id": 3757,
+    "zh": "上传皮肤",
+    "en": "Upload Skin",
+    "pt": "Enviar skin"
+  },
+  {
+    "id": 3758,
+    "zh": "检测到版本更新: {id} ({oldVersion} → {newVersion})",
+    "en": "Version update detected: {id} ({oldVersion} → {newVersion})",
+    "pt": "Atualização de versão detectada: {id} ({oldVersion} → {newVersion})"
+  },
+  {
+    "id": 3759,
+    "zh": "壁纸包",
+    "en": "Wallpaper Package",
+    "pt": "Pacote de papel de parede"
+  },
+  {
+    "id": 3760,
+    "zh": "壁纸样式设置",
+    "en": "Wallpaper style settings",
+    "pt": "Configurações de estilo de papel de parede"
+  },
+  {
+    "id": 3761,
+    "zh": "我再想想",
+    "en": "I'll think again",
+    "pt": "Vou pensar novamente"
+  },
+  {
+    "id": 3762,
+    "zh": "设置自动保存",
+    "en": "Settings saved automatically",
+    "pt": "Configurações salvas automaticamente"
+  },
+  {
+    "id": 3763,
+    "zh": "低音增强",
+    "en": "Bass boost",
+    "pt": "Reforço de graves"
+  },
+  {
+    "id": 3764,
+    "zh": "让低音更饱满、更有力",
+    "en": "Enrich low frequencies for fuller impact",
+    "pt": "Realça as baixas frequências para um som mais encorpado"
+  },
+  {
+    "id": 3765,
+    "zh": "设备已连接",
+    "en": "Device connected",
+    "pt": "Dispositivo conectado"
+  },
+  {
+    "id": 3766,
+    "zh": "正在连接",
+    "en": "Connecting",
+    "pt": "Conectando"
+  },
+  {
+    "id": 3767,
+    "zh": "请在 Windows ATK HUB 客户端中使用 THX 音效。",
+    "en": "Use THX audio in the ATK HUB app for Windows.",
+    "pt": "Use o áudio THX no aplicativo ATK HUB para Windows."
+  },
+  {
+    "id": 3768,
+    "zh": "技术详情",
+    "en": "Technical details",
+    "pt": "Detalhes técnicos"
+  },
+  {
+    "id": 3769,
+    "zh": "耳机音频端点未激活，请连接设备并播放音频。",
+    "en": "The headset audio endpoint is inactive. Connect the device and play audio.",
+    "pt": "O ponto de extremidade de áudio do headset está inativo. Conecte o dispositivo e reproduza áudio."
+  },
+  {
+    "id": 3770,
+    "zh": "声音增强",
+    "en": "Audio enhancements",
+    "pt": "Melhorias de áudio"
+  },
+  {
+    "id": 3771,
+    "zh": "前方",
+    "en": "Front",
+    "pt": "Frente"
+  },
+  {
+    "id": 3772,
+    "zh": "{effect}强度",
+    "en": "{effect} intensity",
+    "pt": "Intensidade: {effect}"
+  },
+  {
+    "id": 3773,
+    "zh": "音效模式",
+    "en": "Audio mode",
+    "pt": "Modo de áudio"
+  },
+  {
+    "id": 3774,
+    "zh": "无法完成 THX 操作，请检查设备和驱动状态后重试。",
+    "en": "The THX operation failed. Check the device and driver status, then retry.",
+    "pt": "A operação THX falhou. Verifique o dispositivo e o driver e tente novamente."
+  },
+  {
+    "id": 3775,
+    "zh": "音效预设",
+    "en": "Audio presets",
+    "pt": "Predefinições de áudio"
+  },
+  {
+    "id": 3776,
+    "zh": "正在读取设置…",
+    "en": "Reading settings…",
+    "pt": "Lendo configurações…"
+  },
+  {
+    "id": 3777,
+    "zh": "后方",
+    "en": "Rear",
+    "pt": "Traseira"
+  },
+  {
+    "id": 3778,
+    "zh": "关闭音效后，仍会记住你设置的强度",
+    "en": "Intensity is kept when enhancements are off",
+    "pt": "A intensidade é mantida ao desativar as melhorias"
+  },
+  {
+    "id": 3779,
+    "zh": "重试连接",
+    "en": "Reconnect",
+    "pt": "Reconectar"
+  },
+  {
+    "id": 3780,
+    "zh": "聆听场景",
+    "en": "Listening modes",
+    "pt": "Modos de escuta"
+  },
+  {
+    "id": 3781,
+    "zh": "根据正在听的内容，选择合适的音效",
+    "en": "Choose a sound profile for your content",
+    "pt": "Escolha o perfil de som ideal para o conteúdo"
+  },
+  {
+    "id": 3782,
+    "zh": "正在连接音效服务…",
+    "en": "Connecting to the audio service…",
+    "pt": "Conectando ao serviço de áudio…"
+  },
+  {
+    "id": 3783,
+    "zh": "音效服务暂不可用",
+    "en": "Audio service unavailable",
+    "pt": "Serviço de áudio indisponível"
+  },
+  {
+    "id": 3784,
+    "zh": "声音设置",
+    "en": "Sound settings",
+    "pt": "Configurações de som"
+  },
+  {
+    "id": 3785,
+    "zh": "空间音效",
+    "en": "Spatial audio",
+    "pt": "Áudio espacial"
+  },
+  {
+    "id": 3786,
+    "zh": "当前已启用空间音效",
+    "en": "Spatial audio enabled",
+    "pt": "Áudio espacial ativado"
+  },
+  {
+    "id": 3787,
+    "zh": "感受更清晰的方位，更有层次的声音。",
+    "en": "Hear clearer positioning and greater depth.",
+    "pt": "Perceba melhor a direção e a profundidade dos sons."
+  },
+  {
+    "id": 3788,
+    "zh": "沉浸式空间声场",
+    "en": "Immersive spatial sound",
+    "pt": "Som espacial imersivo"
+  },
+  {
+    "id": 3789,
+    "zh": "立体声",
+    "en": "Stereo",
+    "pt": "Estéreo"
+  },
+  {
+    "id": 3790,
+    "zh": "当前已启用立体声",
+    "en": "Stereo enabled",
+    "pt": "Estéreo ativado"
+  },
+  {
+    "id": 3791,
+    "zh": "保留自然、直接的双声道聆听体验。",
+    "en": "Enjoy natural, direct two-channel sound.",
+    "pt": "Ouça um som natural e direto em dois canais."
+  },
+  {
+    "id": 3792,
+    "zh": "切换至立体声",
+    "en": "Switch to stereo",
+    "pt": "Mude para estéreo"
+  },
+  {
+    "id": 3793,
+    "zh": "自然立体声",
+    "en": "Natural stereo",
+    "pt": "Estéreo natural"
+  },
+  {
+    "id": 3794,
+    "zh": "声音，自有空间",
+    "en": "Give sound a new dimension",
+    "pt": "Uma nova dimensão sonora"
+  },
+  {
+    "id": 3795,
+    "zh": "高音增强",
+    "en": "Treble enhancement",
+    "pt": "Realce de agudos"
+  },
+  {
+    "id": 3796,
+    "zh": "让高音更明亮，细节更清晰",
+    "en": "Enhance high-frequency detail for a brighter sound",
+    "pt": "Realça os detalhes das altas frequências para um som mais brilhante"
+  },
+  {
+    "id": 3797,
+    "zh": "音效暂不可用",
+    "en": "Audio effects unavailable",
+    "pt": "Efeitos de áudio indisponíveis"
+  },
+  {
+    "id": 3798,
+    "zh": "当前设备不支持",
+    "en": "Not supported by this device",
+    "pt": "Não compatível com este dispositivo"
+  },
+  {
+    "id": 3799,
+    "zh": "当前客户端不支持 THX 接口，请更新并重启客户端。",
+    "en": "This app version does not support THX. Update and restart the app.",
+    "pt": "Esta versão não oferece suporte a THX. Atualize e reinicie o aplicativo."
+  },
+  {
+    "id": 3800,
+    "zh": "声道扩展",
+    "en": "Upmixing",
+    "pt": "Upmixagem"
+  },
+  {
+    "id": 3801,
+    "zh": "将双声道声音扩展为多声道，增加包围感",
+    "en": "Expand stereo content into a multichannel experience",
+    "pt": "Expande o conteúdo estéreo para uma experiência multicanal"
+  },
+  {
+    "id": 3802,
+    "zh": "让人声和对白更清楚",
+    "en": "Bring out vocal detail for clearer dialogue",
+    "pt": "Realça os detalhes das vozes para diálogos mais claros"
+  },
+  {
+    "id": 3803,
+    "zh": "音量均衡",
+    "en": "Volume leveling",
+    "pt": "Nivelamento de volume"
+  },
+  {
+    "id": 3804,
+    "zh": "减少音量忽大忽小，听起来更舒适",
+    "en": "Balance volume changes for comfortable listening",
+    "pt": "Equilibra as variações de volume para uma escuta confortável"
+  },
+  {
+    "id": 3805,
+    "zh": "等待连接",
+    "en": "Waiting for connection",
+    "pt": "Aguardando conexão"
+  },
+  {
+    "id": 3806,
+    "zh": "部分预设设置未能应用，请检查音效设置。",
+    "en": "Some preset settings could not be applied. Check the audio settings.",
+    "pt": "Algumas configurações da predefinição não foram aplicadas. Verifique as configurações de áudio."
+  },
+  {
+    "id": 3807,
+    "zh": "提示",
+    "en": "Tip",
+    "pt": "Dica"
+  },
+  {
+    "id": 3808,
+    "zh": "提示信息",
+    "en": "Tips info",
+    "pt": "Informação de dicas"
+  },
+  {
+    "id": 3809,
+    "zh": "切换板载配置错误",
+    "en": "Toggle onboard config error",
+    "pt": "Erro ao alternar configuração onboard"
+  },
+  {
+    "id": 3810,
+    "zh": "托盘View",
+    "en": "Tray View",
+    "pt": "Tray View"
+  },
+  {
+    "id": 3811,
+    "zh": "关闭键盘背光",
+    "en": "Turn off keyboard backlight",
+    "pt": "Desligar luz de fundo do teclado"
+  },
+  {
+    "id": 3812,
+    "zh": "不可调节",
+    "en": "Unadjustable",
+    "pt": "Não ajustável"
+  },
+  {
+    "id": 3813,
+    "zh": "关闭该按键功能",
+    "en": "Close this key function",
+    "pt": "Fechar essa função de tecla"
+  },
+  {
+    "id": 3814,
+    "zh": "连接图标",
+    "en": "Connection icon",
+    "pt": "Ícone de conexão"
+  },
+  {
+    "id": 3815,
+    "zh": "连接名称",
+    "en": "Connection name",
+    "pt": "Nome da conexão"
+  },
+  {
+    "id": 3816,
+    "zh": "0:dongle_1K, 1:dongle_4K, 2:有线_1K 3:有线_4K 4:dongle_2K",
+    "en": "0:dongle_1K, 1:dongle_4K, 2:wired_1K 3:wired_4K 4:dongle_2K",
+    "pt": "0:dongle_1K, 1:dongle_4K, 2:fio_1K 3:fio_4K 4:dongle_2K"
+  },
+  {
+    "id": 3817,
+    "zh": "已作废，不用",
+    "en": "Deprecated, do not use",
+    "pt": "Obsoleto, não use"
+  },
+  {
+    "id": 3818,
+    "zh": "设备类型",
+    "en": "Device type",
+    "pt": "Tipo de dispositivo"
+  },
+  {
+    "id": 3819,
+    "zh": "快捷指令定义键",
+    "en": "Macro Definition Key",
+    "pt": "Tecla de Definição de Macro"
+  },
+  {
+    "id": 3820,
+    "zh": "多媒体键",
+    "en": "Media Keys",
+    "pt": "Teclas Multimídia"
+  },
+  {
+    "id": 3821,
+    "zh": "鼠标DPI切换键",
+    "en": "Mouse DPI Switch Key",
+    "pt": "Tecla de Alternância DPI do Mouse"
+  },
+  {
+    "id": 3822,
+    "zh": "鼠标火力键",
+    "en": "Mouse Fire Key",
+    "pt": "Tecla de Fogo do Mouse"
+  },
+  {
+    "id": 3823,
+    "zh": "鼠标功能按键",
+    "en": "Mouse Function Keys",
+    "pt": "Teclas de Função do Mouse"
+  },
+  {
+    "id": 3824,
+    "zh": "鼠标键",
+    "en": "Mouse Keys",
+    "pt": "Teclas do Mouse"
+  },
+  {
+    "id": 3825,
+    "zh": "鼠标左/右滚（摇摆）",
+    "en": "Mouse Scroll Left/Right (Tilt)",
+    "pt": "Rolagem Esquerda/Direita do Mouse (Inclinação)"
+  },
+  {
+    "id": 3826,
+    "zh": "普通键，例：ABCD",
+    "en": "Normal Keys, e.g.: ABCD",
+    "pt": "Teclas Normais, ex: ABCD"
+  },
+  {
+    "id": 3827,
+    "zh": "系统电源键，包括三个键：Power,Sleep,Wakeup",
+    "en": "System Power Keys, including three keys: Power,Sleep,Wakeup",
+    "pt": "Teclas de Energia do Sistema, incluindo três teclas: Power, Sleep, Wakeup"
+  },
+  {
+    "id": 3828,
+    "zh": "切换配置文件",
+    "en": "Switch Profile",
+    "pt": "Alternar Perfil"
+  },
+  {
+    "id": 3829,
+    "zh": "切换轮询率键",
+    "en": "Report Rate Switch Key",
+    "pt": "Tecla de Alternância de Taxa de Relatório"
+  },
+  {
+    "id": 3830,
+    "zh": "快捷键",
+    "en": "Shortcut Key",
+    "pt": "Tecla de Atalho"
+  },
+  {
+    "id": 3831,
+    "zh": "等待下载",
+    "en": "Download Waiting",
+    "pt": "Aguardando Download"
+  },
+  {
+    "id": 3832,
+    "zh": "需要更新",
+    "en": "Update Required",
+    "pt": "Atualização Necessária"
+  },
+  {
+    "id": 3833,
+    "zh": "不需要更新",
+    "en": "Update Not Required",
+    "pt": "Não Há Atualização"
+  },
+  {
+    "id": 3834,
+    "zh": "未更新状态，即需要默认状态",
+    "en": "Not Updated, Default State",
+    "pt": "Não Atualizado, Estado Padrão"
+  },
+  {
+    "id": 3835,
+    "zh": "退出更新",
+    "en": "Update Exit",
+    "pt": "Sair da Atualização"
+  },
+  {
+    "id": 3836,
+    "zh": "更新失败",
+    "en": "Update Failed",
+    "pt": "Falha na Atualização"
+  },
+  {
+    "id": 3837,
+    "zh": "更新成功",
+    "en": "Update Success",
+    "pt": "Atualização bem-sucedida"
+  },
+  {
+    "id": 3838,
+    "zh": "正在更新中",
+    "en": "Updating",
+    "pt": "Atualizando"
+  },
+  {
+    "id": 3839,
+    "zh": "未知错误",
+    "en": "Unknown Error",
+    "pt": "Erro Desconhecido"
+  },
+  {
+    "id": 3840,
+    "zh": "更新已下载完成",
+    "en": "Update downloaded",
+    "pt": "Atualização baixada"
+  },
+  {
+    "id": 3841,
+    "zh": "暂无更新日志",
+    "en": "No update log",
+    "pt": "Nenhum log de atualização"
+  },
+  {
+    "id": 3842,
+    "zh": "请升级到最新版本固件以使用该功能",
+    "en": "Update firmware to latest version to use function",
+    "pt": "Atualize para a última versão do firmware para usar esta função"
+  },
+  {
+    "id": 3843,
+    "zh": "更新提醒",
+    "en": "Update reminder",
+    "pt": "Lembrete de atualização"
+  },
+  {
+    "id": 3844,
+    "zh": "升级",
+    "en": "Upgrade",
+    "pt": "Atualizar"
+  },
+  {
+    "id": 3845,
+    "zh": "升级完成！",
+    "en": "Upgrade complete!",
+    "pt": "Atualização completa!"
+  },
+  {
+    "id": 3846,
+    "zh": "写入完成后将自动检查更新结果。",
+    "en": "The update result is checked automatically after writing finishes.",
+    "pt": "O resultado da atualização é verificado automaticamente após a gravação."
+  },
+  {
+    "id": 3847,
+    "zh": "连接成功后将自动继续更新。",
+    "en": "The update continues automatically after the connection succeeds.",
+    "pt": "A atualização continua automaticamente após a conexão."
+  },
+  {
+    "id": 3848,
+    "zh": "连接成功后将自动继续，无需操作。",
+    "en": "The update continues automatically after the connection succeeds. No action is needed.",
+    "pt": "A atualização continua automaticamente após a conexão. Nenhuma ação é necessária."
+  },
+  {
+    "id": 3849,
+    "zh": "正在自动发现升级设备。",
+    "en": "Automatically discovering the upgrade device.",
+    "pt": "Descobrindo automaticamente o dispositivo de atualização."
+  },
+  {
+    "id": 3850,
+    "zh": "{seconds} 秒后自动开始写入固件，请保持 USB 连接。",
+    "en": "Firmware write starts in {seconds}s. Keep the USB connection.",
+    "pt": "A gravação do firmware começa em {seconds} s. Mantenha a conexão USB."
+  },
+  {
+    "id": 3851,
+    "zh": "返回设备设置 →",
+    "en": "Back to device settings →",
+    "pt": "Voltar às configurações do dispositivo →"
+  },
+  {
+    "id": 3852,
+    "zh": "升级模式 · 等待恢复",
+    "en": "Upgrade mode · Waiting for recovery",
+    "pt": "Modo de atualização · Aguardando recuperação"
+  },
+  {
+    "id": 3853,
+    "zh": "找不到升级设备？",
+    "en": "Can't find the upgrade device?",
+    "pt": "Não encontra o dispositivo de atualização?"
+  },
+  {
+    "id": 3854,
+    "zh": "请检查数据线是否支持数据传输，并关闭占用设备的其他驱动或页面，然后重新连接设备。",
+    "en": "Make sure the cable supports data transfer, close other drivers or pages that are using the device, then reconnect it.",
+    "pt": "Verifique se o cabo oferece transferência de dados, feche outros drivers ou páginas que estejam usando o dispositivo e reconecte-o."
+  },
+  {
+    "id": 3855,
+    "zh": "更换文件",
+    "en": "Change file",
+    "pt": "Trocar arquivo"
+  },
+  {
+    "id": 3856,
+    "zh": "选择电脑中的固件文件",
+    "en": "Choose a firmware file on this computer",
+    "pt": "Escolher um arquivo de firmware neste computador"
+  },
+  {
+    "id": 3857,
+    "zh": "点击下方按钮",
+    "en": "Click the button below",
+    "pt": "Clique no botão abaixo"
+  },
+  {
+    "id": 3858,
+    "zh": "点击连接",
+    "en": "Click Connect",
+    "pt": "Clicar em Conectar"
+  },
+  {
+    "id": 3859,
+    "zh": "客户端会自动发现升级设备。",
+    "en": "The desktop client will discover the upgrade device automatically.",
+    "pt": "O cliente descobrirá automaticamente o dispositivo de atualização."
+  },
+  {
+    "id": 3860,
+    "zh": "关闭升级窗口",
+    "en": "Close upgrade window",
+    "pt": "Fechar a janela de atualização"
+  },
+  {
+    "id": 3861,
+    "zh": "确认本次更新",
+    "en": "Confirm this update",
+    "pt": "Confirmar esta atualização"
+  },
+  {
+    "id": 3862,
+    "zh": "连接",
+    "en": "Connect",
+    "pt": "Conectar"
+  },
+  {
+    "id": 3863,
+    "zh": "连接升级设备",
+    "en": "Connect upgrade device",
+    "pt": "Conectar o dispositivo de atualização"
+  },
+  {
+    "id": 3864,
+    "zh": "授权后自动继续",
+    "en": "Continues automatically after authorization",
+    "pt": "Continua automaticamente após a autorização"
+  },
+  {
+    "id": 3865,
+    "zh": "继续处理",
+    "en": "Continue",
+    "pt": "Continuar"
+  },
+  {
+    "id": 3866,
+    "zh": "当前版本 {version}",
+    "en": "Current version {version}",
+    "pt": "Versão atual {version}"
+  },
+  {
+    "id": 3867,
+    "zh": "客户端会自动发现设备并建立连接，无需手动授权。",
+    "en": "The desktop client will discover and connect the device automatically. No manual authorization is needed.",
+    "pt": "O cliente descobre e conecta o dispositivo automaticamente. Nenhuma autorização manual é necessária."
+  },
+  {
+    "id": 3868,
+    "zh": "检查连接后，重新检测升级模式的设备。",
+    "en": "Check the connection, then scan again for a device in upgrade mode.",
+    "pt": "Verifique a conexão e procure novamente um dispositivo no modo de atualização."
+  },
+  {
+    "id": 3869,
+    "zh": "检查连接后重新检测设备。",
+    "en": "Check the connection, then scan for the device again.",
+    "pt": "Verifique a conexão e procure o dispositivo novamente."
+  },
+  {
+    "id": 3870,
+    "zh": "设备已连接，即将开始升级",
+    "en": "Device connected. The upgrade will start shortly.",
+    "pt": "Dispositivo conectado. A atualização começará em breve."
+  },
+  {
+    "id": 3871,
+    "zh": "设备",
+    "en": "Device",
+    "pt": "Dispositivo"
+  },
+  {
+    "id": 3872,
+    "zh": "设备返回版本",
+    "en": "Version reported by device",
+    "pt": "Versão retornada pelo dispositivo"
+  },
+  {
+    "id": 3873,
+    "zh": "更新时设备会暂时不可用。",
+    "en": "The device will be temporarily unavailable during the update.",
+    "pt": "O dispositivo ficará temporariamente indisponível durante a atualização."
+  },
+  {
+    "id": 3874,
+    "zh": "正在发现并连接设备",
+    "en": "Discovering and connecting the device",
+    "pt": "Procurando e conectando o dispositivo"
+  },
+  {
+    "id": 3875,
+    "zh": "正在发现升级设备…",
+    "en": "Discovering the upgrade device…",
+    "pt": "Procurando o dispositivo de atualização…"
+  },
+  {
+    "id": 3876,
+    "zh": "不要拔出数据线、刷新页面或退出客户端。",
+    "en": "Do not unplug the cable, refresh the page, or quit the client.",
+    "pt": "Não desconecte o cabo, não atualize a página e não saia do cliente."
+  },
+  {
+    "id": 3877,
+    "zh": "更新时请勿拔线、刷新或关闭窗口。",
+    "en": "Do not unplug, refresh, or close this window during the update.",
+    "pt": "Não desconecte, não atualize nem feche a janela durante a atualização."
+  },
+  {
+    "id": 3878,
+    "zh": "暂未发现重启后的设备。",
+    "en": "The device was not found after restart.",
+    "pt": "O dispositivo não foi encontrado após a reinicialização."
+  },
+  {
+    "id": 3879,
+    "zh": "固件下载失败，请重试。",
+    "en": "Firmware download failed. Please try again.",
+    "pt": "Falha no download do firmware. Tente novamente."
+  },
+  {
+    "id": 3880,
+    "zh": "请选择非空的固件文件。",
+    "en": "Select a non-empty firmware file.",
+    "pt": "Selecione um arquivo de firmware que não esteja vazio."
+  },
+  {
+    "id": 3881,
+    "zh": "未能连接升级设备，请检查连接后重试。",
+    "en": "Could not connect the upgrade device. Check the connection and try again.",
+    "pt": "Não foi possível conectar o dispositivo de atualização. Verifique a conexão e tente novamente."
+  },
+  {
+    "id": 3882,
+    "zh": "当前环境不支持此设备的升级，请使用支持 WebHID 的浏览器或客户端。",
+    "en": "This environment cannot upgrade this device. Use a WebHID-capable browser or the desktop client.",
+    "pt": "Este ambiente não consegue atualizar este dispositivo. Use um navegador compatível com WebHID ou o cliente para desktop."
+  },
+  {
+    "id": 3883,
+    "zh": "获取在线固件失败：{error}",
+    "en": "Failed to fetch online firmware: {error}",
+    "pt": "Falha ao obter o firmware online: {error}"
+  },
+  {
+    "id": 3884,
+    "zh": "该文件为空，请重新选择。",
+    "en": "This file is empty. Please choose another file.",
+    "pt": "Este arquivo está vazio. Escolha outro arquivo."
+  },
+  {
+    "id": 3885,
+    "zh": "固件与设备不匹配，请检查固件文件。",
+    "en": "The firmware does not match this device. Check the firmware file.",
+    "pt": "O firmware não corresponde ao dispositivo. Verifique o arquivo de firmware."
+  },
+  {
+    "id": 3886,
+    "zh": "检测到多台匹配设备，请仅保留本次升级的设备连接。",
+    "en": "Multiple matching devices were found. Keep only the device for this upgrade connected.",
+    "pt": "Vários dispositivos correspondentes foram encontrados. Mantenha conectado apenas o dispositivo desta atualização."
+  },
+  {
+    "id": 3887,
+    "zh": "此 Boot 设备对应多个方案商，请从对应方案商的固件工具或设备恢复入口进入。",
+    "en": "This boot device maps to multiple vendors. Open the matching vendor firmware tool or device recovery entry.",
+    "pt": "Este dispositivo Boot corresponde a vários fornecedores. Abra a ferramenta de firmware ou a entrada de recuperação do fornecedor correspondente."
+  },
+  {
+    "id": 3888,
+    "zh": "该设备尚未接入新版升级流程。",
+    "en": "This device is not supported by the new upgrade flow yet.",
+    "pt": "Este dispositivo ainda não é compatível com o novo fluxo de atualização."
+  },
+  {
+    "id": 3889,
+    "zh": "所选设备不是匹配的升级设备。",
+    "en": "The selected device is not the matching upgrade device.",
+    "pt": "O dispositivo selecionado não é o dispositivo de atualização correspondente."
+  },
+  {
+    "id": 3890,
+    "zh": "操作失败，请检查设备连接后重试。",
+    "en": "The operation failed. Check the device connection and try again.",
+    "pt": "A operação falhou. Verifique a conexão do dispositivo e tente novamente."
+  },
+  {
+    "id": 3891,
+    "zh": "请选择本次升级的同型号设备。",
+    "en": "Select the same model that is being upgraded.",
+    "pt": "Selecione o mesmo modelo que está sendo atualizado."
+  },
+  {
+    "id": 3892,
+    "zh": "请选择正常模式的目标设备。",
+    "en": "Select the target device in normal mode.",
+    "pt": "Selecione o dispositivo de destino no modo normal."
+  },
+  {
+    "id": 3893,
+    "zh": "升级未完成，请检查设备状态。",
+    "en": "The upgrade did not finish. Check the device status.",
+    "pt": "A atualização não foi concluída. Verifique o estado do dispositivo."
+  },
+  {
+    "id": 3894,
+    "zh": "升级窗口已关闭。",
+    "en": "The upgrade window has been closed.",
+    "pt": "A janela de atualização foi fechada."
+  },
+  {
+    "id": 3895,
+    "zh": "固件写入中断，请重新识别设备后恢复。",
+    "en": "Firmware write was interrupted. Identify the device again to recover.",
+    "pt": "A gravação do firmware foi interrompida. Identifique o dispositivo novamente para recuperar."
+  },
+  {
+    "id": 3896,
+    "zh": "名称以实际弹窗为准，请选择本次设备对应的升级设备。连接后将自动继续更新。",
+    "en": "The name in the real picker may differ. Select the upgrade device for this product. The update continues automatically after connecting.",
+    "pt": "O nome na janela real pode ser diferente. Selecione o dispositivo de atualização deste produto. Após conectar, a atualização continua automaticamente."
+  },
+  {
+    "id": 3897,
+    "zh": "示例 · 不可操作",
+    "en": "Example · not interactive",
+    "pt": "Exemplo · não interativo"
+  },
+  {
+    "id": 3898,
+    "zh": "固件",
+    "en": "firmware",
+    "pt": "firmware"
+  },
+  {
+    "id": 3899,
+    "zh": "请选择语言",
+    "en": "Choose a language",
+    "pt": "Escolha um idioma"
+  },
+  {
+    "id": 3900,
+    "zh": "当前耳机",
+    "en": "Current headset",
+    "pt": "Atual no headset"
+  },
+  {
+    "id": 3901,
+    "zh": "选择的是耳机提示音语言，不会更改 HUB 界面语言。",
+    "en": "This changes headset voice prompts, not the HUB interface language.",
+    "pt": "Isso altera o idioma dos avisos de voz do headset, não o idioma da interface do HUB."
+  },
+  {
+    "id": 3902,
+    "zh": "耳机提示音语言",
+    "en": "Headset voice language",
+    "pt": "Idioma dos avisos de voz do headset"
+  },
+  {
+    "id": 3903,
+    "zh": "该版本未提供当前偏好的语言，请选择要安装的提示音语言。",
+    "en": "Your preferred language is unavailable for this release. Choose the voice language to install.",
+    "pt": "Seu idioma preferido não está disponível nesta versão. Escolha o idioma dos avisos de voz a ser instalado."
+  },
+  {
+    "id": 3904,
+    "zh": "固件来源",
+    "en": "Firmware source",
+    "pt": "Origem do firmware"
+  },
+  {
+    "id": 3905,
+    "zh": "固件版本",
+    "en": "Firmware version",
+    "pt": "Versão do firmware"
+  },
+  {
+    "id": 3906,
+    "zh": "固件版本",
+    "en": "Firmware versions",
+    "pt": "Versões de firmware"
+  },
+  {
+    "id": 3907,
+    "zh": "浏览器连接升级设备指引",
+    "en": "Browser guide for connecting the upgrade device",
+    "pt": "Guia do navegador para conectar o dispositivo de atualização"
+  },
+  {
+    "id": 3908,
+    "zh": "正在等待耳机连接并读取版本…",
+    "en": "Waiting for the headset to connect and reading its version…",
+    "pt": "Aguardando a conexão do headset e lendo sua versão…"
+  },
+  {
+    "id": 3909,
+    "zh": "保持接收器插在电脑上，等待耳机连接接收器。",
+    "en": "Keep the receiver plugged into your computer and wait for the headset to connect.",
+    "pt": "Mantenha o receptor conectado ao computador e aguarde a conexão do headset."
+  },
+  {
+    "id": 3910,
+    "zh": "耳机升级后可能自动关机。请将耳机开机并连接接收器，HUB 将读取升级后的固件版本，无需重复刷写。",
+    "en": "The headset may power off after the update. Turn it on and connect it to the receiver so HUB can read the updated firmware version. There is no need to flash again.",
+    "pt": "O headset pode desligar após a atualização. Ligue-o e conecte-o ao receptor para que o HUB leia a versão atualizada do firmware. Não é necessário gravar novamente."
+  },
+  {
+    "id": 3911,
+    "zh": "查看检测详情",
+    "en": "View diagnostic details",
+    "pt": "Ver detalhes do diagnóstico"
+  },
+  {
+    "id": 3912,
+    "zh": "将耳机开机。",
+    "en": "Turn on the headset.",
+    "pt": "Ligue o headset."
+  },
+  {
+    "id": 3913,
+    "zh": "已开机，重新检测",
+    "en": "Headset is on — check again",
+    "pt": "Headset ligado — verificar novamente"
+  },
+  {
+    "id": 3914,
+    "zh": "固件已写入，请将耳机开机",
+    "en": "Firmware written. Turn on your headset",
+    "pt": "Firmware gravado. Ligue o headset"
+  },
+  {
+    "id": 3915,
+    "zh": "连接成功后，点击“已开机，重新检测”读取固件版本。",
+    "en": "Once connected, click “Headset is on — check again” to read the firmware version.",
+    "pt": "Após conectar, clique em “Headset ligado — verificar novamente” para ler a versão do firmware."
+  },
+  {
+    "id": 3916,
+    "zh": "此网站想要连接到 HID 设备",
+    "en": "This site wants to connect to a HID device",
+    "pt": "Este site deseja conectar-se a um dispositivo HID"
+  },
+  {
+    "id": 3917,
+    "zh": "安装 {version}",
+    "en": "Install {version}",
+    "pt": "Instalar {version}"
+  },
+  {
+    "id": 3918,
+    "zh": "写入未完成，当前固件状态需要确认。重新识别本次设备后，可重新选择固件进行恢复。",
+    "en": "The write did not finish, so the current firmware state needs to be confirmed. Identify this device again, then choose firmware to recover.",
+    "pt": "A gravação não foi concluída, então o estado atual do firmware precisa ser confirmado. Identifique este dispositivo novamente e escolha o firmware para recuperar."
+  },
+  {
+    "id": 3919,
+    "zh": "恢复会重新执行升级，不是断点续传。请保持现有连接，避免反复拔插。",
+    "en": "Recovery reruns the full upgrade; it does not resume from a breakpoint. Keep the current connection and avoid repeated unplugging.",
+    "pt": "A recuperação executa a atualização novamente; não retoma de um ponto de interrupção. Mantenha a conexão atual e evite desconectar várias vezes."
+  },
+  {
+    "id": 3920,
+    "zh": "请保持连接，升级过程中会自动处理设备连接。",
+    "en": "Keep the connection. Device connections are handled automatically during the upgrade.",
+    "pt": "Mantenha a conexão. As conexões do dispositivo são tratadas automaticamente durante a atualização."
+  },
+  {
+    "id": 3921,
+    "zh": "最新版本",
+    "en": "Latest",
+    "pt": "Versão mais recente"
+  },
+  {
+    "id": 3922,
+    "zh": "设备可能仍处于升级模式，暂时无法正常使用。再次打开后需要重新识别设备。",
+    "en": "The device may still be in upgrade mode and temporarily unusable. You will need to identify the device again when you return.",
+    "pt": "O dispositivo ainda pode estar no modo de atualização e ficar temporariamente indisponível. Ao abrir novamente, será preciso identificá-lo outra vez."
+  },
+  {
+    "id": 3923,
+    "zh": "暂时离开",
+    "en": "Leave for now",
+    "pt": "Sair por enquanto"
+  },
+  {
+    "id": 3924,
+    "zh": "暂时离开升级？",
+    "en": "Leave the upgrade for now?",
+    "pt": "Sair da atualização por enquanto?"
+  },
+  {
+    "id": 3925,
+    "zh": "开始前将检查文件格式与设备型号。",
+    "en": "The file format and device model will be checked before starting.",
+    "pt": "O formato do arquivo e o modelo do dispositivo serão verificados antes de começar."
+  },
+  {
+    "id": 3926,
+    "zh": "{size} KB · 仅在本地读取",
+    "en": "{size} KB · Read locally only",
+    "pt": "{size} KB · Leitura apenas local"
+  },
+  {
+    "id": 3927,
+    "zh": "尚未选择设备",
+    "en": "No device selected",
+    "pt": "Nenhum dispositivo selecionado"
+  },
+  {
+    "id": 3928,
+    "zh": "此时无需重复刷写固件。",
+    "en": "You do not need to flash the firmware again.",
+    "pt": "Não é necessário gravar o firmware novamente agora."
+  },
+  {
+    "id": 3929,
+    "zh": "暂无在线固件，可重新获取或选择本地固件。",
+    "en": "No online firmware is available. Refresh the list or choose a local file.",
+    "pt": "Não há firmware online. Atualize a lista ou escolha um arquivo local."
+  },
+  {
+    "id": 3930,
+    "zh": "在线固件 {version}",
+    "en": "Online firmware {version}",
+    "pt": "Firmware online {version}"
+  },
+  {
+    "id": 3931,
+    "zh": "打开设备选择窗口",
+    "en": "Open device picker",
+    "pt": "Abrir janela de seleção"
+  },
+  {
+    "id": 3932,
+    "zh": "打开设备窗口",
+    "en": "Open the device picker",
+    "pt": "Abrir a janela de dispositivos"
+  },
+  {
+    "id": 3933,
+    "zh": "浏览器弹窗示意",
+    "en": "Browser picker preview",
+    "pt": "Prévia da janela do navegador"
+  },
+  {
+    "id": 3934,
+    "zh": "设备窗口示例：第二步选中升级设备，第三步点击右下角连接按钮",
+    "en": "Device picker example: step 2 selects the upgrade device, step 3 clicks Connect in the lower right",
+    "pt": "Exemplo da janela de dispositivos: a etapa 2 seleciona o dispositivo de atualização, a etapa 3 clica em Conectar no canto inferior direito"
+  },
+  {
+    "id": 3935,
+    "zh": "选择在线版本，或导入与设备匹配的本地固件。",
+    "en": "Choose an online version, or import a local firmware file that matches this device.",
+    "pt": "Escolha uma versão online ou importe um firmware local compatível com o dispositivo."
+  },
+  {
+    "id": 3936,
+    "zh": "正在准备并检查固件文件。",
+    "en": "Preparing and checking the firmware file.",
+    "pt": "Preparando e verificando o arquivo de firmware."
+  },
+  {
+    "id": 3937,
+    "zh": "处理中，请稍候",
+    "en": "Working, please wait",
+    "pt": "Processando, aguarde"
+  },
+  {
+    "id": 3938,
+    "zh": "正在读取设备与固件信息…",
+    "en": "Reading device and firmware information…",
+    "pt": "Lendo informações do dispositivo e do firmware…"
+  },
+  {
+    "id": 3939,
+    "zh": "切换到升级模式后，请再次选择并连接升级设备。",
+    "en": "After switching to upgrade mode, select and connect the upgrade device again.",
+    "pt": "Depois de entrar no modo de atualização, selecione e conecte novamente o dispositivo de atualização."
+  },
+  {
+    "id": 3940,
+    "zh": "重新连接正常模式设备",
+    "en": "Reconnect the normal-mode device",
+    "pt": "Reconectar o dispositivo em modo normal"
+  },
+  {
+    "id": 3941,
+    "zh": "当前处于恢复模式，本次仅恢复主芯。恢复连接后会检查主芯与从芯版本；如未匹配，需在正常模式重新安装完整固件。",
+    "en": "The device is in recovery mode, so only the main MCU will be restored. After reconnecting, main and secondary MCU versions are checked. If they do not match, reinstall the full firmware in normal mode.",
+    "pt": "O dispositivo está em modo de recuperação, então apenas o MCU principal será restaurado. Após reconectar, as versões do MCU principal e secundário serão verificadas. Se não coincidirem, reinstale o firmware completo no modo normal."
+  },
+  {
+    "id": 3942,
+    "zh": "此升级设备对应多个型号，请选择实际键盘型号，再获取对应固件。",
+    "en": "This upgrade device maps to multiple models. Select the actual keyboard model, then fetch the matching firmware.",
+    "pt": "Este dispositivo de atualização corresponde a vários modelos. Selecione o modelo real do teclado e, em seguida, obtenha o firmware correspondente."
+  },
+  {
+    "id": 3943,
+    "zh": "重新检测升级设备",
+    "en": "Scan for upgrade device again",
+    "pt": "Procurar novamente o dispositivo de atualização"
+  },
+  {
+    "id": 3944,
+    "zh": "重新检测设备",
+    "en": "Scan for device again",
+    "pt": "Procurar o dispositivo novamente"
+  },
+  {
+    "id": 3945,
+    "zh": "重新获取固件列表",
+    "en": "Refresh firmware list",
+    "pt": "Atualizar lista de firmwares"
+  },
+  {
+    "id": 3946,
+    "zh": "重新识别设备",
+    "en": "Identify device again",
+    "pt": "Identificar o dispositivo novamente"
+  },
+  {
+    "id": 3947,
+    "zh": "选择设备",
+    "en": "Select device",
+    "pt": "Selecionar dispositivo"
+  },
+  {
+    "id": 3948,
+    "zh": "选择文件",
+    "en": "Choose file",
+    "pt": "Escolher arquivo"
+  },
+  {
+    "id": 3949,
+    "zh": "在弹窗中选择设备",
+    "en": "Choose the device in the picker",
+    "pt": "Escolher o dispositivo na janela"
+  },
+  {
+    "id": 3950,
+    "zh": "选中升级设备",
+    "en": "Select the upgrade device",
+    "pt": "Selecionar o dispositivo de atualização"
+  },
+  {
+    "id": 3951,
+    "zh": "设备选择已取消，点击下方按钮可重新打开窗口。",
+    "en": "Device selection was cancelled. Use the button below to reopen the picker.",
+    "pt": "A seleção do dispositivo foi cancelada. Use o botão abaixo para reabrir a janela."
+  },
+  {
+    "id": 3952,
+    "zh": "从芯完成后将继续升级主芯。",
+    "en": "After the secondary MCU finishes, the main MCU upgrade continues.",
+    "pt": "Após o MCU secundário, a atualização do MCU principal continua."
+  },
+  {
+    "id": 3953,
+    "zh": "准备更新",
+    "en": "Prepare update",
+    "pt": "Preparar atualização"
+  },
+  {
+    "id": 3954,
+    "zh": "固件升级步骤",
+    "en": "Firmware upgrade steps",
+    "pt": "Etapas da atualização de firmware"
+  },
+  {
+    "id": 3955,
+    "zh": "正在切换设备模式，设备会短暂断开。",
+    "en": "Switching device mode. The device will disconnect briefly.",
+    "pt": "Alterando o modo do dispositivo. Ele será desconectado por um momento."
+  },
+  {
+    "id": 3956,
+    "zh": "目标版本 {version}",
+    "en": "Target version {version}",
+    "pt": "Versão de destino {version}"
+  },
+  {
+    "id": 3957,
+    "zh": "还差一步，连接升级设备",
+    "en": "One more step: connect the upgrade device",
+    "pt": "Falta um passo: conectar o dispositivo de atualização"
+  },
+  {
+    "id": 3958,
+    "zh": "升级设备已连接",
+    "en": "Upgrade device connected",
+    "pt": "Dispositivo de atualização conectado"
+  },
+  {
+    "id": 3959,
+    "zh": "正在自动连接升级设备",
+    "en": "Connecting the upgrade device automatically",
+    "pt": "Conectando automaticamente o dispositivo de atualização"
+  },
+  {
+    "id": 3960,
+    "zh": "正在准备更新文件",
+    "en": "Preparing the update file",
+    "pt": "Preparando o arquivo de atualização"
+  },
+  {
+    "id": 3961,
+    "zh": "更新已中断",
+    "en": "Update interrupted",
+    "pt": "Atualização interrompida"
+  },
+  {
+    "id": 3962,
+    "zh": "暂未发现升级设备",
+    "en": "Upgrade device not found",
+    "pt": "Dispositivo de atualização não encontrado"
+  },
+  {
+    "id": 3963,
+    "zh": "选择要安装的固件",
+    "en": "Choose firmware to install",
+    "pt": "Escolha o firmware a instalar"
+  },
+  {
+    "id": 3964,
+    "zh": "正在重新连接设备",
+    "en": "Reconnecting the device",
+    "pt": "Reconectando o dispositivo"
+  },
+  {
+    "id": 3965,
+    "zh": "正在更新从芯固件",
+    "en": "Updating secondary MCU firmware",
+    "pt": "Atualizando o firmware do MCU secundário"
+  },
+  {
+    "id": 3966,
+    "zh": "升级成功，可以继续使用了",
+    "en": "Upgrade successful. You can continue using the device.",
+    "pt": "Atualização concluída. Você pode continuar usando o dispositivo."
+  },
+  {
+    "id": 3967,
+    "zh": "正在进入升级模式",
+    "en": "Entering upgrade mode",
+    "pt": "Entrando no modo de atualização"
+  },
+  {
+    "id": 3968,
+    "zh": "固件已写入，等待确认",
+    "en": "Firmware written, waiting for confirmation",
+    "pt": "Firmware gravado, aguardando confirmação"
+  },
+  {
+    "id": 3969,
+    "zh": "正在更新设备",
+    "en": "Updating the device",
+    "pt": "Atualizando o dispositivo"
+  },
+  {
+    "id": 3970,
+    "zh": "更新完成，可以继续使用设备。",
+    "en": "Update complete. You can use the device again.",
+    "pt": "Atualização concluída. Você já pode usar o dispositivo."
+  },
+  {
+    "id": 3971,
+    "zh": "更新从芯固件",
+    "en": "Update secondary MCU",
+    "pt": "Atualizar MCU secundário"
+  },
+  {
+    "id": 3972,
+    "zh": "升级设备名称示例",
+    "en": "Example upgrade device name",
+    "pt": "Exemplo de nome do dispositivo de atualização"
+  },
+  {
+    "id": 3973,
+    "zh": "升级模式",
+    "en": "Upgrade mode",
+    "pt": "Modo de atualização"
+  },
+  {
+    "id": 3974,
+    "zh": "当前升级对象：接收器",
+    "en": "Upgrade target: receiver",
+    "pt": "Alvo atual da atualização: receptor"
+  },
+  {
+    "id": 3975,
+    "zh": "使用此文件更新",
+    "en": "Update with this file",
+    "pt": "Atualizar com este arquivo"
+  },
+  {
+    "id": 3976,
+    "zh": "固件已写入，尚未读取到设备版本。请连接正常模式的设备，再次读取版本。",
+    "en": "Firmware has been written, but the device version has not been read yet. Connect the device in normal mode and read the version again.",
+    "pt": "O firmware foi gravado, mas a versão do dispositivo ainda não foi lida. Conecte o dispositivo no modo normal e leia a versão novamente."
+  },
+  {
+    "id": 3977,
+    "zh": "设备版本已读回",
+    "en": "Device version read back",
+    "pt": "Versão do dispositivo lida"
+  },
+  {
+    "id": 3978,
+    "zh": "固件已写入，等待设备重启并读回版本。",
+    "en": "Firmware has been written. Waiting for the device to restart and report its version.",
+    "pt": "O firmware foi gravado. Aguardando o dispositivo reiniciar e informar a versão."
+  },
+  {
+    "id": 3979,
+    "zh": "等待选择设备",
+    "en": "Waiting for device selection",
+    "pt": "Aguardando a seleção do dispositivo"
+  },
+  {
+    "id": 3980,
+    "zh": "在设备窗口中选择正常模式的设备，而不是升级设备。",
+    "en": "In the device picker, choose the normal-mode device, not the upgrade device.",
+    "pt": "Na janela de dispositivos, escolha o dispositivo em modo normal, não o dispositivo de atualização."
+  },
+  {
+    "id": 3981,
+    "zh": "设备已切换模式。打开浏览器设备窗口，选择对应的升级设备，再点击连接。",
+    "en": "The device has switched modes. Open the browser device picker, select the matching upgrade device, then click Connect.",
+    "pt": "O dispositivo mudou de modo. Abra a janela de dispositivos do navegador, selecione o dispositivo de atualização correspondente e clique em Conectar."
+  },
+  {
+    "id": 3982,
+    "zh": "写入固件",
+    "en": "Write firmware",
+    "pt": "Gravar firmware"
+  },
+  {
+    "id": 3983,
+    "zh": "写入主芯固件",
+    "en": "Write main MCU firmware",
+    "pt": "Gravar firmware do MCU principal"
+  },
+  {
+    "id": 3984,
+    "zh": "固件写入进度",
+    "en": "Firmware write progress",
+    "pt": "Progresso da gravação do firmware"
+  },
+  {
+    "id": 3985,
+    "zh": "正在写入固件，请保持连接。",
+    "en": "Writing firmware. Keep the device connected.",
+    "pt": "Gravando o firmware. Mantenha a conexão."
+  },
+  {
+    "id": 3986,
+    "zh": "正在写入 · {progress}%",
+    "en": "Writing · {progress}%",
+    "pt": "Gravando · {progress}%"
+  },
+  {
+    "id": 3987,
+    "zh": "正在更新从芯固件，完成后将进入主芯升级模式。",
+    "en": "Updating the secondary MCU firmware. The device will then enter main-MCU upgrade mode.",
+    "pt": "Atualizando o firmware do MCU secundário. Em seguida, o dispositivo entra no modo de atualização do MCU principal."
+  },
+  {
+    "id": 3988,
+    "zh": "升级固件",
+    "en": "Upgrade firmware",
+    "pt": "Atualizar firmware"
+  },
+  {
+    "id": 3989,
+    "zh": "正在升级...",
+    "en": "Upgrading...",
+    "pt": "Atualizando..."
+  },
+  {
+    "id": 3990,
+    "zh": "上传",
+    "en": "Upload",
+    "pt": "Upload"
+  },
+  {
+    "id": 3991,
+    "zh": "使用此版本",
+    "en": "Use this version",
+    "pt": "Use esta versão"
+  },
+  {
+    "id": 3992,
+    "zh": "我就要用网页版更新",
+    "en": "I want to use web version",
+    "pt": "Quero usar a versão web"
+  },
+  {
+    "id": 3993,
+    "zh": "用户取消授权",
+    "en": "User canceled authorization",
+    "pt": "Usuário cancelou autorização"
+  },
+  {
+    "id": 3994,
+    "zh": "ATK 68键",
+    "en": "ATK 68 keys",
+    "pt": "Teclas ATK 68"
+  },
+  {
+    "id": 3995,
+    "zh": "layouts.boxStyle字段必须是对象",
+    "en": "layouts.boxStyle field must be an object",
+    "pt": "O campo layouts.boxStyle deve ser um objeto"
+  },
+  {
+    "id": 3996,
+    "zh": "键盘布局数据必须是对象",
+    "en": "Keyboard layout data must be an object",
+    "pt": "Os dados de layout do teclado devem ser um objeto"
+  },
+  {
+    "id": 3997,
+    "zh": "导出键盘布局失败",
+    "en": "Export keyboard layout failed",
+    "pt": "Falha ao exportar layout"
+  },
+  {
+    "id": 3998,
+    "zh": "HEX 80键",
+    "en": "HEX 80 keys",
+    "pt": "Teclas HEX 80"
+  },
+  {
+    "id": 3999,
+    "zh": "导入JSON数据失败",
+    "en": "Import JSON data failed",
+    "pt": "Falha ao importar dados JSON"
+  },
+  {
+    "id": 4000,
+    "zh": "KB 100键",
+    "en": "KB 100 Keys",
+    "pt": "KB 100 teclas"
+  },
+  {
+    "id": 4001,
+    "zh": "KB 108键",
+    "en": "KB 108 Keys",
+    "pt": "KB 108 teclas"
+  },
+  {
+    "id": 4002,
+    "zh": "KB 60键",
+    "en": "KB 60 Keys",
+    "pt": "KB 60 teclas"
+  },
+  {
+    "id": 4003,
+    "zh": "KB 63键",
+    "en": "KB 63 Keys",
+    "pt": "KB 63 teclas"
+  },
+  {
+    "id": 4004,
+    "zh": "KB 68键",
+    "en": "KB 68 Keys",
+    "pt": "KB 68 teclas"
+  },
+  {
+    "id": 4005,
+    "zh": "KB 75键",
+    "en": "KB 75 Keys",
+    "pt": "KB 75 teclas"
+  },
+  {
+    "id": 4006,
+    "zh": "KB 87键",
+    "en": "KB 87 Keys",
+    "pt": "KB 87 teclas"
+  },
+  {
+    "id": 4007,
+    "zh": "layouts.keymap必须是数组",
+    "en": "layouts.keymap must be an array",
+    "pt": "layouts.keymap deve ser um array"
+  },
+  {
+    "id": 4008,
+    "zh": "layouts字段必须是对象",
+    "en": "The layouts field must be an object",
+    "pt": "O campo layouts deve ser um objeto"
+  },
+  {
+    "id": 4009,
+    "zh": "未找到名为 \"{keymapName}\" 的键盘布局",
+    "en": "Keyboard layout named \"{keymapName}\" not found",
+    "pt": "Layout de teclado chamado \"{keymapName}\" não encontrado"
+  },
+  {
+    "id": 4010,
+    "zh": "matrix.rows和matrix.cols必须是数字",
+    "en": "matrix.rows and matrix.cols must be numbers",
+    "pt": "matrix.rows e matrix.cols devem ser números"
+  },
+  {
+    "id": 4011,
+    "zh": "matrix字段必须是对象",
+    "en": "The matrix field must be an object",
+    "pt": "O campo matrix deve ser um objeto"
+  },
+  {
+    "id": 4012,
+    "zh": "MiHaYo 108键",
+    "en": "MiHaYo 108 Keys",
+    "pt": "MiHaYo 108 teclas"
+  },
+  {
+    "id": 4013,
+    "zh": "键盘布局名称必须是字符串",
+    "en": "The keyboard layout name must be a string",
+    "pt": "O nome do layout de teclado deve ser uma string"
+  },
+  {
+    "id": 4014,
+    "zh": "重置数据失败",
+    "en": "Failed to reset data",
+    "pt": "Falha ao redefinir dados"
+  },
+  {
+    "id": 4015,
+    "zh": "保存键盘布局失败",
+    "en": "Failed to save keyboard layout",
+    "pt": "Falha ao salvar o layout de teclado"
+  },
+  {
+    "id": 4016,
+    "zh": "键盘布局类型必须是数字",
+    "en": "The keyboard layout type must be a number",
+    "pt": "O tipo de layout de teclado deve ser um número"
+  },
+  {
+    "id": 4017,
+    "zh": "VXE 75键",
+    "en": "VXE 75 Keys",
+    "pt": "VXE 75 teclas"
+  },
+  {
+    "id": 4018,
+    "zh": "VXE 75键 V2",
+    "en": "VXE 75 Keys V2",
+    "pt": "VXE 75 teclas V2"
+  },
+  {
+    "id": 4019,
+    "zh": "请输入Code",
+    "en": "Please enter Code",
+    "pt": "Por favor, insira o Code"
+  },
+  {
+    "id": 4020,
+    "zh": "输入不符合要求",
+    "en": "Input does not meet requirements",
+    "pt": "Entrada não válida"
+  },
+  {
+    "id": 4021,
+    "zh": "最多输入{maxLength}个字符",
+    "en": "Max {maxLength} characters",
+    "pt": "Máximo de {maxLength} caracteres"
+  },
+  {
+    "id": 4022,
+    "zh": "至少输入{minLength}个字符",
+    "en": "Min {minLength} characters",
+    "pt": "Mínimo de {minLength} caracteres"
+  },
+  {
+    "id": 4023,
+    "zh": "不能为空",
+    "en": "Cannot be empty",
+    "pt": "Não pode estar vazio"
+  },
+  {
+    "id": 4024,
+    "zh": "应用到板载",
+    "en": "Apply to Onboard",
+    "pt": "Aplicar ao Onboard"
+  },
+  {
+    "id": 4025,
+    "zh": "当前操作的配置下标",
+    "en": "Current Operation Config Index",
+    "pt": "Índice da Configuração da Operação Atual"
+  },
+  {
+    "id": 4026,
+    "zh": "生成分享码",
+    "en": "Generate Share Code",
+    "pt": "Gerar Código de Compartilhamento"
+  },
+  {
+    "id": 4027,
+    "zh": "导入分享码",
+    "en": "Import Share Code",
+    "pt": "Importar Código de Compartilhamento"
+  },
+  {
+    "id": 4028,
+    "zh": "导入分享码loading",
+    "en": "Import Share Code Loading",
+    "pt": "Carregando código de compartilhamento"
+  },
+  {
+    "id": 4029,
+    "zh": "导入分享码状态",
+    "en": "Import Share Code Status",
+    "pt": "Status do código de compartilhamento"
+  },
+  {
+    "id": 4030,
+    "zh": "是否是云配置批量操作",
+    "en": "Is Cloud Batch Operation",
+    "pt": "É operação em lote de configurações em nuvem"
+  },
+  {
+    "id": 4031,
+    "zh": "是否是本地批量操作",
+    "en": "Is Local Batch Operation",
+    "pt": "É operação em lote de configurações locais"
+  },
+  {
+    "id": 4032,
+    "zh": "同步配置",
+    "en": "Sync Config",
+    "pt": "Sincronizar configuração"
+  },
+  {
+    "id": 4033,
+    "zh": "切换配置弹窗",
+    "en": "Toggle Config Dialog",
+    "pt": "Alternar diálogo de configuração"
+  },
+  {
+    "id": 4034,
+    "zh": "上传失败: {error}",
+    "en": "Upload Failed: {error}",
+    "pt": "Falha no upload: {error}"
+  },
+  {
+    "id": 4035,
+    "zh": "从鼠标API读取皮肤失败:",
+    "en": "Failed to load skin from mouse API:",
+    "pt": "Falha ao carregar skin da API do mouse:"
+  },
+  {
+    "id": 4036,
+    "zh": "读取设备皮肤失败:",
+    "en": "Failed to load device skin:",
+    "pt": "Falha ao carregar skin do dispositivo:"
+  },
+  {
+    "id": 4037,
+    "zh": "读取自定义皮肤配置失败:",
+    "en": "Failed to load custom skin config:",
+    "pt": "Falha ao carregar configuração de skin personalizada:"
+  },
+  {
+    "id": 4038,
+    "zh": "检查 window 上是否有 electron 注入的变量",
+    "en": "Check for Electron Injection Variables in Window",
+    "pt": "Verificar variável de injeção do Electron na janela"
+  },
+  {
+    "id": 4039,
+    "zh": "随波逐流",
+    "en": "Flow Along",
+    "pt": "Seguir o Corrente"
+  },
+  {
+    "id": 4040,
+    "zh": "暗流涌动",
+    "en": "Hidden Currents",
+    "pt": "Correntes Ocultas"
+  },
+  {
+    "id": 4041,
+    "zh": "百花争艳",
+    "en": "Flower Competition",
+    "pt": "Concurso de Flores"
+  },
+  {
+    "id": 4042,
+    "zh": "大鹏展翅",
+    "en": "Roc Spreads Wings",
+    "pt": "Roc Abrindo Asas"
+  },
+  {
+    "id": 4043,
+    "zh": "众志成城",
+    "en": "Unity Strength",
+    "pt": "Força da Unidade"
+  },
+  {
+    "id": 4044,
+    "zh": "速度激情",
+    "en": "Speed Passion",
+    "pt": "Paixão pela Velocidade"
+  },
+  {
+    "id": 4045,
+    "zh": "彩云纷飞",
+    "en": "Colorful Clouds",
+    "pt": "Nuvens Coloridas"
+  },
+  {
+    "id": 4046,
+    "zh": "全灭",
+    "en": "Full Dark",
+    "pt": "Totalmente Escuro"
+  },
+  {
+    "id": 4047,
+    "zh": "光谱循环",
+    "en": "Spectral Cycle",
+    "pt": "Ciclo Espectral"
+  },
+  {
+    "id": 4048,
+    "zh": "左往右冲浪",
+    "en": "Left to Right Surf",
+    "pt": "Surfe da Esquerda à Direita"
+  },
+  {
+    "id": 4049,
+    "zh": "蛇形跑灯",
+    "en": "Snake Running Lights",
+    "pt": "Luzes Serpentinas"
+  },
+  {
+    "id": 4050,
+    "zh": "磁力辐射",
+    "en": "Magnetic Radiation",
+    "pt": "Radiação Magnética"
+  },
+  {
+    "id": 4051,
+    "zh": "旋转跑灯",
+    "en": "Rotating Running Lights",
+    "pt": "Luzes Rotativas"
+  },
+  {
+    "id": 4052,
+    "zh": "往中冲浪",
+    "en": "Center-Surfing",
+    "pt": "Surf para o Centro"
+  },
+  {
+    "id": 4053,
+    "zh": "七彩喷泉",
+    "en": "Rainbow Fountain",
+    "pt": "Fontainha Arco-íris"
+  },
+  {
+    "id": 4054,
+    "zh": "激光",
+    "en": "Laser",
+    "pt": "Laser"
+  },
+  {
+    "id": 4055,
+    "zh": "峰回路转",
+    "en": "Peak and Turn",
+    "pt": "Pico e Curva"
+  },
+  {
+    "id": 4056,
+    "zh": "光之审判",
+    "en": "Judgment of Light",
+    "pt": "Juízo da Luz"
+  },
+  {
+    "id": 4057,
+    "zh": "常亮",
+    "en": "Always On",
+    "pt": "Luz Constante"
+  },
+  {
+    "id": 4058,
+    "zh": "踏雪无痕",
+    "en": "Snow Trails",
+    "pt": "Pistas de Neve"
+  },
+  {
+    "id": 4059,
+    "zh": "泛起涟漪",
+    "en": "Rising Ripples",
+    "pt": "Ondulações Ascendentes"
+  },
+  {
+    "id": 4060,
+    "zh": "验证固件",
+    "en": "Verify Firmware",
+    "pt": "Verificar Firmware"
+  },
+  {
+    "id": 4061,
+    "zh": "版本停止运营通知",
+    "en": "Version Cease Notification",
+    "pt": "Notificação de Encerramento"
+  },
+  {
+    "id": 4062,
+    "zh": "固件版本",
+    "en": "Firmware Version",
+    "pt": "Versão Firmware"
+  },
+  {
+    "id": 4063,
+    "zh": "新版本更新",
+    "en": "New Version Update",
+    "pt": "Atualização de Versão"
+  },
+  {
+    "id": 4064,
+    "zh": "版本过低",
+    "en": "Version too Low",
+    "pt": "Versão Muito Baixa"
+  },
+  {
+    "id": 4065,
+    "zh": "新版本",
+    "en": "New Version",
+    "pt": "Nova versão"
+  },
+  {
+    "id": 4066,
+    "zh": "检测到新版本，建议立即更新以获得更好的体验。",
+    "en": "A new version is available. Updating now is recommended.",
+    "pt": "Uma nova versão está disponível. Recomendamos atualizar agora."
+  },
+  {
+    "id": 4067,
+    "zh": "接收器固件版本",
+    "en": "Receiver Firmware Version",
+    "pt": "Versão do firmware do receptor"
+  },
+  {
+    "id": 4068,
+    "zh": "点击更新",
+    "en": "Click to Update",
+    "pt": "Clique para atualizar"
+  },
+  {
+    "id": 4069,
+    "zh": "当前版本过低，请升级固件",
+    "en": "Current version is too old, please upgrade firmware",
+    "pt": "A versão atual é muito antiga, por favor, atualize o firmware"
+  },
+  {
+    "id": 4070,
+    "zh": "立即升级",
+    "en": "Update Now",
+    "pt": "Atualizar agora"
+  },
+  {
+    "id": 4071,
+    "zh": "更新提示",
+    "en": "Update Notice",
+    "pt": "Aviso de atualização"
+  },
+  {
+    "id": 4072,
+    "zh": "动态流光",
+    "en": "Dynamic Streaming Light",
+    "pt": "Luz fluida dinâmica"
+  },
+  {
+    "id": 4073,
+    "zh": "呼吸{n}",
+    "en": "Breathing{n}",
+    "pt": "Respiração{n}"
+  },
+  {
+    "id": 4074,
+    "zh": "圣诞节",
+    "en": "Christmas",
+    "pt": "Natal"
+  },
+  {
+    "id": 4075,
+    "zh": "骑士{suffix}",
+    "en": "Knight{suffix}",
+    "pt": "Cavaleiro{suffix}"
+  },
+  {
+    "id": 4076,
+    "zh": "彩虹心情{suffix}",
+    "en": "Rainbow Mood{suffix}",
+    "pt": "Humor arco-íris{suffix}"
+  },
+  {
+    "id": 4077,
+    "zh": "彩虹漩涡{suffix}",
+    "en": "Rainbow Swirl{suffix}",
+    "pt": "Redemoinho arco-íris{suffix}"
+  },
+  {
+    "id": 4078,
+    "zh": "测试模式",
+    "en": "Test Mode",
+    "pt": "Modo de teste"
+  },
+  {
+    "id": 4079,
+    "zh": "呼吸1",
+    "en": "Breathing 1",
+    "pt": "Respiração 1"
+  },
+  {
+    "id": 4080,
+    "zh": "流光{suffix}",
+    "en": "Snake Streaming Light{suffix}",
+    "pt": "Luz fluida Snake{suffix}"
+  },
+  {
+    "id": 4081,
+    "zh": "静态渐变{suffix}",
+    "en": "Static Gradient{suffix}",
+    "pt": "Gradiente Estático{suffix}"
+  },
+  {
+    "id": 4082,
+    "zh": "闪烁{suffix}",
+    "en": "Twinkle{suffix}",
+    "pt": "Piscar{suffix}"
+  },
+  {
+    "id": 4083,
+    "zh": "灯效 {n}",
+    "en": "Light Effect {n}",
+    "pt": "Efeito de Luz {n}"
+  },
+  {
+    "id": 4084,
+    "zh": "查看详情",
+    "en": "View Details",
+    "pt": "Ver Detalhes"
+  },
+  {
+    "id": 4085,
+    "zh": "查看固件",
+    "en": "View Firmware",
+    "pt": "Ver Firmware"
+  },
+  {
+    "id": 4086,
+    "zh": "查看历史版本",
+    "en": "View Historical Versions",
+    "pt": "Ver Versões Históricas"
+  },
+  {
+    "id": 4087,
+    "zh": "查看更新内容",
+    "en": "View Updated Content",
+    "pt": "Ver Conteúdo Atualizado"
+  },
+  {
+    "id": 4088,
+    "zh": "等待设备应答...",
+    "en": "Waiting for Device Response...",
+    "pt": "Aguardando Resposta do Dispositivo..."
+  },
+  {
+    "id": 4089,
+    "zh": "等待 Boot 设备启动... ({elapsed}秒)",
+    "en": "Waiting for Boot Device... ({elapsed}s)",
+    "pt": "Aguardando Inicialização do Boot... ({elapsed}s)"
+  },
+  {
+    "id": 4090,
+    "zh": "等待设备重启...",
+    "en": "Waiting for Device Restart...",
+    "pt": "Aguardando Reinício do Dispositivo..."
+  },
+  {
+    "id": 4091,
+    "zh": "使用微信扫码，关注公众号立即登录",
+    "en": "Scan with WeChat, follow official account to login",
+    "pt": "Escaneie com WeChat, siga a conta oficial para login"
+  },
+  {
+    "id": 4092,
+    "zh": "ATK HUB官网",
+    "en": "ATK HUB Official Website",
+    "pt": "Site Oficial do ATK HUB"
+  },
+  {
+    "id": 4093,
+    "zh": "滚轮向下滚动",
+    "en": "Wheel Down",
+    "pt": "Roda para Baixo"
+  },
+  {
+    "id": 4094,
+    "zh": "滚轮向左滚动",
+    "en": "Wheel Left",
+    "pt": "Roda para Esquerda"
+  },
+  {
+    "id": 4095,
+    "zh": "滚轮向右滚动",
+    "en": "Wheel Right",
+    "pt": "Roda para Direita"
+  },
+  {
+    "id": 4096,
+    "zh": "滚轮向上滚动",
+    "en": "Wheel Up",
+    "pt": "Roda para Cima"
+  },
+  {
+    "id": 4097,
+    "zh": "当两个按键都被激活时，都不会被触发",
+    "en": "When both buttons are activated, neither will trigger",
+    "pt": "Quando ambos os botões estão ativados, nenhum é acionado"
+  },
+  {
+    "id": 4098,
+    "zh": "有线",
+    "en": "Wired",
+    "pt": "Com Fio"
+  },
+  {
+    "id": 4099,
+    "zh": "总数",
+    "en": "All time",
+    "pt": "Total"
+  },
+  {
+    "id": 4100,
+    "zh": "累计功德",
+    "en": "Total merit",
+    "pt": "Mérito total"
+  },
+  {
+    "id": 4101,
+    "zh": "音频启动失败，请关闭再开启音效重试。",
+    "en": "Audio failed to start. Turn sound off and on to retry.",
+    "pt": "Falha ao iniciar o áudio. Desative e reative o som."
+  },
+  {
+    "id": 4102,
+    "zh": "福气",
+    "en": "Blessings",
+    "pt": "Bênçãos"
+  },
+  {
+    "id": 4103,
+    "zh": "计数暂时无法保存，请检查浏览器存储设置。",
+    "en": "Could not save counts. Check browser storage settings.",
+    "pt": "Não foi possível salvar a contagem. Verifique o armazenamento do navegador."
+  },
+  {
+    "id": 4104,
+    "zh": "平静",
+    "en": "Calm",
+    "pt": "Calma"
+  },
+  {
+    "id": 4105,
+    "zh": "选择音效",
+    "en": "Choose sound",
+    "pt": "Escolher som"
+  },
+  {
+    "id": 4106,
+    "zh": "连接失败，请重新打开桌宠。",
+    "en": "Connection failed. Please reopen the desktop pet.",
+    "pt": "Falha na conexão. Reabra o peixe da área de trabalho."
+  },
+  {
+    "id": 4107,
+    "zh": "每日",
+    "en": "Daily",
+    "pt": "Diário"
+  },
+  {
+    "id": 4108,
+    "zh": "今日功德",
+    "en": "Merit today",
+    "pt": "Mérito de hoje"
+  },
+  {
+    "id": 4109,
+    "zh": "无法读取此音频，请换一个文件。",
+    "en": "Cannot decode this audio. Choose another file.",
+    "pt": "Não foi possível ler o áudio. Escolha outro arquivo."
+  },
+  {
+    "id": 4110,
+    "zh": "默认木鱼声",
+    "en": "Default wooden fish sound",
+    "pt": "Som padrão do peixe de madeira"
+  },
+  {
+    "id": 4111,
+    "zh": "请选择 3 秒以内的短音效。",
+    "en": "Choose a sound no longer than 3 seconds.",
+    "pt": "Escolha um som de até 3 segundos."
+  },
+  {
+    "id": 4112,
+    "zh": "元气",
+    "en": "Energy",
+    "pt": "Energia"
+  },
+  {
+    "id": 4113,
+    "zh": "点击敲击 · 按住拖动 · 右键设置",
+    "en": "Click to tap · Hold to drag · Right-click for settings",
+    "pt": "Clique para tocar · Segure para arrastar · Botão direito para configurar"
+  },
+  {
+    "id": 4114,
+    "zh": "木鱼已隐藏，未记录",
+    "en": "Hidden — counting stopped",
+    "pt": "Oculto — contagem parada"
+  },
+  {
+    "id": 4115,
+    "zh": "隐藏木鱼",
+    "en": "Hide wooden fish",
+    "pt": "Ocultar peixe"
+  },
+  {
+    "id": 4116,
+    "zh": "隐藏木鱼（停止计数）",
+    "en": "Hide wooden fish (stop counting)",
+    "pt": "Ocultar peixe (parar contagem)"
+  },
+  {
+    "id": 4117,
+    "zh": "灵感",
+    "en": "Inspiration",
+    "pt": "Inspiração"
+  },
+  {
+    "id": 4118,
+    "zh": "请选择不超过 2 MB 的 MP3、WAV 或 OGG 音频。",
+    "en": "Choose an MP3, WAV or OGG file up to 2 MB.",
+    "pt": "Escolha um arquivo MP3, WAV ou OGG de até 2 MB."
+  },
+  {
+    "id": 4119,
+    "zh": "快乐",
+    "en": "Joy",
+    "pt": "Alegria"
+  },
+  {
+    "id": 4120,
+    "zh": "键盘计数暂不可用，可点击木鱼敲击。",
+    "en": "Keyboard counting unavailable. Click the fish to tap.",
+    "pt": "Contagem pelo teclado indisponível. Clique no peixe para tocar."
+  },
+  {
+    "id": 4121,
+    "zh": "本地体验记录无法读取，已开始新的记录。",
+    "en": "Could not load local preview counts. Started a new record.",
+    "pt": "Não foi possível carregar os registros locais. Uma nova contagem foi iniciada."
+  },
+  {
+    "id": 4122,
+    "zh": "好运",
+    "en": "Luck",
+    "pt": "Sorte"
+  },
+  {
+    "id": 4123,
+    "zh": "功德",
+    "en": "Merit",
+    "pt": "Mérito"
+  },
+  {
+    "id": 4124,
+    "zh": "每月",
+    "en": "Monthly",
+    "pt": "Mensal"
+  },
+  {
+    "id": 4125,
+    "zh": "本月功德",
+    "en": "Merit this month",
+    "pt": "Mérito do mês"
+  },
+  {
+    "id": 4126,
+    "zh": "操作失败，请稍后重试。",
+    "en": "Action failed. Please try again.",
+    "pt": "A operação falhou. Tente novamente."
+  },
+  {
+    "id": 4127,
+    "zh": "暂停计数",
+    "en": "Pause counting",
+    "pt": "Pausar contagem"
+  },
+  {
+    "id": 4128,
+    "zh": "暂停体验",
+    "en": "Pause preview",
+    "pt": "Pausar demonstração"
+  },
+  {
+    "id": 4129,
+    "zh": "已暂停",
+    "en": "Paused",
+    "pt": "Pausado"
+  },
+  {
+    "id": 4130,
+    "zh": "点击切换统计 · 右键更多选项",
+    "en": "Click to switch period · Right-click for more options",
+    "pt": "Clique para mudar o período · Botão direito para mais opções"
+  },
+  {
+    "id": 4131,
+    "zh": "统计维度",
+    "en": "Statistics period",
+    "pt": "Período das estatísticas"
+  },
+  {
+    "id": 4132,
+    "zh": "音频启动失败，请在右键菜单重新开启声音。",
+    "en": "Audio failed to start. Re-enable sound in the right-click menu.",
+    "pt": "Falha ao iniciar o áudio. Reative o som no menu do botão direito."
+  },
+  {
+    "id": 4133,
+    "zh": "试听",
+    "en": "Preview",
+    "pt": "Ouvir"
+  },
+  {
+    "id": 4134,
+    "zh": "当前为页面体验，桌宠请使用 Windows 桌面版",
+    "en": "Page preview only. Use the Windows app for the desktop pet",
+    "pt": "Demonstração na página. Use o aplicativo Windows para exibir na área de trabalho"
+  },
+  {
+    "id": 4135,
+    "zh": "音效试听失败，请重新选择音频。",
+    "en": "Preview failed. Please select the audio again.",
+    "pt": "Falha na prévia. Selecione o áudio novamente."
+  },
+  {
+    "id": 4136,
+    "zh": "音频读取失败，请重试。",
+    "en": "Could not read audio. Please try again.",
+    "pt": "Falha ao ler o áudio. Tente novamente."
+  },
+  {
+    "id": 4137,
+    "zh": "正在记录",
+    "en": "Recording",
+    "pt": "Registrando"
+  },
+  {
+    "id": 4138,
+    "zh": "继续计数",
+    "en": "Resume counting",
+    "pt": "Retomar contagem"
+  },
+  {
+    "id": 4139,
+    "zh": "音效保存失败，请重试。",
+    "en": "Could not save sound. Please try again.",
+    "pt": "Falha ao salvar o som. Tente novamente."
+  },
+  {
+    "id": 4140,
+    "zh": "累计",
+    "en": "Total",
+    "pt": "Total"
+  },
+  {
+    "id": 4141,
+    "zh": "今日",
+    "en": "Today",
+    "pt": "Hoje"
+  },
+  {
+    "id": 4142,
+    "zh": "本月",
+    "en": "Month",
+    "pt": "Mês"
+  },
+  {
+    "id": 4143,
+    "zh": "本周",
+    "en": "Week",
+    "pt": "Sem."
+  },
+  {
+    "id": 4144,
+    "zh": "今年",
+    "en": "Year",
+    "pt": "Ano"
+  },
+  {
+    "id": 4145,
+    "zh": "显示桌面木鱼",
+    "en": "Show desktop pet",
+    "pt": "Mostrar na área de trabalho"
+  },
+  {
+    "id": 4146,
+    "zh": "皮肤",
+    "en": "Skin",
+    "pt": "Aparência"
+  },
+  {
+    "id": 4147,
+    "zh": "橙色",
+    "en": "Orange",
+    "pt": "Laranja"
+  },
+  {
+    "id": 4148,
+    "zh": "敲击声音",
+    "en": "Tap sound",
+    "pt": "Som da batida"
+  },
+  {
+    "id": 4149,
+    "zh": "MP3、WAV、OGG · 最长 3 秒，最大 2 MB",
+    "en": "MP3, WAV, OGG · Up to 3 seconds, 2 MB max",
+    "pt": "MP3, WAV, OGG · Máximo de 3 segundos e 2 MB"
+  },
+  {
+    "id": 4150,
+    "zh": "使用中",
+    "en": "In use",
+    "pt": "Em uso"
+  },
+  {
+    "id": 4151,
+    "zh": "本地音效",
+    "en": "Local sounds",
+    "pt": "Sons locais"
+  },
+  {
+    "id": 4152,
+    "zh": "暂无保存的音效，选择音频后会自动保存到本地。",
+    "en": "No saved sounds. Choose an audio file to save it locally.",
+    "pt": "Nenhum som salvo. Escolha um arquivo de áudio para salvá-lo localmente."
+  },
+  {
+    "id": 4153,
+    "zh": "本地音效列表读写失败，请重新打开页面后重试。",
+    "en": "Could not read or save the sound list. Reopen this page and try again.",
+    "pt": "Não foi possível ler ou salvar a lista de sons. Reabra esta página e tente novamente."
+  },
+  {
+    "id": 4154,
+    "zh": "最多保存 3 个音效，请先删除一个再添加。",
+    "en": "You can save up to 3 sounds. Delete one before adding another.",
+    "pt": "Você pode salvar até 3 sons. Exclua um antes de adicionar outro."
+  },
+  {
+    "id": 4155,
+    "zh": "开始体验",
+    "en": "Start preview",
+    "pt": "Iniciar demonstração"
+  },
+  {
+    "id": 4156,
+    "zh": "计数保存失败，请检查磁盘空间。",
+    "en": "Could not save counts. Check disk space.",
+    "pt": "Não foi possível salvar a contagem. Verifique o espaço em disco."
+  },
+  {
+    "id": 4157,
+    "zh": "切换统计维度",
+    "en": "Switch statistics period",
+    "pt": "Alterar período das estatísticas"
+  },
+  {
+    "id": 4158,
+    "zh": "敲一下木鱼",
+    "en": "Tap the wooden fish",
+    "pt": "Tocar o peixe de madeira"
+  },
+  {
+    "id": 4159,
+    "zh": "小木鱼",
+    "en": "Wooden Fish",
+    "pt": "Peixe de madeira"
+  },
+  {
+    "id": 4160,
+    "zh": "使用",
+    "en": "Use",
+    "pt": "Usar"
+  },
+  {
+    "id": 4161,
+    "zh": "仅在桌面木鱼显示时记录功德",
+    "en": "Merit is counted only while the desktop pet is visible",
+    "pt": "O mérito só é contado enquanto o peixe está visível na área de trabalho"
+  },
+  {
+    "id": 4162,
+    "zh": "财富",
+    "en": "Wealth",
+    "pt": "Riqueza"
+  },
+  {
+    "id": 4163,
+    "zh": "每周",
+    "en": "Weekly",
+    "pt": "Semanal"
+  },
+  {
+    "id": 4164,
+    "zh": "本周功德",
+    "en": "Merit this week",
+    "pt": "Mérito da semana"
+  },
+  {
+    "id": 4165,
+    "zh": "每年",
+    "en": "Yearly",
+    "pt": "Anual"
+  },
+  {
+    "id": 4166,
+    "zh": "今年功德",
+    "en": "Merit this year",
+    "pt": "Mérito do ano"
+  },
+  {
+    "id": 4167,
+    "zh": "写入进度",
+    "en": "Write Block Progress",
+    "pt": "Progresso da Gravação"
+  },
+  {
+    "id": 4168,
+    "zh": "写入固件",
+    "en": "Write Firmware",
+    "pt": "Gravar Firmware"
+  },
+  {
+    "id": 4169,
+    "zh": "写入Flash数据...",
+    "en": "Write Flash Data...",
+    "pt": "Gravar Dados Flash..."
+  },
+  {
+    "id": 4170,
+    "zh": "X/Y轴独立设置",
+    "en": "X/Y Axis Independent Settings",
+    "pt": "Configurações Independentes dos Eixos X/Y"
+  },
+  {
+    "id": 4171,
+    "zh": "您的设备固件版本过低，请升级至最新版本以确保驱动程序正常运行",
+    "en": "Your device firmware version is too low. Please upgrade to the latest version to ensure the driver works properly",
+    "pt": "A versão do firmware do seu dispositivo é muito baixa. Por favor, atualize para a última versão para garantir o funcionamento correto do driver"
+  },
+  {
+    "id": 4172,
+    "zh": "·~用于特殊的有复合多按键的情况",
+    "en": "·~Used for special situations with composite multiple buttons",
+    "pt": "·~Usado para situações especiais com botões múltiplos compostos"
+  }
+]

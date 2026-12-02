@@ -1,0 +1,2910 @@
+[
+  {
+    "id": 3132,
+    "zh": "侧键功能值无效",
+    "en": "Invalid side key function value",
+    "pt": "Valor da função do botão lateral inválido"
+  },
+  {
+    "id": 3133,
+    "zh": "目标按键包含当前布局不存在的矩阵位置",
+    "en": "Target keys contain a matrix position absent from the current layout",
+    "pt": "As teclas de destino contêm uma posição de matriz ausente no layout atual"
+  },
+  {
+    "id": 3134,
+    "zh": "阈值必须为 1～255 的整数",
+    "en": "The threshold must be an integer from 1 to 255",
+    "pt": "O limiar deve ser um inteiro de 1 a 255"
+  },
+  {
+    "id": 3135,
+    "zh": "保留原值",
+    "en": "Keep original",
+    "pt": "Manter valor original"
+  },
+  {
+    "id": 3136,
+    "zh": "键盘布局尚未加载，请稍后重新读取",
+    "en": "Keyboard layout not loaded. Read again later.",
+    "pt": "Layout do teclado não carregado. Leia novamente mais tarde."
+  },
+  {
+    "id": 3137,
+    "zh": "三档参数已应用到滑条模组",
+    "en": "All three levels applied to the slider module",
+    "pt": "Os três níveis foram aplicados ao módulo da barra"
+  },
+  {
+    "id": 3138,
+    "zh": "三档已确认，阈值有效后将自动应用。",
+    "en": "All three levels confirmed. Valid thresholds will apply automatically.",
+    "pt": "Os três níveis foram confirmados. Limiares válidos serão aplicados automaticamente."
+  },
+  {
+    "id": 3139,
+    "zh": "轻触一次并完整松开",
+    "en": "Touch lightly once, then release fully",
+    "pt": "Toque levemente uma vez e solte completamente"
+  },
+  {
+    "id": 3140,
+    "zh": "低敏",
+    "en": "Low",
+    "pt": "Baixa"
+  },
+  {
+    "id": 3141,
+    "zh": "设备读回与提交的滑条映射不一致，请重试",
+    "en": "Slider mapping readback differs from the submitted values. Please retry.",
+    "pt": "O mapeamento da barra relido difere dos valores enviados. Tente novamente."
+  },
+  {
+    "id": 3142,
+    "zh": "滑条模组响应超时",
+    "en": "Slider module response timed out",
+    "pt": "Tempo de resposta do módulo da barra esgotado"
+  },
+  {
+    "id": 3143,
+    "zh": "未选择联动按键",
+    "en": "No linked keys selected",
+    "pt": "Nenhuma tecla vinculada selecionada"
+  },
+  {
+    "id": 3144,
+    "zh": "用常规力度触摸一次并完整松开",
+    "en": "Touch once with normal pressure, then release fully",
+    "pt": "Toque uma vez com pressão normal e solte completamente"
+  },
+  {
+    "id": 3145,
+    "zh": "当前状态不允许该操作",
+    "en": "Operation not allowed in the current state",
+    "pt": "Operação não permitida no estado atual"
+  },
+  {
+    "id": 3146,
+    "zh": "原值",
+    "en": "Original",
+    "pt": "Valor original"
+  },
+  {
+    "id": 3147,
+    "zh": "峰值 {value}",
+    "en": "Peak {value}",
+    "pt": "Pico {value}"
+  },
+  {
+    "id": 3148,
+    "zh": "档位",
+    "en": "Profile",
+    "pt": "Nível"
+  },
+  {
+    "id": 3149,
+    "zh": "{profile}档阈值",
+    "en": "{profile} threshold",
+    "pt": "Limiar do nível {profile}"
+  },
+  {
+    "id": 3150,
+    "zh": "滑条键映射协议版本不匹配",
+    "en": "Slider mapping protocol version mismatch",
+    "pt": "Versão incompatível do protocolo de mapeamento da barra"
+  },
+  {
+    "id": 3151,
+    "zh": "重新读取",
+    "en": "Read again",
+    "pt": "Ler novamente"
+  },
+  {
+    "id": 3152,
+    "zh": "正在读取滑条改键…",
+    "en": "Reading slider mappings…",
+    "pt": "Lendo mapeamentos da barra…"
+  },
+  {
+    "id": 3153,
+    "zh": "正在读取侧键功能…",
+    "en": "Reading side key function…",
+    "pt": "Lendo função do botão lateral…"
+  },
+  {
+    "id": 3154,
+    "zh": "正在读取行程目标键…",
+    "en": "Reading travel target keys…",
+    "pt": "Lendo teclas vinculadas ao curso…"
+  },
+  {
+    "id": 3155,
+    "zh": "五个动作已保存并读回确认",
+    "en": "All five actions saved and verified by readback",
+    "pt": "As cinco ações foram salvas e verificadas por releitura"
+  },
+  {
+    "id": 3156,
+    "zh": "滑条改键",
+    "en": "Slider remapping",
+    "pt": "Remapeamento da barra"
+  },
+  {
+    "id": 3157,
+    "zh": "恢复 WASD",
+    "en": "Restore WASD",
+    "pt": "Restaurar WASD"
+  },
+  {
+    "id": 3158,
+    "zh": "选择功能",
+    "en": "Select a function",
+    "pt": "Selecionar função"
+  },
+  {
+    "id": 3159,
+    "zh": "已选 {count} 个按键",
+    "en": "Selected keys: {count}",
+    "pt": "Teclas selecionadas: {count}"
+  },
+  {
+    "id": 3160,
+    "zh": "配置切换",
+    "en": "Switch configuration",
+    "pt": "Alternar configuração"
+  },
+  {
+    "id": 3161,
+    "zh": "左侧功能区灯光效果切换",
+    "en": "Switch left function area lighting effect",
+    "pt": "Alternar efeito de iluminação da área funcional esquerda"
+  },
+  {
+    "id": 3162,
+    "zh": "侧键功能回读与提交值不一致",
+    "en": "Side key readback differs from the submitted value",
+    "pt": "A função do botão lateral relida difere do valor enviado"
+  },
+  {
+    "id": 3163,
+    "zh": "键盘按键灯光 RGB 切换",
+    "en": "Switch keyboard RGB lighting",
+    "pt": "Alternar iluminação RGB do teclado"
+  },
+  {
+    "id": 3164,
+    "zh": "侧键功能已保存到键盘",
+    "en": "Side key function saved to keyboard",
+    "pt": "Função do botão lateral salva no teclado"
+  },
+  {
+    "id": 3165,
+    "zh": "触控条功能切换",
+    "en": "Switch touch slider function",
+    "pt": "Alternar função da barra sensível ao toque"
+  },
+  {
+    "id": 3166,
+    "zh": "侧键功能",
+    "en": "Side key function",
+    "pt": "Função do botão lateral"
+  },
+  {
+    "id": 3167,
+    "zh": "信号 {value}",
+    "en": "Signal {value}",
+    "pt": "Sinal {value}"
+  },
+  {
+    "id": 3168,
+    "zh": "开始校准",
+    "en": "Start calibration",
+    "pt": "Iniciar calibração"
+  },
+  {
+    "id": 3169,
+    "zh": "成功",
+    "en": "Success",
+    "pt": "Sucesso"
+  },
+  {
+    "id": 3170,
+    "zh": "滑条参数存储失败",
+    "en": "Failed to store slider parameters",
+    "pt": "Falha ao armazenar parâmetros da barra"
+  },
+  {
+    "id": 3171,
+    "zh": "下滑",
+    "en": "Swipe down",
+    "pt": "Deslizar para baixo"
+  },
+  {
+    "id": 3172,
+    "zh": "向下滑动超过触发距离",
+    "en": "Swipe down beyond the activation distance",
+    "pt": "Deslize para baixo além da distância de ativação"
+  },
+  {
+    "id": 3173,
+    "zh": "上滑",
+    "en": "Swipe up",
+    "pt": "Deslizar para cima"
+  },
+  {
+    "id": 3174,
+    "zh": "向上滑动超过触发距离",
+    "en": "Swipe up beyond the activation distance",
+    "pt": "Deslize para cima além da distância de ativação"
+  },
+  {
+    "id": 3175,
+    "zh": "点击",
+    "en": "Tap",
+    "pt": "Toque"
+  },
+  {
+    "id": 3176,
+    "zh": "短按后松开",
+    "en": "Press briefly and release",
+    "pt": "Pressione brevemente e solte"
+  },
+  {
+    "id": 3177,
+    "zh": "滑条行程目标键",
+    "en": "Slider travel target keys",
+    "pt": "Teclas vinculadas ao curso da barra"
+  },
+  {
+    "id": 3178,
+    "zh": "阈值",
+    "en": "Threshold",
+    "pt": "Limiar"
+  },
+  {
+    "id": 3179,
+    "zh": "滑条控制",
+    "en": "Slider control",
+    "pt": "Controle da barra sensível ao toque"
+  },
+  {
+    "id": 3180,
+    "zh": "触摸位置",
+    "en": "Touch position",
+    "pt": "Posição do toque"
+  },
+  {
+    "id": 3181,
+    "zh": "正在触摸",
+    "en": "Touch detected",
+    "pt": "Toque detectado"
+  },
+  {
+    "id": 3182,
+    "zh": "已保存：滑条行程联动已关闭",
+    "en": "Saved: slider travel linkage disabled",
+    "pt": "Salvo: vinculação de curso da barra desativada"
+  },
+  {
+    "id": 3183,
+    "zh": "点击或拖选上方按键，松开后自动生效。",
+    "en": "Click or drag to select keys above. Changes apply on release.",
+    "pt": "Clique ou arraste para selecionar as teclas acima. As alterações são aplicadas ao soltar."
+  },
+  {
+    "id": 3184,
+    "zh": "目标按键已保存并读回确认",
+    "en": "Target keys saved and verified by readback",
+    "pt": "Teclas de destino salvas e verificadas por releitura"
+  },
+  {
+    "id": 3185,
+    "zh": "行程联动",
+    "en": "Travel linkage",
+    "pt": "Vinculação de curso"
+  },
+  {
+    "id": 3186,
+    "zh": "未知校准状态 {status}",
+    "en": "Unknown calibration status {status}",
+    "pt": "Estado de calibração desconhecido {status}"
+  },
+  {
+    "id": 3187,
+    "zh": "未知映射状态 {status}",
+    "en": "Unknown mapping status {status}",
+    "pt": "Estado de mapeamento desconhecido {status}"
+  },
+  {
+    "id": 3188,
+    "zh": "使用新值",
+    "en": "Use new value",
+    "pt": "Usar novo valor"
+  },
+  {
+    "id": 3189,
+    "zh": "等待读取设备配置",
+    "en": "Waiting to read device settings",
+    "pt": "Aguardando leitura das configurações"
+  },
+  {
+    "id": 3190,
+    "zh": "等待触摸",
+    "en": "Waiting for touch",
+    "pt": "Aguardando toque"
+  },
+  {
+    "id": 3191,
+    "zh": "当前键盘布局中未找到完整的默认 WASD 按键",
+    "en": "The current layout does not contain all default WASD keys",
+    "pt": "O layout atual não contém todas as teclas WASD padrão"
+  },
+  {
+    "id": 3192,
+    "zh": "添加成功",
+    "en": "Added successfully",
+    "pt": "Adicionado com sucesso"
+  },
+  {
+    "id": 3193,
+    "zh": "应用成功",
+    "en": "Apply Success",
+    "pt": "Aplicado com sucesso"
+  },
+  {
+    "id": 3194,
+    "zh": "明亮化强度",
+    "en": "Brightness Level",
+    "pt": "Nível de brilho"
+  },
+  {
+    "id": 3195,
+    "zh": "Xear 音频明亮化",
+    "en": "Xear Audio Brightness",
+    "pt": "Xear Áudio Brilho"
+  },
+  {
+    "id": 3196,
+    "zh": "左声道",
+    "en": "Left Channel",
+    "pt": "Canal esquerdo"
+  },
+  {
+    "id": 3197,
+    "zh": "已锁定",
+    "en": "Locked",
+    "pt": "Bloqueado"
+  },
+  {
+    "id": 3198,
+    "zh": "右声道",
+    "en": "Right Channel",
+    "pt": "Canal direito"
+  },
+  {
+    "id": 3199,
+    "zh": "未锁定",
+    "en": "Unlocked",
+    "pt": "Desbloqueado"
+  },
+  {
+    "id": 3200,
+    "zh": "主音量",
+    "en": "Master Volume",
+    "pt": "Volume principal"
+  },
+  {
+    "id": 3201,
+    "zh": "前置",
+    "en": "Front",
+    "pt": "Frente"
+  },
+  {
+    "id": 3202,
+    "zh": "自动关机",
+    "en": "Auto Power Off",
+    "pt": "Desligamento automático"
+  },
+  {
+    "id": 3203,
+    "zh": "20分钟",
+    "en": "20 min",
+    "pt": "20 min"
+  },
+  {
+    "id": 3204,
+    "zh": "60分钟",
+    "en": "60 min",
+    "pt": "60 min"
+  },
+  {
+    "id": 3205,
+    "zh": "永不",
+    "en": "Never",
+    "pt": "Nunca"
+  },
+  {
+    "id": 3206,
+    "zh": "无法保存到默认预设，请先保存到其他预设",
+    "en": "Cannot save to default preset, please save to another preset first",
+    "pt": "Não é possível salvar no preset padrão, por favor salve em outro preset primeiro"
+  },
+  {
+    "id": 3207,
+    "zh": "录音",
+    "en": "Capture",
+    "pt": "Captura"
+  },
+  {
+    "id": 3208,
+    "zh": "设备版本号",
+    "en": "Device Version Number",
+    "pt": "Número da versão do dispositivo"
+  },
+  {
+    "id": 3209,
+    "zh": "此模式下无法使用均衡器, 点击切换自定义模式",
+    "en": "Equalizer is unavailable in this mode. Click to switch to Custom mode",
+    "pt": "O equalizador não está disponível neste modo. Clique para mudar para o modo Personalizado"
+  },
+  {
+    "id": 3210,
+    "zh": "音频明亮化",
+    "en": "Audio Brightness",
+    "pt": "Áudio Brilho"
+  },
+  {
+    "id": 3211,
+    "zh": "动态低频",
+    "en": "Dynamic Low Frequency",
+    "pt": "Frequência baixa dinâmica"
+  },
+  {
+    "id": 3212,
+    "zh": "音效调节",
+    "en": "Sound Adjustment",
+    "pt": "Ajuste de som"
+  },
+  {
+    "id": 3213,
+    "zh": "魔幻音效",
+    "en": "Magic Sound",
+    "pt": "Som mágico"
+  },
+  {
+    "id": 3214,
+    "zh": "智能音量",
+    "en": "Intelligent Volume",
+    "pt": "Volume inteligente"
+  },
+  {
+    "id": 3215,
+    "zh": "人声清晰化",
+    "en": "Voice Clarity",
+    "pt": "Clareza da voz"
+  },
+  {
+    "id": 3216,
+    "zh": "虚拟7.1环绕",
+    "en": "Virtual 7.1 Surround",
+    "pt": "Surround virtual 7.1"
+  },
+  {
+    "id": 3217,
+    "zh": "下载驱动程序中",
+    "en": "Downloading driver",
+    "pt": "Baixando driver"
+  },
+  {
+    "id": 3218,
+    "zh": "驱动文件不完整，请重新安装。",
+    "en": "Driver files are missing. Reinstall the driver.",
+    "pt": "Faltam arquivos do driver. Reinstale o driver."
+  },
+  {
+    "id": 3219,
+    "zh": "初始化耳机失败，请尝试重启电脑！",
+    "en": "Failed to initialize the headset. Please restart your computer.",
+    "pt": "Falha ao inicializar o headset. Reinicie o computador."
+  },
+  {
+    "id": 3220,
+    "zh": "安装取消",
+    "en": "Installation cancelled",
+    "pt": "Instalação cancelada"
+  },
+  {
+    "id": 3221,
+    "zh": "安装提示",
+    "en": "Installation notice",
+    "pt": "Aviso de instalação"
+  },
+  {
+    "id": 3222,
+    "zh": "部分驱动可能未安装成功，请尝试手动以管理员身份运行安装脚本后重启电脑。",
+    "en": "Some drivers may not have been installed. Please run the installer as administrator and restart your computer.",
+    "pt": "Alguns drivers podem não ter sido instalados. Execute o script de instalação como administrador e reinicie o computador."
+  },
+  {
+    "id": 3223,
+    "zh": "正在安装驱动程序...",
+    "en": "Installing driver...",
+    "pt": "Instalando o driver..."
+  },
+  {
+    "id": 3224,
+    "zh": "驱动安装需要管理员权限，请重新连接设备后再次尝试。",
+    "en": "Driver installation requires administrator permission. Please reconnect the device and try again.",
+    "pt": "A instalação do driver requer permissão de administrador. Reconecte o dispositivo e tente novamente."
+  },
+  {
+    "id": 3225,
+    "zh": "该功能需要启用系统音频增强，请前往「其他设置」启用后再使用。",
+    "en": "This feature requires system audio enhancements to be enabled. Please enable it in Other Settings first.",
+    "pt": "Este recurso exige ativar os aprimoramentos de áudio do sistema. Ative-o em Outras configurações."
+  },
+  {
+    "id": 3226,
+    "zh": "该功能需要声卡驱动，请前往「其他设置」安装驱动程序后再使用。",
+    "en": "This feature requires the sound card driver. Please install it in Other Settings first.",
+    "pt": "Este recurso requer o driver da placa de som. Instale-o em Outras configurações."
+  },
+  {
+    "id": 3227,
+    "zh": "需要重新启动电脑方可正常使用驱动程序，请您手动重启电脑！",
+    "en": "Please restart your computer to use the driver.",
+    "pt": "Reinicie o computador para usar o driver."
+  },
+  {
+    "id": 3228,
+    "zh": "驱动安装包校验失败，请重新下载。",
+    "en": "Driver package verification failed. Download it again.",
+    "pt": "A verificação do pacote do driver falhou. Baixe-o novamente."
+  },
+  {
+    "id": 3229,
+    "zh": "无法恢复卸载工具，已停止清理并保留现有文件和记录。",
+    "en": "Could not restore the uninstaller. Cleanup stopped; existing files and records were kept.",
+    "pt": "Não foi possível restaurar o desinstalador. A limpeza foi interrompida e os arquivos e registros foram mantidos."
+  },
+  {
+    "id": 3230,
+    "zh": "旧驱动尚未完全卸载，已停止后续安装并保留安装文件。请重新检测。",
+    "en": "The previous driver has not been fully removed. Installation stopped and installer files were kept. Check again.",
+    "pt": "O driver anterior não foi totalmente removido. A instalação foi interrompida e os arquivos foram mantidos. Verifique novamente."
+  },
+  {
+    "id": 3231,
+    "zh": "无法确认驱动状态，已停止安装或更新。请重新检测。",
+    "en": "Cannot confirm driver status. Installation or update stopped. Check again.",
+    "pt": "Não foi possível confirmar o status do driver. A instalação ou atualização foi interrompida. Verifique novamente."
+  },
+  {
+    "id": 3232,
+    "zh": "正在卸载旧驱动...",
+    "en": "Uninstalling old driver...",
+    "pt": "Desinstalando o driver antigo..."
+  },
+  {
+    "id": 3233,
+    "zh": "低音频段获取",
+    "en": "Low Frequency Cutoff",
+    "pt": "Frequência de Corte de Baixas"
+  },
+  {
+    "id": 3234,
+    "zh": "低音强度",
+    "en": "Bass Level",
+    "pt": "Intensidade do Baixo"
+  },
+  {
+    "id": 3235,
+    "zh": "Xear 动态低频",
+    "en": "Xear Dynamic Bass",
+    "pt": "Xear Baixas Dinâmicas"
+  },
+  {
+    "id": 3236,
+    "zh": "FPS类型",
+    "en": "FPS Type",
+    "pt": "Tipo FPS"
+  },
+  {
+    "id": 3237,
+    "zh": "竞速类型",
+    "en": "Racing Type",
+    "pt": "Tipo Corrida"
+  },
+  {
+    "id": 3238,
+    "zh": "音乐节奏类型",
+    "en": "Music Rhythm Type",
+    "pt": "Tipo Ritmo Musical"
+  },
+  {
+    "id": 3239,
+    "zh": "动作冒险类型",
+    "en": "Action Adventure Type",
+    "pt": "Tipo Ação Aventura"
+  },
+  {
+    "id": 3240,
+    "zh": "游戏音效",
+    "en": "Game Effect",
+    "pt": "Efeito de Jogo"
+  },
+  {
+    "id": 3241,
+    "zh": "低音",
+    "en": "Bass",
+    "pt": "Baixo"
+  },
+  {
+    "id": 3242,
+    "zh": "古典",
+    "en": "Classic",
+    "pt": "Clássico"
+  },
+  {
+    "id": 3243,
+    "zh": "关闭",
+    "en": "Off",
+    "pt": "Desligado"
+  },
+  {
+    "id": 3244,
+    "zh": "穿越火线",
+    "en": "CrossFire",
+    "pt": "CrossFire"
+  },
+  {
+    "id": 3245,
+    "zh": "特调-1",
+    "en": "Custom-1",
+    "pt": "Personalizado-1"
+  },
+  {
+    "id": 3246,
+    "zh": "DAC放音EQ增益",
+    "en": "DAC Gain EQ",
+    "pt": "Ganho DAC EQ"
+  },
+  {
+    "id": 3247,
+    "zh": "舞曲",
+    "en": "Dance",
+    "pt": "Dance"
+  },
+  {
+    "id": 3248,
+    "zh": "三角洲行动",
+    "en": "Delta Force",
+    "pt": "Operação Delta"
+  },
+  {
+    "id": 3249,
+    "zh": "三角洲行动2",
+    "en": "Delta Force 2",
+    "pt": "Operação Delta 2"
+  },
+  {
+    "id": 3250,
+    "zh": "均衡器",
+    "en": "Equalizer",
+    "pt": "Equalizador"
+  },
+  {
+    "id": 3251,
+    "zh": "民谣",
+    "en": "Folk",
+    "pt": "Folk"
+  },
+  {
+    "id": 3252,
+    "zh": "爵士",
+    "en": "Jazz",
+    "pt": "Jazz"
+  },
+  {
+    "id": 3253,
+    "zh": "现场",
+    "en": "Live",
+    "pt": "Ao Vivo"
+  },
+  {
+    "id": 3254,
+    "zh": "金属",
+    "en": "Metal",
+    "pt": "Metal"
+  },
+  {
+    "id": 3255,
+    "zh": "永劫无间",
+    "en": "Naraka",
+    "pt": "Naraka"
+  },
+  {
+    "id": 3256,
+    "zh": "永劫无间-2",
+    "en": "Naraka-2",
+    "pt": "Naraka-2"
+  },
+  {
+    "id": 3257,
+    "zh": "守望先锋",
+    "en": "Overwatch",
+    "pt": "Overwatch"
+  },
+  {
+    "id": 3258,
+    "zh": "剧场",
+    "en": "Opera",
+    "pt": "Ópera"
+  },
+  {
+    "id": 3259,
+    "zh": "流行",
+    "en": "Pop",
+    "pt": "Pop"
+  },
+  {
+    "id": 3260,
+    "zh": "Q值",
+    "en": "Q Value",
+    "pt": "Valor Q"
+  },
+  {
+    "id": 3261,
+    "zh": "说唱",
+    "en": "Rap",
+    "pt": "Rap"
+  },
+  {
+    "id": 3262,
+    "zh": "摇滚",
+    "en": "Rock",
+    "pt": "Rock"
+  },
+  {
+    "id": 3263,
+    "zh": "轻摇滚",
+    "en": "Soft Rock",
+    "pt": "Soft Rock"
+  },
+  {
+    "id": 3264,
+    "zh": "高音",
+    "en": "Treble",
+    "pt": "Agudo"
+  },
+  {
+    "id": 3265,
+    "zh": "无畏契约",
+    "en": "Valorant",
+    "pt": "Valorant"
+  },
+  {
+    "id": 3266,
+    "zh": "无畏契约2",
+    "en": "Valorant 2",
+    "pt": "Valorant 2"
+  },
+  {
+    "id": 3267,
+    "zh": "无畏契约3",
+    "en": "Valorant 3",
+    "pt": "Valorant 3"
+  },
+  {
+    "id": 3268,
+    "zh": "新增自定义",
+    "en": "Add Custom",
+    "pt": "Adicionar Custom"
+  },
+  {
+    "id": 3269,
+    "zh": "滤波器",
+    "en": "Filter",
+    "pt": "Filtro"
+  },
+  {
+    "id": 3270,
+    "zh": "频率",
+    "en": "Frequency",
+    "pt": "Frequência"
+  },
+  {
+    "id": 3271,
+    "zh": "频段",
+    "en": "Frequency Band",
+    "pt": "Banda de Frequência"
+  },
+  {
+    "id": 3272,
+    "zh": "频率响应曲线",
+    "en": "Frequency Response",
+    "pt": "Resposta de Frequência"
+  },
+  {
+    "id": 3273,
+    "zh": "增益",
+    "en": "Gain",
+    "pt": "Ganho"
+  },
+  {
+    "id": 3274,
+    "zh": "嘻哈",
+    "en": "Hip-Hop",
+    "pt": "Hip-Hop"
+  },
+  {
+    "id": 3275,
+    "zh": "麦克风增益",
+    "en": "Microphone Gain",
+    "pt": "Ganho do Microfone"
+  },
+  {
+    "id": 3276,
+    "zh": "麦克风降噪",
+    "en": "Microphone Noise Cancelling",
+    "pt": "Cancelamento de Ruído do Microfone"
+  },
+  {
+    "id": 3277,
+    "zh": "配置广场",
+    "en": "Config Square",
+    "pt": "Plaza de Configurações"
+  },
+  {
+    "id": 3278,
+    "zh": "分享到配置广场",
+    "en": "Share to Config Square",
+    "pt": "Compartilhar na Plaza"
+  },
+  {
+    "id": 3279,
+    "zh": "确定删除该配置吗？",
+    "en": "Are you sure you want to delete this config?",
+    "pt": "Tem certeza que deseja deletar essa configuração?"
+  },
+  {
+    "id": 3280,
+    "zh": "补充说明配置的调试思路、适用设备或内容（如特定游戏、歌曲）",
+    "en": "Add debugging approach, applicable devices or content (e.g., specific games, songs)",
+    "pt": "Adicione informações sobre abordagem de depuração, dispositivos aplicáveis ou conteúdo (ex.: jogos, músicas específicas)"
+  },
+  {
+    "id": 3281,
+    "zh": "编辑配置",
+    "en": "Edit Config",
+    "pt": "Editar Configuração"
+  },
+  {
+    "id": 3282,
+    "zh": "暂无配置",
+    "en": "No Configurations",
+    "pt": "Nenhuma configuração"
+  },
+  {
+    "id": 3283,
+    "zh": "选择此配置的适用场景",
+    "en": "Select the application scene for this configuration",
+    "pt": "Selecione a cena de aplicativo para esta configuração"
+  },
+  {
+    "id": 3284,
+    "zh": "配置名称（1-15个字符，不含特殊字符）",
+    "en": "Configuration name (1–15 characters, no special chars)",
+    "pt": "Nome da configuração (1–15 caracteres, sem caracteres especiais)"
+  },
+  {
+    "id": 3285,
+    "zh": "人声清晰",
+    "en": "Voice clarity",
+    "pt": "Clareza de voz"
+  },
+  {
+    "id": 3286,
+    "zh": "EQ预设",
+    "en": "EQ preset",
+    "pt": "Predefinição EQ"
+  },
+  {
+    "id": 3287,
+    "zh": "音乐预设",
+    "en": "Music preset",
+    "pt": "Predefinição de música"
+  },
+  {
+    "id": 3288,
+    "zh": "调整后频响",
+    "en": "Adjusted frequency response",
+    "pt": "Resposta de frequência ajustada"
+  },
+  {
+    "id": 3289,
+    "zh": "重新插拔耳机/接收器后，软件内的EQ调整会重新加载一次，属于正常现象，请放心使用",
+    "en": "After replugging the headset/receiver, the EQ settings in the software will reload, this is a normal phenomenon, please use it with confidence",
+    "pt": "Depois de desconectar e reconectar o fone/receptor, os ajustes EQ no software serão recarregados. Este é um fenômeno normal, por favor use com confiança"
+  },
+  {
+    "id": 3290,
+    "zh": "设置失败",
+    "en": "Failed to set",
+    "pt": "Falha na configuração"
+  },
+  {
+    "id": 3291,
+    "zh": "高通",
+    "en": "High Pass",
+    "pt": "Passa-alta"
+  },
+  {
+    "id": 3292,
+    "zh": "高频搁架",
+    "en": "High Shelf",
+    "pt": "Prateleira de alta frequência"
+  },
+  {
+    "id": 3293,
+    "zh": "低通",
+    "en": "Low Pass",
+    "pt": "Passa-baixa"
+  },
+  {
+    "id": 3294,
+    "zh": "低频搁架",
+    "en": "Low Shelf",
+    "pt": "Prateleira de baixa frequência"
+  },
+  {
+    "id": 3295,
+    "zh": "峰值",
+    "en": "Peak",
+    "pt": "Pico"
+  },
+  {
+    "id": 3296,
+    "zh": "使命召唤：现代战争",
+    "en": "Call of Duty: Modern Warfare",
+    "pt": "Call of Duty: Modern Warfare"
+  },
+  {
+    "id": 3297,
+    "zh": "引擎",
+    "en": "Engine",
+    "pt": "Motor"
+  },
+  {
+    "id": 3298,
+    "zh": "爆炸",
+    "en": "Explosion",
+    "pt": "Explosão"
+  },
+  {
+    "id": 3299,
+    "zh": "脚步",
+    "en": "Footsteps",
+    "pt": "Passos"
+  },
+  {
+    "id": 3300,
+    "zh": "和平精英",
+    "en": "Game for Peace",
+    "pt": "Game for Peace"
+  },
+  {
+    "id": 3301,
+    "zh": "枪声",
+    "en": "Gun",
+    "pt": "Arma"
+  },
+  {
+    "id": 3302,
+    "zh": "治疗",
+    "en": "Heal",
+    "pt": "Cura"
+  },
+  {
+    "id": 3303,
+    "zh": "沉浸",
+    "en": "Immersion",
+    "pt": "Imersão"
+  },
+  {
+    "id": 3304,
+    "zh": "敲击",
+    "en": "Knock",
+    "pt": "Batida"
+  },
+  {
+    "id": 3305,
+    "zh": "绝地求生",
+    "en": "PUBG",
+    "pt": "PUBG"
+  },
+  {
+    "id": 3306,
+    "zh": "彩虹六号：围攻",
+    "en": "Rainbow Six Siege",
+    "pt": "Rainbow Six Siege"
+  },
+  {
+    "id": 3307,
+    "zh": "下包-1",
+    "en": "Spike-1",
+    "pt": "Spike-1"
+  },
+  {
+    "id": 3308,
+    "zh": "下包-2",
+    "en": "Spike-2",
+    "pt": "Spike-2"
+  },
+  {
+    "id": 3309,
+    "zh": "车辆",
+    "en": "Vehicles",
+    "pt": "Veículo"
+  },
+  {
+    "id": 3310,
+    "zh": "高频率",
+    "en": "High Frequency",
+    "pt": "Alta Frequência"
+  },
+  {
+    "id": 3311,
+    "zh": "低频率",
+    "en": "Low Frequency",
+    "pt": "Baixa Frequência"
+  },
+  {
+    "id": 3312,
+    "zh": "中频率",
+    "en": "Mid Frequency",
+    "pt": "Frequência Média"
+  },
+  {
+    "id": 3313,
+    "zh": "中高频率",
+    "en": "Mid-High Frequency",
+    "pt": "Frequência Média-Alta"
+  },
+  {
+    "id": 3314,
+    "zh": "中低频率",
+    "en": "Mid-Low Frequency",
+    "pt": "Frequência Média-Baixa"
+  },
+  {
+    "id": 3315,
+    "zh": "超高频率",
+    "en": "Ultra-High Frequency",
+    "pt": "Ultra-Alta Frequência"
+  },
+  {
+    "id": 3316,
+    "zh": "超低频率",
+    "en": "Ultra-Low Frequency",
+    "pt": "Ultra-Baixa Frequência"
+  },
+  {
+    "id": 3317,
+    "zh": "AI 麦克风降噪",
+    "en": "AI Microphone Noise Reduction",
+    "pt": "Redução de ruído por IA do microfone"
+  },
+  {
+    "id": 3318,
+    "zh": "强度",
+    "en": "Strength",
+    "pt": "Intensidade"
+  },
+  {
+    "id": 3319,
+    "zh": "音频明亮",
+    "en": "Audio Brightening",
+    "pt": "Clareamento de áudio"
+  },
+  {
+    "id": 3320,
+    "zh": "频段选择",
+    "en": "Band Select",
+    "pt": "Seleção de faixa"
+  },
+  {
+    "id": 3321,
+    "zh": "清晰度",
+    "en": "Clarity",
+    "pt": "Clareza"
+  },
+  {
+    "id": 3322,
+    "zh": "动态低频",
+    "en": "Dynamic Bass",
+    "pt": "Graves dinâmicos"
+  },
+  {
+    "id": 3323,
+    "zh": "增益等级",
+    "en": "Gain Level",
+    "pt": "Nível de ganho"
+  },
+  {
+    "id": 3324,
+    "zh": "卡通",
+    "en": "Cartoon",
+    "pt": "Cartoon"
+  },
+  {
+    "id": 3325,
+    "zh": "女声",
+    "en": "Female",
+    "pt": "Feminino"
+  },
+  {
+    "id": 3326,
+    "zh": "男声",
+    "en": "Male",
+    "pt": "Masculino"
+  },
+  {
+    "id": 3327,
+    "zh": "怪兽",
+    "en": "Monster",
+    "pt": "Monstro"
+  },
+  {
+    "id": 3328,
+    "zh": "魔幻变音",
+    "en": "Voice Changer",
+    "pt": "Alterador de voz"
+  },
+  {
+    "id": 3329,
+    "zh": "麦克风监听",
+    "en": "Microphone Monitor",
+    "pt": "Monitor do microfone"
+  },
+  {
+    "id": 3330,
+    "zh": "麦克风",
+    "en": "Microphone",
+    "pt": "Microfone"
+  },
+  {
+    "id": 3331,
+    "zh": "噪音抑制",
+    "en": "Noise Suppression",
+    "pt": "Supressão de ruído"
+  },
+  {
+    "id": 3332,
+    "zh": "智能增益",
+    "en": "Smart Gain",
+    "pt": "Ganho inteligente"
+  },
+  {
+    "id": 3333,
+    "zh": "扬声器",
+    "en": "Speaker",
+    "pt": "Alto-falante"
+  },
+  {
+    "id": 3334,
+    "zh": "系统音量",
+    "en": "System Volume",
+    "pt": "Volume do sistema"
+  },
+  {
+    "id": 3335,
+    "zh": "人声清晰度",
+    "en": "Voice Clarity",
+    "pt": "Clareza de voz"
+  },
+  {
+    "id": 3336,
+    "zh": "音量设置",
+    "en": "Headset Volume",
+    "pt": "Configuração de Volume do Headset"
+  },
+  {
+    "id": 3337,
+    "zh": "显示桌面",
+    "en": "Show desktop",
+    "pt": "Mostrar área de trabalho"
+  },
+  {
+    "id": 3338,
+    "zh": "切换输入法",
+    "en": "Switch input method",
+    "pt": "Alternar método de entrada"
+  },
+  {
+    "id": 3339,
+    "zh": "锁屏",
+    "en": "Lock screen",
+    "pt": "Bloquear tela"
+  },
+  {
+    "id": 3340,
+    "zh": "未设置",
+    "en": "Not set",
+    "pt": "Não definido"
+  },
+  {
+    "id": 3341,
+    "zh": "打开应用 / 文件 / 网页",
+    "en": "Open app / file / webpage",
+    "pt": "Abrir app / arquivo / página"
+  },
+  {
+    "id": 3342,
+    "zh": "区域截图",
+    "en": "Region screenshot",
+    "pt": "Captura de região"
+  },
+  {
+    "id": 3343,
+    "zh": "切换窗口",
+    "en": "Switch window",
+    "pt": "Alternar janela"
+  },
+  {
+    "id": 3344,
+    "zh": "任务管理器",
+    "en": "Task Manager",
+    "pt": "Gerenciador de tarefas"
+  },
+  {
+    "id": 3345,
+    "zh": "灯效已应用",
+    "en": "Lighting applied",
+    "pt": "Iluminação aplicada"
+  },
+  {
+    "id": 3346,
+    "zh": "已应用到全部灯位",
+    "en": "Applied to all lighting zones",
+    "pt": "Aplicado a todas as zonas de iluminação"
+  },
+  {
+    "id": 3347,
+    "zh": "应用全部灯位",
+    "en": "Apply to all zones",
+    "pt": "Aplicar a todas as zonas"
+  },
+  {
+    "id": 3348,
+    "zh": "{name}：左键应用，右键复制",
+    "en": "{name}: left-click to apply, right-click to copy",
+    "pt": "{name}: clique esquerdo para aplicar, clique direito para copiar"
+  },
+  {
+    "id": 3349,
+    "zh": "灯效下发失败，请重试",
+    "en": "Failed to apply lighting. Please try again",
+    "pt": "Falha ao aplicar a iluminação. Tente novamente"
+  },
+  {
+    "id": 3350,
+    "zh": "应用灯效到{name}",
+    "en": "Apply lighting to {name}",
+    "pt": "Aplicar iluminação a {name}"
+  },
+  {
+    "id": 3351,
+    "zh": "颜色设置",
+    "en": "Color settings",
+    "pt": "Configurações de cor"
+  },
+  {
+    "id": 3352,
+    "zh": "已复制该区域的灯效参数",
+    "en": "Lighting settings copied from this zone",
+    "pt": "Configurações de iluminação desta zona copiadas"
+  },
+  {
+    "id": 3353,
+    "zh": "HUB 设备灯位",
+    "en": "HUB lighting zones",
+    "pt": "Zonas de iluminação do HUB"
+  },
+  {
+    "id": 3354,
+    "zh": "按键功能执行失败",
+    "en": "Key action failed",
+    "pt": "Falha ao executar a função da tecla"
+  },
+  {
+    "id": 3355,
+    "zh": "后台服务未连接，正在重试…",
+    "en": "Background service disconnected. Retrying…",
+    "pt": "Serviço em segundo plano desconectado. Tentando novamente…"
+  },
+  {
+    "id": 3356,
+    "zh": "读取失败，请点击刷新重试",
+    "en": "Failed to load. Click refresh to retry",
+    "pt": "Falha ao carregar. Clique em atualizar para tentar novamente"
+  },
+  {
+    "id": 3357,
+    "zh": "无法浏览文件，请重试",
+    "en": "Could not browse files. Please try again",
+    "pt": "Não foi possível procurar arquivos. Tente novamente"
+  },
+  {
+    "id": 3358,
+    "zh": "请输入完整的 http:// 或 https:// 网址",
+    "en": "Enter a full http:// or https:// URL",
+    "pt": "Digite um URL completo http:// ou https://"
+  },
+  {
+    "id": 3359,
+    "zh": "检测到多个同型号 HUB，请仅连接需要设置的设备。",
+    "en": "Multiple HUBs of the same model detected. Connect only the device you want to configure.",
+    "pt": "Vários HUBs do mesmo modelo detectados. Conecte apenas o dispositivo que deseja configurar."
+  },
+  {
+    "id": 3360,
+    "zh": "请选择或填写打开目标",
+    "en": "Select or enter a target to open",
+    "pt": "Selecione ou preencha o destino a abrir"
+  },
+  {
+    "id": 3361,
+    "zh": "未找到当前设备的按键通道，请重新连接设备。",
+    "en": "Could not find the key channel for this device. Reconnect and try again.",
+    "pt": "Não foi possível encontrar o canal de teclas deste dispositivo. Reconecte e tente novamente."
+  },
+  {
+    "id": 3362,
+    "zh": "设置尚未生效，正在重新连接并同步…",
+    "en": "Settings not applied yet. Reconnecting and syncing…",
+    "pt": "As configurações ainda não foram aplicadas. Reconectando e sincronizando…"
+  },
+  {
+    "id": 3363,
+    "zh": "请在 Windows HUB 客户端中设置按键功能。",
+    "en": "Set key actions in the Windows HUB client.",
+    "pt": "Defina as ações das teclas no cliente HUB do Windows."
+  },
+  {
+    "id": 3364,
+    "zh": "跑马仅支持光圈：请左键点击光圈应用，不支持应用全部灯位",
+    "en": "Marquee is halo-only: left-click the halo to apply. Applying to all zones is not supported",
+    "pt": "O marquee só funciona no halo: clique esquerdo no halo para aplicar. Aplicar a todas as zonas não é suportado"
+  },
+  {
+    "id": 3365,
+    "zh": "支持分别设置光圈和按键，也可应用到全部灯位",
+    "en": "Set the halo and keys separately, or apply to all zones",
+    "pt": "Configure o halo e as teclas separadamente ou aplique a todas as zonas"
+  },
+  {
+    "id": 3366,
+    "zh": "灯效操作：左键点击灯位应用，右键点击灯位复制参数",
+    "en": "Lighting: left-click a zone to apply, right-click to copy settings",
+    "pt": "Iluminação: clique esquerdo na zona para aplicar, clique direito para copiar"
+  },
+  {
+    "id": 3367,
+    "zh": "M 键功能自定义",
+    "en": "Customize M-key actions",
+    "pt": "Personalizar funções das teclas M"
+  },
+  {
+    "id": 3368,
+    "zh": "闪烁",
+    "en": "Blink",
+    "pt": "Piscar"
+  },
+  {
+    "id": 3369,
+    "zh": "循环",
+    "en": "Cycle",
+    "pt": "Ciclo"
+  },
+  {
+    "id": 3370,
+    "zh": "跑马",
+    "en": "Marquee",
+    "pt": "Luz sequencial"
+  },
+  {
+    "id": 3371,
+    "zh": "常亮",
+    "en": "Static",
+    "pt": "Estático"
+  },
+  {
+    "id": 3372,
+    "zh": "灯效模式",
+    "en": "Lighting mode",
+    "pt": "Modo de iluminação"
+  },
+  {
+    "id": 3373,
+    "zh": "HUB 灯效预览",
+    "en": "HUB lighting preview",
+    "pt": "Prévia da iluminação do HUB"
+  },
+  {
+    "id": 3374,
+    "zh": "未能读取 HUB 灯效，请检查设备连接后重试。",
+    "en": "Could not read HUB lighting. Check the connection and try again.",
+    "pt": "Não foi possível ler a iluminação do HUB. Verifique a conexão e tente novamente."
+  },
+  {
+    "id": 3375,
+    "zh": "正在读取设备灯效…",
+    "en": "Reading device lighting…",
+    "pt": "Lendo a iluminação do dispositivo…"
+  },
+  {
+    "id": 3376,
+    "zh": "HUB 灯光设置",
+    "en": "HUB lighting settings",
+    "pt": "Configurações de iluminação do HUB"
+  },
+  {
+    "id": 3377,
+    "zh": "EQ 切换",
+    "en": "EQ switch",
+    "pt": "Trocar EQ"
+  },
+  {
+    "id": 3378,
+    "zh": "光圈",
+    "en": "Halo",
+    "pt": "Halo"
+  },
+  {
+    "id": 3379,
+    "zh": "播放暂停",
+    "en": "Play/Pause",
+    "pt": "Reproduzir/Pausar"
+  },
+  {
+    "id": 3380,
+    "zh": "开关灯",
+    "en": "Power",
+    "pt": "Liga/Desliga"
+  },
+  {
+    "id": 3381,
+    "zh": "监听",
+    "en": "Sidetone",
+    "pt": "Retorno do microfone"
+  },
+  {
+    "id": 3382,
+    "zh": "已生效",
+    "en": "Applied",
+    "pt": "Aplicado"
+  },
+  {
+    "id": 3383,
+    "zh": "选择后自动生效",
+    "en": "Takes effect automatically after selection",
+    "pt": "Entra em vigor automaticamente após a seleção"
+  },
+  {
+    "id": 3384,
+    "zh": "正在连接…",
+    "en": "Connecting…",
+    "pt": "Conectando…"
+  },
+  {
+    "id": 3385,
+    "zh": "已同步，等待设备连接",
+    "en": "Synced, waiting for the device",
+    "pt": "Sincronizado, aguardando o dispositivo"
+  },
+  {
+    "id": 3386,
+    "zh": "正在同步…",
+    "en": "Syncing…",
+    "pt": "Sincronizando…"
+  },
+  {
+    "id": 3387,
+    "zh": "{name} 已触发",
+    "en": "{name} triggered",
+    "pt": "{name} acionado"
+  },
+  {
+    "id": 3388,
+    "zh": "等待设备连接",
+    "en": "Waiting for the device",
+    "pt": "Aguardando o dispositivo"
+  },
+  {
+    "id": 3389,
+    "zh": "{name} 已安装应用",
+    "en": "{name} installed app",
+    "pt": "App instalado de {name}"
+  },
+  {
+    "id": 3390,
+    "zh": "已安装应用",
+    "en": "Installed app",
+    "pt": "App instalado"
+  },
+  {
+    "id": 3391,
+    "zh": "浏览",
+    "en": "Browse",
+    "pt": "Procurar"
+  },
+  {
+    "id": 3392,
+    "zh": "暂无应用，可切换为 EXE 应用直接浏览。",
+    "en": "No apps found. Switch to EXE app to browse directly.",
+    "pt": "Nenhum app encontrado. Alterne para app EXE para procurar diretamente."
+  },
+  {
+    "id": 3393,
+    "zh": "EXE 应用",
+    "en": "EXE app",
+    "pt": "App EXE"
+  },
+  {
+    "id": 3394,
+    "zh": "文件",
+    "en": "File",
+    "pt": "Arquivo"
+  },
+  {
+    "id": 3395,
+    "zh": "{name} 目标类型",
+    "en": "{name} target type",
+    "pt": "Tipo de destino de {name}"
+  },
+  {
+    "id": 3396,
+    "zh": "选择或输入路径",
+    "en": "Select or enter a path",
+    "pt": "Selecione ou digite um caminho"
+  },
+  {
+    "id": 3397,
+    "zh": "刷新应用列表",
+    "en": "Refresh app list",
+    "pt": "Atualizar lista de apps"
+  },
+  {
+    "id": 3398,
+    "zh": "搜索应用",
+    "en": "Search apps",
+    "pt": "Pesquisar apps"
+  },
+  {
+    "id": 3399,
+    "zh": "{name} 打开目标",
+    "en": "{name} open target",
+    "pt": "Destino de abertura de {name}"
+  },
+  {
+    "id": 3400,
+    "zh": "网页",
+    "en": "Webpage",
+    "pt": "Página da web"
+  },
+  {
+    "id": 3401,
+    "zh": "导入失败",
+    "en": "Import Failed",
+    "pt": "Importação Falhou"
+  },
+  {
+    "id": 3402,
+    "zh": "导入成功",
+    "en": "Imported successfully",
+    "pt": "Importado com sucesso"
+  },
+  {
+    "id": 3403,
+    "zh": "导入成功（已自动转换EQ段数）",
+    "en": "Imported successfully (EQ bands auto-converted)",
+    "pt": "Importado com sucesso (bandas de EQ convertidas automaticamente)"
+  },
+  {
+    "id": 3404,
+    "zh": "输入",
+    "en": "Input",
+    "pt": "Entrada"
+  },
+  {
+    "id": 3405,
+    "zh": "确认并退出",
+    "en": "Confirm and Exit",
+    "pt": "Confirmar e Sair"
+  },
+  {
+    "id": 3406,
+    "zh": "麦克风输入",
+    "en": "Mic input",
+    "pt": "Entrada do microfone"
+  },
+  {
+    "id": 3407,
+    "zh": "麦克风输入",
+    "en": "Microphone Input",
+    "pt": "Entrada do Microfone"
+  },
+  {
+    "id": 3408,
+    "zh": "模式",
+    "en": "Mode",
+    "pt": "Modo"
+  },
+  {
+    "id": 3409,
+    "zh": "原始频响",
+    "en": "Original Frequency Response",
+    "pt": "Resposta de frequência original"
+  },
+  {
+    "id": 3410,
+    "zh": "已连接",
+    "en": "Connected",
+    "pt": "Conectado"
+  },
+  {
+    "id": 3411,
+    "zh": "设备固件版本",
+    "en": "Device firmware version",
+    "pt": "Versão do firmware"
+  },
+  {
+    "id": 3412,
+    "zh": "设备预览图外观",
+    "en": "Device Preview Image",
+    "pt": "Visualização de aparência do dispositivo"
+  },
+  {
+    "id": 3413,
+    "zh": "设备皮肤",
+    "en": "Device skin",
+    "pt": "Aparência"
+  },
+  {
+    "id": 3414,
+    "zh": "已正常安装",
+    "en": "Installed",
+    "pt": "Instalado"
+  },
+  {
+    "id": 3415,
+    "zh": "请重启电脑",
+    "en": "Restart required",
+    "pt": "Reinicie o PC"
+  },
+  {
+    "id": 3416,
+    "zh": "驱动不完整或有残留",
+    "en": "Incomplete installation or remnants",
+    "pt": "Instalação incompleta ou arquivos residuais"
+  },
+  {
+    "id": 3417,
+    "zh": "状态待确认",
+    "en": "Status unconfirmed",
+    "pt": "Status não confirmado"
+  },
+  {
+    "id": 3418,
+    "zh": "版本：{version}",
+    "en": "Version: {version}",
+    "pt": "Versão: {version}"
+  },
+  {
+    "id": 3419,
+    "zh": "重置出厂设置成功",
+    "en": "Factory settings reset successfully",
+    "pt": "Configurações de fábrica redefinidas com sucesso"
+  },
+  {
+    "id": 3420,
+    "zh": "重置耳机所有设置至出厂状态",
+    "en": "Reset all headset settings to factory defaults",
+    "pt": "Redefinir todas as configurações do headset para o padrão de fábrica"
+  },
+  {
+    "id": 3421,
+    "zh": "系统音频增强",
+    "en": "System audio enhancements",
+    "pt": "Aprimoramentos de áudio do sistema"
+  },
+  {
+    "id": 3422,
+    "zh": "是否关闭系统音频增强？",
+    "en": "Turn off system audio enhancements?",
+    "pt": "Desativar aprimoramentos de áudio do sistema?"
+  },
+  {
+    "id": 3423,
+    "zh": "关闭失败，请确认声卡驱动已正确安装后重试。",
+    "en": "Failed to turn off. Please make sure the sound card driver is installed and try again.",
+    "pt": "Falha ao desativar. Verifique se o driver de áudio está instalado corretamente e tente novamente."
+  },
+  {
+    "id": 3424,
+    "zh": "系统音频增强已关闭",
+    "en": "System audio enhancements have been turned off",
+    "pt": "Os aprimoramentos de áudio do sistema foram desativados"
+  },
+  {
+    "id": 3425,
+    "zh": "是否启用系统音频增强？",
+    "en": "Enable system audio enhancements?",
+    "pt": "Ativar aprimoramentos de áudio do sistema?"
+  },
+  {
+    "id": 3426,
+    "zh": "启用失败，请确认声卡驱动已正确安装后重试。",
+    "en": "Failed to enable. Please make sure the sound card driver is installed and try again.",
+    "pt": "Falha ao ativar. Verifique se o driver de áudio está instalado corretamente e tente novamente."
+  },
+  {
+    "id": 3427,
+    "zh": "系统音频增强已启用",
+    "en": "System audio enhancements have been enabled",
+    "pt": "Os aprimoramentos de áudio do sistema foram ativados"
+  },
+  {
+    "id": 3428,
+    "zh": "禁用",
+    "en": "Off",
+    "pt": "Desativado"
+  },
+  {
+    "id": 3429,
+    "zh": "启用",
+    "en": "On",
+    "pt": "Ativado"
+  },
+  {
+    "id": 3430,
+    "zh": "启用",
+    "en": "Enable",
+    "pt": "Ativar"
+  },
+  {
+    "id": 3431,
+    "zh": "确定卸载声卡驱动？",
+    "en": "Uninstall the sound card driver?",
+    "pt": "Desinstalar o driver de áudio?"
+  },
+  {
+    "id": 3432,
+    "zh": "请插入接收器进行升级",
+    "en": "Please plug in the receiver to upgrade",
+    "pt": "Conecte o receptor para atualizar"
+  },
+  {
+    "id": 3433,
+    "zh": "输出",
+    "en": "Output",
+    "pt": "Saída"
+  },
+  {
+    "id": 3434,
+    "zh": "未找到预设",
+    "en": "Preset not found",
+    "pt": "Predefinição não encontrada"
+  },
+  {
+    "id": 3435,
+    "zh": "提示音量",
+    "en": "Prompt Volume",
+    "pt": "Volume do alerta"
+  },
+  {
+    "id": 3436,
+    "zh": "重命名成功",
+    "en": "Rename Success",
+    "pt": "Renomeação bem-sucedida"
+  },
+  {
+    "id": 3437,
+    "zh": "重置成功",
+    "en": "Reset Success",
+    "pt": "Redefinição bem-sucedida"
+  },
+  {
+    "id": 3438,
+    "zh": "重置后，所有设置将恢复默认值",
+    "en": "After reset, all settings will return to default values",
+    "pt": "Após a redefinição, todas as configurações retornarão aos valores padrão"
+  },
+  {
+    "id": 3439,
+    "zh": "发送间隔",
+    "en": "Send interval",
+    "pt": "Intervalo de envio"
+  },
+  {
+    "id": 3440,
+    "zh": "分享失败，请稍后重试",
+    "en": "Share failed, please try again later",
+    "pt": "Falha ao compartilhar, tente novamente mais tarde"
+  },
+  {
+    "id": 3441,
+    "zh": "分享成功",
+    "en": "Shared successfully",
+    "pt": "Compartilhado com sucesso"
+  },
+  {
+    "id": 3442,
+    "zh": "高动态范围（音乐）",
+    "en": "High Dynamic Range (Music)",
+    "pt": "Alto intervalo dinâmico (Música)"
+  },
+  {
+    "id": 3443,
+    "zh": "低动态范围（演讲）",
+    "en": "Low Dynamic Range (Speech)",
+    "pt": "Baixo intervalo dinâmico (Discurso)"
+  },
+  {
+    "id": 3444,
+    "zh": "Xear 智能音量",
+    "en": "Xear Smart Volume",
+    "pt": "Xear Smart Volume"
+  },
+  {
+    "id": 3445,
+    "zh": "音量强度",
+    "en": "Volume Intensity",
+    "pt": "Intensidade do volume"
+  },
+  {
+    "id": 3446,
+    "zh": "音效",
+    "en": "Sound Effect",
+    "pt": "Efeito sonoro"
+  },
+  {
+    "id": 3447,
+    "zh": "耳机外观设置",
+    "en": "Headset Appearance Settings",
+    "pt": "Configurações de aparência do headset"
+  },
+  {
+    "id": 3448,
+    "zh": "音乐/游戏模式",
+    "en": "Music/Gaming Mode",
+    "pt": "Modo Música/Jogo"
+  },
+  {
+    "id": 3449,
+    "zh": "电影模式",
+    "en": "Movie Mode",
+    "pt": "Modo Filme"
+  },
+  {
+    "id": 3450,
+    "zh": "7.1环绕",
+    "en": "7.1 Surround",
+    "pt": "7.1 Surround"
+  },
+  {
+    "id": 3451,
+    "zh": "大",
+    "en": "Large",
+    "pt": "Grande"
+  },
+  {
+    "id": 3452,
+    "zh": "中",
+    "en": "Medium",
+    "pt": "Médio"
+  },
+  {
+    "id": 3453,
+    "zh": "小",
+    "en": "Small",
+    "pt": "Pequeno"
+  },
+  {
+    "id": 3454,
+    "zh": "房间大小",
+    "en": "Room Size",
+    "pt": "Tamanho do Quarto"
+  },
+  {
+    "id": 3455,
+    "zh": "{name}虚拟7.1环绕耳机",
+    "en": "{name} Virtual 7.1 Surround Headphones",
+    "pt": "Fones de Ouvido Virtuais 7.1 Surround {name}"
+  },
+  {
+    "id": 3456,
+    "zh": "中置",
+    "en": "Center",
+    "pt": "Central"
+  },
+  {
+    "id": 3457,
+    "zh": "前左",
+    "en": "Front Left",
+    "pt": "Frontal esquerdo"
+  },
+  {
+    "id": 3458,
+    "zh": "前右",
+    "en": "Front Right",
+    "pt": "Frontal direito"
+  },
+  {
+    "id": 3459,
+    "zh": "后左",
+    "en": "Rear Left",
+    "pt": "Traseiro esquerdo"
+  },
+  {
+    "id": 3460,
+    "zh": "后右",
+    "en": "Rear Right",
+    "pt": "Traseiro direito"
+  },
+  {
+    "id": 3461,
+    "zh": "侧左",
+    "en": "Side Left",
+    "pt": "Lateral esquerdo"
+  },
+  {
+    "id": 3462,
+    "zh": "侧右",
+    "en": "Side Right",
+    "pt": "Lateral direito"
+  },
+  {
+    "id": 3463,
+    "zh": "低音",
+    "en": "Subwoofer",
+    "pt": "Subwoofer"
+  },
+  {
+    "id": 3464,
+    "zh": "7.1 声道测试",
+    "en": "7.1 Channel Test",
+    "pt": "Teste de canais 7.1"
+  },
+  {
+    "id": 3465,
+    "zh": "竞技场",
+    "en": "Arena",
+    "pt": "Arena"
+  },
+  {
+    "id": 3466,
+    "zh": "浴室",
+    "en": "Bathroom",
+    "pt": "Banheiro"
+  },
+  {
+    "id": 3467,
+    "zh": "录音棚",
+    "en": "Booth",
+    "pt": "Cabine"
+  },
+  {
+    "id": 3468,
+    "zh": "停车场",
+    "en": "Parking Lot",
+    "pt": "Estacionamento"
+  },
+  {
+    "id": 3469,
+    "zh": "洞穴",
+    "en": "Cave",
+    "pt": "Caverna"
+  },
+  {
+    "id": 3470,
+    "zh": "教堂",
+    "en": "Church",
+    "pt": "Igreja"
+  },
+  {
+    "id": 3471,
+    "zh": "影院",
+    "en": "Cinema",
+    "pt": "Cinema"
+  },
+  {
+    "id": 3472,
+    "zh": "音乐厅",
+    "en": "Concert Hall",
+    "pt": "Sala de concertos"
+  },
+  {
+    "id": 3473,
+    "zh": "讲堂",
+    "en": "Lecture Hall",
+    "pt": "Auditório"
+  },
+  {
+    "id": 3474,
+    "zh": "办公室",
+    "en": "Office",
+    "pt": "Escritório"
+  },
+  {
+    "id": 3475,
+    "zh": "户外",
+    "en": "Outdoor",
+    "pt": "Externo"
+  },
+  {
+    "id": 3476,
+    "zh": "前置角度",
+    "en": "Front Angle",
+    "pt": "Ângulo frontal"
+  },
+  {
+    "id": 3477,
+    "zh": "残响混合",
+    "en": "Reverb Mix",
+    "pt": "Mix de reverberação"
+  },
+  {
+    "id": 3478,
+    "zh": "房间大小模拟",
+    "en": "Room Size Simulation",
+    "pt": "Simulação de tamanho da sala"
+  },
+  {
+    "id": 3479,
+    "zh": "电影",
+    "en": "Movie",
+    "pt": "Filme"
+  },
+  {
+    "id": 3480,
+    "zh": "音乐",
+    "en": "Music",
+    "pt": "Música"
+  },
+  {
+    "id": 3481,
+    "zh": "场景与环境",
+    "en": "Scene & Environment",
+    "pt": "Cena e ambiente"
+  },
+  {
+    "id": 3482,
+    "zh": "空间与残响",
+    "en": "Space & Reverb",
+    "pt": "Espaço e reverberação"
+  },
+  {
+    "id": 3483,
+    "zh": "开始测试",
+    "en": "Start Test",
+    "pt": "Iniciar teste"
+  },
+  {
+    "id": 3484,
+    "zh": "停止测试",
+    "en": "Stop Test",
+    "pt": "Parar teste"
+  },
+  {
+    "id": 3485,
+    "zh": "环绕角度",
+    "en": "Surround Angle",
+    "pt": "Ângulo surround"
+  },
+  {
+    "id": 3486,
+    "zh": "使用场景",
+    "en": "Scene",
+    "pt": "Cena"
+  },
+  {
+    "id": 3487,
+    "zh": "虚拟环境",
+    "en": "Virtual Environment",
+    "pt": "Ambiente virtual"
+  },
+  {
+    "id": 3488,
+    "zh": "USB协议版本",
+    "en": "USB Protocol Version",
+    "pt": "Versão do Protocolo USB"
+  },
+  {
+    "id": 3489,
+    "zh": "清晰化强度",
+    "en": "Clarity Level",
+    "pt": "Intensidade de Clareza"
+  },
+  {
+    "id": 3490,
+    "zh": "通话噪音抑制",
+    "en": "Call Noise Suppression",
+    "pt": "Supressão de Ruído de Chamada"
+  },
+  {
+    "id": 3491,
+    "zh": "Xear 人声清晰化",
+    "en": "Xear Voice Clarity",
+    "pt": "Xear Clareza Vocal"
+  },
+  {
+    "id": 3492,
+    "zh": "男士",
+    "en": "Male",
+    "pt": "Masculino"
+  },
+  {
+    "id": 3493,
+    "zh": "女士",
+    "en": "Female",
+    "pt": "Feminino"
+  },
+  {
+    "id": 3494,
+    "zh": "Xear 魔幻音效",
+    "en": "Xear Magic Sound Effects",
+    "pt": "Xear Efeitos Sonoros Mágicos"
+  },
+  {
+    "id": 3495,
+    "zh": "关闭背光"
+  },
+  {
+    "id": 3496,
+    "zh": "背光开关"
+  },
+  {
+    "id": 3497,
+    "zh": "上一页（浏览器）"
+  },
+  {
+    "id": 3498,
+    "zh": "书签（浏览器）"
+  },
+  {
+    "id": 3499,
+    "zh": "下一页（浏览器）"
+  },
+  {
+    "id": 3500,
+    "zh": "主页（浏览器）"
+  },
+  {
+    "id": 3501,
+    "zh": "浏览器",
+    "en": "Browser",
+    "pt": "Navegador"
+  },
+  {
+    "id": 3502,
+    "zh": "刷新（浏览器）"
+  },
+  {
+    "id": 3503,
+    "zh": "停止（浏览器）"
+  },
+  {
+    "id": 3504,
+    "zh": "放大（浏览器）"
+  },
+  {
+    "id": 3505,
+    "zh": "缩小（浏览器）"
+  },
+  {
+    "id": 3506,
+    "zh": "计算器"
+  },
+  {
+    "id": 3507,
+    "zh": "背光控制",
+    "en": "Backlight Control"
+  },
+  {
+    "id": 3508,
+    "zh": "ISO/国际布局按键",
+    "en": "ISO Layout Keys"
+  },
+  {
+    "id": 3509,
+    "zh": "键盘功能",
+    "en": "Keyboard Functions"
+  },
+  {
+    "id": 3510,
+    "zh": "灯条控制",
+    "en": "Light Bar Control"
+  },
+  {
+    "id": 3511,
+    "zh": "灯标控制",
+    "en": "Logo Light Control"
+  },
+  {
+    "id": 3512,
+    "zh": "Mac系统按键",
+    "en": "Mac System Keys"
+  },
+  {
+    "id": 3513,
+    "zh": "媒体及音频控制",
+    "en": "Media & Audio"
+  },
+  {
+    "id": 3514,
+    "zh": "办公按键",
+    "en": "Office Keys"
+  },
+  {
+    "id": 3515,
+    "zh": "切换板载配置",
+    "en": "Switch Onboard Config"
+  },
+  {
+    "id": 3516,
+    "zh": "快捷指令",
+    "en": "Quick Commands"
+  },
+  {
+    "id": 3517,
+    "zh": "灯光控制",
+    "en": "RGB Control",
+    "pt": "Controle RGB"
+  },
+  {
+    "id": 3518,
+    "zh": "特殊功能",
+    "en": "Special Functions",
+    "pt": "Funções Especiais"
+  },
+  {
+    "id": 3519,
+    "zh": "系统按键"
+  },
+  {
+    "id": 3520,
+    "zh": "系统编辑",
+    "en": "System Editing",
+    "pt": "Edição do Sistema"
+  },
+  {
+    "id": 3521,
+    "zh": "Windows系统按键",
+    "en": "Windows System Keys"
+  },
+  {
+    "id": 3522,
+    "zh": "关闭窗口",
+    "en": "Close Window",
+    "pt": "Fechar Janela"
+  },
+  {
+    "id": 3523,
+    "zh": "控制面板"
+  },
+  {
+    "id": 3524,
+    "zh": "复制"
+  },
+  {
+    "id": 3525,
+    "zh": "自定义灯效1"
+  },
+  {
+    "id": 3526,
+    "zh": "自定义灯效2"
+  },
+  {
+    "id": 3527,
+    "zh": "自定义灯效3"
+  },
+  {
+    "id": 3528,
+    "zh": "剪切"
+  },
+  {
+    "id": 3529,
+    "zh": "循环切换背光亮度级别"
+  },
+  {
+    "id": 3530,
+    "zh": "邮件"
+  },
+  {
+    "id": 3531,
+    "zh": "交换 WASD"
+  },
+  {
+    "id": 3532,
+    "zh": "恢复出厂设置"
+  },
+  {
+    "id": 3533,
+    "zh": "恢复出厂设置，需长按 3 秒才会生效"
+  },
+  {
+    "id": 3534,
+    "zh": "文件资源管理器"
+  },
+  {
+    "id": 3535,
+    "zh": "查找"
+  },
+  {
+    "id": 3536,
+    "zh": "格式刷"
+  },
+  {
+    "id": 3537,
+    "zh": "ISO布局: 反斜杠和竖线 (位于左Shift右侧)",
+    "en": "ISO layout: backslash and pipe (right of left Shift)"
+  },
+  {
+    "id": 3538,
+    "zh": "ISO布局: 井号和波浪号 (位于Enter键左侧)",
+    "en": "ISO layout: hash and tilde (left of Enter)"
+  },
+  {
+    "id": 3539,
+    "zh": "整键盘复位",
+    "en": "Full Keyboard Reset",
+    "pt": "Redefinir teclado completo"
+  },
+  {
+    "id": 3540,
+    "zh": "整键盘复位，需长按3S才会生效",
+    "en": "Full keyboard reset takes effect after holding for 3 seconds",
+    "pt": "A redefinição completa do teclado entra em vigor após pressionar por 3 segundos"
+  },
+  {
+    "id": 3541,
+    "zh": "启动台（macOS）"
+  },
+  {
+    "id": 3542,
+    "zh": "最大灯效亮度"
+  },
+  {
+    "id": 3543,
+    "zh": "减少灯效亮度"
+  },
+  {
+    "id": 3544,
+    "zh": "增加灯效亮度"
+  },
+  {
+    "id": 3545,
+    "zh": "灯效颜色切换"
+  },
+  {
+    "id": 3546,
+    "zh": "灯效方向切换"
+  },
+  {
+    "id": 3547,
+    "zh": "灯效色调-"
+  },
+  {
+    "id": 3548,
+    "zh": "灯效色调+"
+  },
+  {
+    "id": 3549,
+    "zh": "自定义灯效1",
+    "en": "Switch to Custom Lighting",
+    "pt": "Mudar para iluminação customizada"
+  },
+  {
+    "id": 3550,
+    "zh": "自定义灯效2",
+    "en": "Switch Lighting Game Mode 2 (CF)",
+    "pt": "Mudar para modo de iluminação jogo 2 (CF)"
+  },
+  {
+    "id": 3551,
+    "zh": "自定义灯效3",
+    "en": "Switch Lighting Game Mode 3 (COD)",
+    "pt": "Mudar para modo de iluminação jogo 3 (COD)"
+  },
+  {
+    "id": 3552,
+    "zh": "灯效模式向后切换"
+  },
+  {
+    "id": 3553,
+    "zh": "灯效模式向前切换"
+  },
+  {
+    "id": 3554,
+    "zh": "灯效模式切换"
+  },
+  {
+    "id": 3555,
+    "zh": "灯效饱和度-"
+  },
+  {
+    "id": 3556,
+    "zh": "灯效饱和度+"
+  },
+  {
+    "id": 3557,
+    "zh": "减少灯效速度"
+  },
+  {
+    "id": 3558,
+    "zh": "增加灯效速度"
+  },
+  {
+    "id": 3559,
+    "zh": "灯效明度-"
+  },
+  {
+    "id": 3560,
+    "zh": "灯效明度+"
+  },
+  {
+    "id": 3561,
+    "zh": "锁定计算机",
+    "en": "Lock Computer",
+    "pt": "Bloquear computador"
+  },
+  {
+    "id": 3562,
+    "zh": "锁屏"
+  },
+  {
+    "id": 3563,
+    "zh": "Logo灯颜色+"
+  },
+  {
+    "id": 3564,
+    "zh": "Logo灯颜色-"
+  },
+  {
+    "id": 3565,
+    "zh": "Logo灯模式循环"
+  },
+  {
+    "id": 3566,
+    "zh": "从更低层寻找按键"
+  },
+  {
+    "id": 3567,
+    "zh": "Siri（macOS）"
+  },
+  {
+    "id": 3568,
+    "zh": "聚焦搜索（macOS）"
+  },
+  {
+    "id": 3569,
+    "zh": "主灯亮度循环"
+  },
+  {
+    "id": 3570,
+    "zh": "主灯方向循环"
+  },
+  {
+    "id": 3571,
+    "zh": "主灯模式循环"
+  },
+  {
+    "id": 3572,
+    "zh": "主灯模式-"
+  },
+  {
+    "id": 3573,
+    "zh": "主灯模式+"
+  },
+  {
+    "id": 3574,
+    "zh": "媒体播放器"
+  },
+  {
+    "id": 3575,
+    "zh": "调度中心（macOS）"
+  },
+  {
+    "id": 3576,
+    "zh": "鼠标后退键点击",
+    "en": "Mouse Back",
+    "pt": "Mouse voltar"
+  },
+  {
+    "id": 3577,
+    "zh": "鼠标前进键点击",
+    "en": "Mouse Forward",
+    "pt": "Mouse avançar"
+  },
+  {
+    "id": 3578,
+    "zh": "鼠标左键点击",
+    "en": "Mouse Left",
+    "pt": "Mouse esquerdo"
+  },
+  {
+    "id": 3579,
+    "zh": "鼠标中键点击",
+    "en": "Mouse Middle",
+    "pt": "Mouse meio"
+  },
+  {
+    "id": 3580,
+    "zh": "鼠标右键点击",
+    "en": "Mouse Right",
+    "pt": "Mouse direito"
+  },
+  {
+    "id": 3581,
+    "zh": "鼠标指针向下滑动"
+  },
+  {
+    "id": 3582,
+    "zh": "鼠标指针向左滑动"
+  },
+  {
+    "id": 3583,
+    "zh": "鼠标指针向右滑动"
+  },
+  {
+    "id": 3584,
+    "zh": "鼠标指针向上滑动"
+  },
+  {
+    "id": 3585,
+    "zh": "滚轮向下滚动"
+  },
+  {
+    "id": 3586,
+    "zh": "滚轮向左滚动"
+  },
+  {
+    "id": 3587,
+    "zh": "滚轮向右滚动"
+  },
+  {
+    "id": 3588,
+    "zh": "滚轮向上滚动"
+  },
+  {
+    "id": 3589,
+    "zh": "静音"
+  },
+  {
+    "id": 3590,
+    "zh": "我的电脑"
+  },
+  {
+    "id": 3591,
+    "zh": "新建"
+  },
+  {
+    "id": 3592,
+    "zh": "下一曲"
+  },
+  {
+    "id": 3593,
+    "zh": "打开"
+  },
+  {
+    "id": 3594,
+    "zh": "粘贴"
+  },
+  {
+    "id": 3595,
+    "zh": "暂停",
+    "en": "Pause",
+    "pt": "Pausar"
+  },
+  {
+    "id": 3596,
+    "zh": "播放/暂停"
+  },
+  {
+    "id": 3597,
+    "zh": "上一曲"
+  },
+  {
+    "id": 3598,
+    "zh": "查看电池电量"
+  },
+  {
+    "id": 3599,
+    "zh": "读取配置1"
+  },
+  {
+    "id": 3600,
+    "zh": "长按3秒，切换板载1"
+  },
+  {
+    "id": 3601,
+    "zh": "读取配置2"
+  },
+  {
+    "id": 3602,
+    "zh": "长按3秒，切换板载2"
+  },
+  {
+    "id": 3603,
+    "zh": "读取配置3"
+  },
+  {
+    "id": 3604,
+    "zh": "长按3秒，切换板载3"
+  },
+  {
+    "id": 3605,
+    "zh": "读取配置4"
+  },
+  {
+    "id": 3606,
+    "zh": "长按3秒，切换板载4"
+  },
+  {
+    "id": 3607,
+    "zh": "保存"
+  },
+  {
+    "id": 3608,
+    "zh": "减少亮度"
+  },
+  {
+    "id": 3609,
+    "zh": "增加亮度"
+  },
+  {
+    "id": 3610,
+    "zh": "截图"
+  },
+  {
+    "id": 3611,
+    "zh": "截图翻译",
+    "en": "Screenshot Translate"
+  },
+  {
+    "id": 3612,
+    "zh": "搜索"
+  },
+  {
+    "id": 3613,
+    "zh": "全选"
+  },
+  {
+    "id": 3614,
+    "zh": "显示桌面",
+    "en": "Show Desktop",
+    "pt": "Mostrar Área de Trabalho"
+  },
+  {
+    "id": 3615,
+    "zh": "侧壁指示灯颜色切换"
+  },
+  {
+    "id": 3616,
+    "zh": "侧壁装饰灯开关"
+  },
+  {
+    "id": 3617,
+    "zh": "侧灯模式循环"
+  },
+  {
+    "id": 3618,
+    "zh": "六键无冲"
+  },
+  {
+    "id": 3619,
+    "zh": "停止播放"
+  },
+  {
+    "id": 3620,
+    "zh": "切换配置"
+  },
+  {
+    "id": 3621,
+    "zh": "循环切换板载配置"
+  },
+  {
+    "id": 3622,
+    "zh": "切换 MAC 模式"
+  },
+  {
+    "id": 3623,
+    "zh": "切换 WIN 模式"
+  },
+  {
+    "id": 3624,
+    "zh": "关机"
+  },
+  {
+    "id": 3625,
+    "zh": "休眠"
+  },
+  {
+    "id": 3626,
+    "zh": "撤销"
+  },
+  {
+    "id": 3627,
+    "zh": "减少音量"
+  },
+  {
+    "id": 3628,
+    "zh": "增加音量"
+  },
+  {
+    "id": 3629,
+    "zh": "唤醒"
+  },
+  {
+    "id": 3630,
+    "zh": "锁win键"
+  },
+  {
+    "id": 3631,
+    "zh": "Win+S 搜索"
+  },
+  {
+    "id": 3632,
+    "zh": "发送启动命令失败",
+    "en": "Failed to send start command",
+    "pt": "Falha ao enviar comando de inicialização"
+  },
+  {
+    "id": 3633,
+    "zh": "启动命令发送成功",
+    "en": "Start command sent successfully",
+    "pt": "Comando de inicialização enviado com sucesso"
+  },
+  {
+    "id": 3634,
+    "zh": "开始固件升级...",
+    "en": "Starting firmware upgrade...",
+    "pt": "Iniciando atualização de firmware..."
+  },
+  {
+    "id": 3635,
+    "zh": "状态",
+    "en": "State",
+    "pt": "Estado"
+  },
+  {
+    "id": 3636,
+    "zh": "新话题",
+    "en": "New Topic",
+    "pt": "Novo tópico"
+  },
+  {
+    "id": 3637,
+    "zh": "保存成功",
+    "en": "Saved successfully",
+    "pt": "Salvo com sucesso"
+  },
+  {
+    "id": 3638,
+    "zh": "已关闭",
+    "en": "Off",
+    "pt": "Desligado"
+  },
+  {
+    "id": 3639,
+    "zh": "已开启",
+    "en": "On",
+    "pt": "Ligado"
+  },
+  {
+    "id": 3640,
+    "zh": "切换APP失败",
+    "en": "Failed to switch app",
+    "pt": "Falha ao alternar aplicativo"
+  },
+  {
+    "id": 3641,
+    "zh": "切换APP命令发送成功",
+    "en": "App switch command sent successfully",
+    "pt": "Comando de alternância de aplicativo enviado com sucesso"
+  },
+  {
+    "id": 3642,
+    "zh": "切换失败，ACK代码",
+    "en": "Switch failed, ACK code",
+    "pt": "Falha ao alternar, código ACK"
+  },
+  {
+    "id": 3643,
+    "zh": "切换Boot模式失败",
+    "en": "Failed to switch to Boot mode",
+    "pt": "Falha ao alternar para modo Boot"
+  },
+  {
+    "id": 3644,
+    "zh": "切换Boot模式成功，设备将重启",
+    "en": "Successfully switched to Boot mode, device will restart",
+    "pt": "Alternância para modo Boot bem-sucedida, dispositivo irá reiniciar"
+  },
+  {
+    "id": 3645,
+    "zh": "切换至FN层修改",
+    "en": "Switch to FN layer for modification",
+    "pt": "Alternar para camada FN para modificação"
+  },
+  {
+    "id": 3646,
+    "zh": "切换到Boot模式...",
+    "en": "Switching to Boot mode...",
+    "pt": "Alternando para modo Boot..."
+  },
+  {
+    "id": 3647,
+    "zh": "同步后，当前设备的设置将上传到云端，确定要同步吗？",
+    "en": "After syncing, the settings of the current device will be uploaded to the cloud. Are you sure you want to sync?",
+    "pt": "Após a sincronização, as configurações do dispositivo atual serão enviadas para a nuvem. Tem certeza que deseja sincronizar?"
+  },
+  {
+    "id": 3648,
+    "zh": "最后激活的按键会覆盖之前的按键",
+    "en": "The last activated button will overwrite the previous",
+    "pt": "O último botão ativado substituirá o anterior"
+  },
+  {
+    "id": 3649,
+    "zh": "主题",
+    "en": "Theme",
+    "pt": "Tema"
+  },
+  {
+    "id": 3650,
+    "zh": "背景模糊度",
+    "en": "Background Blur",
+    "pt": "Desfoque de Fundo"
+  },
+  {
+    "id": 3651,
+    "zh": "背景亮度",
+    "en": "Background Brightness",
+    "pt": "Brilho do Fundo"
+  },
+  {
+    "id": 3652,
+    "zh": "背景壁纸",
+    "en": "Background Wallpaper",
+    "pt": "Papel de Parede do Fundo"
+  },
+  {
+    "id": 3653,
+    "zh": "自定义基础颜色",
+    "en": "Custom Base Color",
+    "pt": "Cor Base Personalizada"
+  }
+]

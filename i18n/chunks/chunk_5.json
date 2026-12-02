@@ -1,0 +1,3102 @@
+[
+  {
+    "id": 2610,
+    "zh": "下一步",
+    "en": "Next",
+    "pt": "Próximo"
+  },
+  {
+    "id": 2611,
+    "zh": "未收到ACK应答",
+    "en": "No ACK received",
+    "pt": "Nenhuma ACK recebida"
+  },
+  {
+    "id": 2612,
+    "zh": "未选择Boot模式设备，升级已取消",
+    "en": "No Boot mode device selected, upgrade canceled",
+    "pt": "Nenhum dispositivo no modo Boot selecionado, atualização cancelada"
+  },
+  {
+    "id": 2613,
+    "zh": "暂无数据",
+    "en": "No Data",
+    "pt": "Sem Dados"
+  },
+  {
+    "id": 2614,
+    "zh": "暂无可用的固件更新",
+    "en": "No firmware updates available",
+    "pt": "Nenhuma atualização de firmware disponível"
+  },
+  {
+    "id": 2615,
+    "zh": "不再显示",
+    "en": "Don't Show Again",
+    "pt": "Não Mostrar Novamente"
+  },
+  {
+    "id": 2616,
+    "zh": "暂无更新",
+    "en": "No Updates",
+    "pt": "Sem Atualizações"
+  },
+  {
+    "id": 2617,
+    "zh": "无",
+    "en": "None",
+    "pt": "Nenhum"
+  },
+  {
+    "id": 2618,
+    "zh": "不是ACK包",
+    "en": "Not an ACK packet",
+    "pt": "Não é um pacote ACK"
+  },
+  {
+    "id": 2619,
+    "zh": "请连接设备",
+    "en": "Please connect device",
+    "pt": "Conecte o dispositivo"
+  },
+  {
+    "id": 2620,
+    "zh": "每次滚动设置的行数",
+    "en": "Number of rows per scroll",
+    "pt": "Número de linhas por rolagem"
+  },
+  {
+    "id": 2621,
+    "zh": "数字小键盘键",
+    "en": "Numeric keypad keys",
+    "pt": "Teclas do teclado numérico"
+  },
+  {
+    "id": 2622,
+    "zh": "获取验证码",
+    "en": "Obtain verification code",
+    "pt": "Obter código de verificação"
+  },
+  {
+    "id": 2623,
+    "zh": "官方商城",
+    "en": "Official mall",
+    "pt": "Loja oficial"
+  },
+  {
+    "id": 2624,
+    "zh": "应用失败",
+    "en": "Apply failed",
+    "pt": "Falha ao aplicar"
+  },
+  {
+    "id": 2625,
+    "zh": "应用配置成功",
+    "en": "Apply configuration successful",
+    "pt": "Aplicar configuração com sucesso"
+  },
+  {
+    "id": 2626,
+    "zh": "创建失败",
+    "en": "Create failed",
+    "pt": "Falha ao criar"
+  },
+  {
+    "id": 2627,
+    "zh": "配置创建成功",
+    "en": "Configuration created successfully",
+    "pt": "Configuração criada com sucesso"
+  },
+  {
+    "id": 2628,
+    "zh": "删除配置失败",
+    "en": "Delete config failed",
+    "pt": "Falha ao excluir configuração"
+  },
+  {
+    "id": 2629,
+    "zh": "正在删除配置 ...",
+    "en": "Deleting config ...",
+    "pt": "Excluindo configuração ..."
+  },
+  {
+    "id": 2630,
+    "zh": "设备配置加载失败，请重新连接后重试",
+    "en": "Failed to load device config. Please reconnect and try again.",
+    "pt": "Falha ao carregar a configuração do dispositivo. Reconecte e tente novamente."
+  },
+  {
+    "id": 2631,
+    "zh": "切换失败",
+    "en": "Switch failed",
+    "pt": "Falha ao alternar"
+  },
+  {
+    "id": 2632,
+    "zh": "切换板载配置成功",
+    "en": "Switch onboard config successful",
+    "pt": "Alternar configuração onboard com sucesso"
+  },
+  {
+    "id": 2633,
+    "zh": "板载配置{index}",
+    "en": "Onboard config {index}",
+    "pt": "Configuração onboard {index}"
+  },
+  {
+    "id": 2634,
+    "zh": "开启",
+    "en": "Open",
+    "pt": "Abrir"
+  },
+  {
+    "id": 2635,
+    "zh": "其他",
+    "en": "Other",
+    "pt": "Outro"
+  },
+  {
+    "id": 2636,
+    "zh": "其它登录方式",
+    "en": "Other login methods",
+    "pt": "Outros métodos de login"
+  },
+  {
+    "id": 2637,
+    "zh": "所有设置",
+    "en": "All settings",
+    "pt": "Todas as configurações"
+  },
+  {
+    "id": 2638,
+    "zh": "灯",
+    "en": "Light",
+    "pt": "Luz"
+  },
+  {
+    "id": 2639,
+    "zh": "光",
+    "en": "Light color",
+    "pt": "Cor da luz"
+  },
+  {
+    "id": 2640,
+    "zh": "可用更新",
+    "en": "Update available",
+    "pt": "Atualização disponível"
+  },
+  {
+    "id": 2641,
+    "zh": "其他设置",
+    "en": "Other settings",
+    "pt": "Outras configurações"
+  },
+  {
+    "id": 2642,
+    "zh": "所有",
+    "en": "All",
+    "pt": "Todos"
+  },
+  {
+    "id": 2643,
+    "zh": "继续（回车键）",
+    "en": "Continue (Enter)",
+    "pt": "Continuar (Enter)"
+  },
+  {
+    "id": 2644,
+    "zh": "保持原样",
+    "en": "Keep as is",
+    "pt": "Manter como está"
+  },
+  {
+    "id": 2645,
+    "zh": "请手动选择鼠标型号",
+    "en": "Please select the mouse model manually",
+    "pt": "Por favor, selecione o modelo do mouse manualmente"
+  },
+  {
+    "id": 2646,
+    "zh": "请勿选择错误型号，可能导致设备异常",
+    "en": "Do not select the wrong model, it may cause device errors",
+    "pt": "Não selecione o modelo incorreto, pois pode causar erros no dispositivo"
+  },
+  {
+    "id": 2647,
+    "zh": "请<span class=\\\"highlight\\\">拔出连接鼠标的数据线</span>，按照右边正确的方式进入鼠标的配对模式",
+    "en": "Please <span class=\\\"highlight\\\">unplug the mouse cable</span> and enter the mouse pairing mode according to the correct method on the right",
+    "pt": "Por favor, <span class=\\\"highlight\\\">desconecte o cabo da mouse</span> e entre no modo de emparelhamento da mouse de acordo com o método correto à direita"
+  },
+  {
+    "id": 2648,
+    "zh": "请同时按下鼠标左键、中键、右键，直至鼠标指示灯闪烁",
+    "en": "Please press the left, middle and right mouse buttons at the same time until the mouse indicator flashes",
+    "pt": "Por favor, pressione os botões esquerdo, médio e direito da mouse simultaneamente até que o indicador da mouse pisque"
+  },
+  {
+    "id": 2649,
+    "zh": "鼠标配对前, 请使用 <span class=\\\"highlight\\\">连接数据线</span> 将鼠标连接到电脑",
+    "en": "Before pairing the mouse, please connect the mouse to the computer with a <span class=\\\"highlight\\\">cable</span>",
+    "pt": "Antes de emparelhar a mouse, conecte a mouse ao computador usando um <span class=\\\"highlight\\\">cabo</span>"
+  },
+  {
+    "id": 2650,
+    "zh": "请插入<span class=\\\"highlight\\\">需要配对</span>的接收器",
+    "en": "Please insert the <span class=\\\"highlight\\\">pairing receiver</span>",
+    "pt": "Por favor, insira o <span class=\\\"highlight\\\">receptor de emparelhamento</span>"
+  },
+  {
+    "id": 2651,
+    "zh": "推荐<span class=\\\"highlight\\\">拔出无需配对的接收器</span>",
+    "en": "It is recommended to <span class=\"highlight\">unplug receivers that do not need to be paired</span>",
+    "pt": "Recomenda-se <span class=\"highlight\">desligar receptores que não precisam ser pareados</span>"
+  },
+  {
+    "id": 2652,
+    "zh": "请插入需要配对的接收器",
+    "en": "Please plug in the receiver to be paired",
+    "pt": "Por favor, plugue o receptor a ser pareado"
+  },
+  {
+    "id": 2653,
+    "zh": "请拔出鼠标连接的数据线",
+    "en": "Please unplug the mouse cable",
+    "pt": "Por favor, desconecte o cabo do mouse"
+  },
+  {
+    "id": 2654,
+    "zh": "请拔出无需配对的接收器",
+    "en": "Please unplug the receiver that does not need to be paired",
+    "pt": "Por favor, desconecte o receptor que não precisa ser pareado"
+  },
+  {
+    "id": 2655,
+    "zh": "配对中",
+    "en": "Pairing",
+    "pt": "Pareando"
+  },
+  {
+    "id": 2656,
+    "zh": "配对失败",
+    "en": "Pairing failed",
+    "pt": "Falha no pareamento"
+  },
+  {
+    "id": 2657,
+    "zh": "异常提示",
+    "en": "Error message",
+    "pt": "Mensagem de erro"
+  },
+  {
+    "id": 2658,
+    "zh": "设备初始化失败，请重试",
+    "en": "Device initialization failed, please try again",
+    "pt": "Inicialização do dispositivo falhou, por favor tente novamente"
+  },
+  {
+    "id": 2659,
+    "zh": "配对成功",
+    "en": "Pairing successful",
+    "pt": "Pareamento bem-sucedido"
+  },
+  {
+    "id": 2660,
+    "zh": "请断开所有F1系列鼠标，并保留一个2.4g接收器",
+    "en": "Please disconnect all F1 series mice and keep one 2.4g receiver",
+    "pt": "Por favor, desconecte todos os mouses da série F1 e mantenha um receptor 2.4g"
+  },
+  {
+    "id": 2661,
+    "zh": "请选择接收器",
+    "en": "Please select a receiver",
+    "pt": "Por favor, selecione um receptor"
+  },
+  {
+    "id": 2662,
+    "zh": "配对超时",
+    "en": "Pairing timeout",
+    "pt": "Tempo limite de pareamento"
+  },
+  {
+    "id": 2663,
+    "zh": "正在升级鼠标固件请勿插拔鼠标或者移动鼠标",
+    "en": "Please do not unplug or move the mouse during firmware update",
+    "pt": "Por favor, não desconecte ou mova o mouse durante a atualização do firmware"
+  },
+  {
+    "id": 2664,
+    "zh": "更新过程中，请勿插拔鼠标或移动鼠标",
+    "en": "Please do not unplug or move the mouse during update",
+    "pt": "Por favor, não desconecte ou mova o mouse durante a atualização"
+  },
+  {
+    "id": 2665,
+    "zh": "开始配对",
+    "en": "Start pairing",
+    "pt": "Iniciar pareamento"
+  },
+  {
+    "id": 2666,
+    "zh": "鼠标配对准备",
+    "en": "Mouse pairing preparation",
+    "pt": "Preparação para pareamento do mouse"
+  },
+  {
+    "id": 2667,
+    "zh": "配对工具",
+    "en": "Pairing tool",
+    "pt": "Ferramenta de pareamento"
+  },
+  {
+    "id": 2668,
+    "zh": "鼠标型号修正",
+    "en": "Mouse Model Correction",
+    "pt": "Correção de modelo de mouse"
+  },
+  {
+    "id": 2669,
+    "zh": "请选择要配对的接收器",
+    "en": "Please select the receiver to pair",
+    "pt": "Selecione o receptor para parear"
+  },
+  {
+    "id": 2670,
+    "zh": "配对键盘",
+    "en": "Pair Keyboard",
+    "pt": "Parear teclado"
+  },
+  {
+    "id": 2671,
+    "zh": "配对鼠标",
+    "en": "Pair Mouse",
+    "pt": "Parear mouse"
+  },
+  {
+    "id": 2672,
+    "zh": "请确认是否配对下方接收器",
+    "en": "Please confirm whether to pair the receiver below",
+    "pt": "Confirme se deseja parear o receptor abaixo"
+  },
+  {
+    "id": 2673,
+    "zh": "请将要配对的接收器与电脑连接",
+    "en": "Please connect the receiver to be paired to the computer",
+    "pt": "Conecte o receptor a ser pareado ao computador"
+  },
+  {
+    "id": 2674,
+    "zh": "请同时按下鼠标左键，中键，右键",
+    "en": "Please press the left, middle, and right mouse buttons simultaneously",
+    "pt": "Pressione simultaneamente os botões esquerdo, meio e direito do mouse"
+  },
+  {
+    "id": 2675,
+    "zh": "并等待鼠标指示灯闪烁",
+    "en": "And wait for the mouse indicator to flash",
+    "pt": "E aguarde o indicador do mouse piscar"
+  },
+  {
+    "id": 2676,
+    "zh": "请先加载设备",
+    "en": "Please load the device first",
+    "pt": "Carregue o dispositivo primeiro"
+  },
+  {
+    "id": 2677,
+    "zh": "需要选择接收器",
+    "en": "Receiver selection required",
+    "pt": "Selecione um receptor"
+  },
+  {
+    "id": 2678,
+    "zh": "选择需要配对的接收器后，点击继续",
+    "en": "After selecting the receiver to pair, click Continue",
+    "pt": "Após selecionar o receptor para parear, clique em Continuar"
+  },
+  {
+    "id": 2679,
+    "zh": "若识别的鼠标型号与实际不符",
+    "en": "If the identified mouse model does not match the actual one",
+    "pt": "Se o modelo de mouse identificado não corresponder ao real"
+  },
+  {
+    "id": 2680,
+    "zh": "点击此处",
+    "en": "Click Here",
+    "pt": "Clique aqui"
+  },
+  {
+    "id": 2681,
+    "zh": "因识别型号错误导致固件更新失败，可以在此手动选择实际使用的鼠标型号进行配对修正。",
+    "en": "If firmware update fails due to incorrect model identification, you can manually select the actual mouse model here for pairing correction.",
+    "pt": "Se a atualização do firmware falhar devido a identificação incorreta do modelo, você pode selecionar manualmente o modelo real do mouse aqui para corrigir o pareamento."
+  },
+  {
+    "id": 2682,
+    "zh": "请勿尝试选择错误的型号，可能会导致鼠标配对异常或变砖。",
+    "en": "Do not attempt to select the wrong model; it may cause mouse pairing issues or bricking.",
+    "pt": "Não tente selecionar o modelo errado, pois pode causar problemas de pareamento ou render o mouse inutilizável."
+  },
+  {
+    "id": 2683,
+    "zh": "请插入需要配对的F1接收器",
+    "en": "Please insert the F1 receiver to be paired",
+    "pt": "Insira o receptor F1 a ser pareado"
+  },
+  {
+    "id": 2684,
+    "zh": "请拔出无需配对的F1接收器",
+    "en": "Please unplug the unnecessary F1 receiver",
+    "pt": "Desconecte o receptor F1 não necessário"
+  },
+  {
+    "id": 2685,
+    "zh": "请拔出F1鼠标连接的数据线",
+    "en": "Please unplug the USB cable connected to the F1 mouse",
+    "pt": "Desconecte o cabo USB conectado ao mouse F1"
+  },
+  {
+    "id": 2686,
+    "zh": "粘贴",
+    "en": "Paste",
+    "pt": "Colar"
+  },
+  {
+    "id": 2687,
+    "zh": "恢复出厂设置",
+    "en": "Factory Reset",
+    "pt": "Redefinição de Fábrica"
+  },
+  {
+    "id": 2688,
+    "zh": "重置键盘所有设置至出厂状态，请谨慎操作",
+    "en": "Reset all keyboard settings to factory defaults, please proceed with caution",
+    "pt": "Redefine todas as configurações do teclado para as padrões de fábrica, por favor proceda com cuidado"
+  },
+  {
+    "id": 2689,
+    "zh": "灯光亮度-",
+    "en": "Brightness -",
+    "pt": "Brilho da Luz -"
+  },
+  {
+    "id": 2690,
+    "zh": "灯光亮度+",
+    "en": "Brightness +",
+    "pt": "Brilho da Luz +"
+  },
+  {
+    "id": 2691,
+    "zh": "灯光模式向前切换",
+    "en": "Next Light Mode",
+    "pt": "Próximo Modo de Luz"
+  },
+  {
+    "id": 2692,
+    "zh": "灯光模式切换",
+    "en": "Switch Light Mode",
+    "pt": "Alternar Modo de Luz"
+  },
+  {
+    "id": 2693,
+    "zh": "灯效速度+",
+    "en": "Light Speed +",
+    "pt": "Velocidade do Efeito de Luz +"
+  },
+  {
+    "id": 2694,
+    "zh": "切换MAC模式",
+    "en": "Switch to Mac Mode",
+    "pt": "Alternar para Modo Mac"
+  },
+  {
+    "id": 2695,
+    "zh": "切换WIN模式",
+    "en": "Switch to Win Mode",
+    "pt": "Alternar para Modo Win"
+  },
+  {
+    "id": 2696,
+    "zh": "(Tips：需二代轴且配合最新驱动及固件MCU1,MCU2最新版本才能开启使用)启用时,触底始终视为触发，防止晃动产生的行程变化导致按键错误重置",
+    "en": "(Tips: Requires Gen 2 switches and配合最新驱动及固件MCU1,MCU2最新版本才能开启使用)When enabled, hitting bottom is always treated as a trigger, preventing incorrect key resetting caused by stroke changes from shaking"
+  },
+  {
+    "id": 2697,
+    "zh": "触底时始终触发模式",
+    "en": "Always Trigger Mode on Bottom-Out",
+    "pt": "Modo de Gatilho Sempre ao Toque no Fundo"
+  },
+  {
+    "id": 2698,
+    "zh": "防止极限性能下桌面抖动误触发或轴体公差造成的误触或断触，提高键盘稳定性。",
+    "en": "Prevents accidental triggering from desktop shaking under extreme performance or mis/miss triggers caused by switch tolerances, improves keyboard stability",
+    "pt": "Evita acionamentos acidentais por tremor da mesa em desempenho extremo ou acionamentos errados/interrompidos causados por tolerâncias de eixos, melhora estabilidade do teclado"
+  },
+  {
+    "id": 2699,
+    "zh": "防止极限性能下桌面抖动误触发或轴体公差可能造成至多0.1mm的行程公差，开启后，优化底部按键算法，补足行程差值，提高键盘稳定性。",
+    "en": "Prevents accidental triggering from desktop shaking under extreme performance or up to 0.1mm switch tolerances, when enabled, optimizes bottom key algorithm, supplements stroke difference, improves keyboard stability",
+    "pt": "Evita acionamentos acidentais por tremor da mesa em desempenho extremo ou até 0.1mm de tolerância de eixos, quando ativado, otimiza algoritmo das teclas inferiores, complementa diferença de curso, melhora estabilidade"
+  },
+  {
+    "id": 2700,
+    "zh": "防误触模式",
+    "en": "Anti-Accidental Touch Mode",
+    "pt": "Modo Anti-Touch Accidental"
+  },
+  {
+    "id": 2701,
+    "zh": "交换WASD开启后，将切换WASD按键和方向键",
+    "en": "When Exchange WASD is enabled, it swaps the WASD keys and arrow keys",
+    "pt": "Quando Exchange WASD é ativado, troca as teclas WASD e as teclas de seta"
+  },
+  {
+    "id": 2702,
+    "zh": "交换WASD",
+    "en": "Exchange WASD",
+    "pt": "Trocar WASD"
+  },
+  {
+    "id": 2703,
+    "zh": "SMART SPEED X可优化您的键盘输入速度。启用后,每次按键都会尽可能快地响应。",
+    "en": "SMART SPEED X optimizes your keyboard input speed. When enabled, each key responds as quickly as possible.",
+    "pt": "SMART SPEED X otimiza a velocidade de entrada do teclado. Quando ativado, cada tecla responde o mais rápido possível."
+  },
+  {
+    "id": 2704,
+    "zh": "在Windows系统下如果切换为MAC模式，将对调WIN和ALT键，F1-F12为多媒体按键，FN+F1-F12为F1-F12的常规输入",
+    "en": "When switching to MAC mode on Windows, the WIN and ALT keys are swapped, F1-F12 are multimedia keys, and FN+F1-F12 is the normal input for F1-F12",
+    "pt": "Ao alternar para o modo MAC no Windows, as teclas WIN e ALT são trocadas, F1-F12 são teclas multimídia, e FN+F1-F12 é a entrada normal de F1-F12"
+  },
+  {
+    "id": 2705,
+    "zh": "切换Mac模式后，会将默认层切换到MacOS Base",
+    "en": "After switching to Mac mode, the default layer will switch to MacOS Base",
+    "pt": "Após alternar para o modo Mac, a camada padrão será alterada para MacOS Base"
+  },
+  {
+    "id": 2706,
+    "zh": "切换为MAC模式",
+    "en": "Switch to MAC Mode",
+    "pt": "Alternar para modo MAC"
+  },
+  {
+    "id": 2707,
+    "zh": "Mac/Win模式",
+    "en": "Mac/Win Mode",
+    "pt": "Modo Mac/Win"
+  },
+  {
+    "id": 2708,
+    "zh": "切换为Win/Mac模式",
+    "en": "Switch to Win/Mac Mode",
+    "pt": "Alternar para modo Win/Mac"
+  },
+  {
+    "id": 2709,
+    "zh": "切换为Win模式",
+    "en": "Switch to Win Mode",
+    "pt": "Alternar para modo Win"
+  },
+  {
+    "id": 2710,
+    "zh": "开启{name}超低延迟模式，注意搭配原装轴使用",
+    "en": "Enable {name} Ultra Low Latency mode, please use original switches",
+    "pt": "Ative o modo Ultra Baixa Latência do {name}, preste atenção em usar os interruptores originais"
+  },
+  {
+    "id": 2711,
+    "zh": "开启后，win键将被锁定无法使用，防止游戏中误触",
+    "en": "When enabled, the Win key is locked and cannot be used to prevent accidental presses during games",
+    "pt": "Quando ativado, a tecla Win é bloqueada e não pode ser usada para evitar pressões acidentais durante jogos"
+  },
+  {
+    "id": 2712,
+    "zh": "开启后，将由全键无冲切换为6键无冲，适配特殊场景",
+    "en": "When enabled, switches from full-key anti-ghosting to 6-key anti-ghosting to adapt to special scenarios",
+    "pt": "Quando ativado, alterna do anti-ghosting de todas as teclas para o anti-ghosting de 6 teclas, adaptando-se a cenários especiais"
+  },
+  {
+    "id": 2713,
+    "zh": "启用WASD切换后，WASD将与方向键交换",
+    "en": "When WASD switch is enabled, WASD swaps with the arrow keys",
+    "pt": "Após habilitar a troca WASD, WASD troca com as teclas de seta"
+  },
+  {
+    "id": 2714,
+    "zh": "切换到适配MacOS的键位布局",
+    "en": "Switch to the keyboard layout adapted for MacOS",
+    "pt": "Alternar para o layout do teclado adaptado para MacOS"
+  },
+  {
+    "id": 2715,
+    "zh": "锁定键盘",
+    "en": "Lock Keyboard",
+    "pt": "Bloquear teclado"
+  },
+  {
+    "id": 2716,
+    "zh": "开启AI算法优化轴体公差导致的断触问题",
+    "en": "Enable AI algorithm to optimize contact failure due to switch tolerance",
+    "pt": "Ativar algoritmo AI para otimizar falhas de contato por tolerância do eixo"
+  },
+  {
+    "id": 2717,
+    "zh": "{name} X超低延迟",
+    "en": "{name} X Ultra Low Latency",
+    "pt": "{name} X Latência Ultra Baixa"
+  },
+  {
+    "id": 2718,
+    "zh": "Win键锁定",
+    "en": "Win Key Lock",
+    "pt": "Bloquear tecla Win"
+  },
+  {
+    "id": 2719,
+    "zh": "切换为6键无冲",
+    "en": "Switch to 6 Key N-Key Rollover",
+    "pt": "Mudar para 6 teclas sem conflito"
+  },
+  {
+    "id": 2720,
+    "zh": "交换 WASD",
+    "en": "Exchange WASD",
+    "pt": "Trocar WASD"
+  },
+  {
+    "id": 2721,
+    "zh": "MAC模式",
+    "en": "MAC Mode",
+    "pt": "Modo MAC"
+  },
+  {
+    "id": 2722,
+    "zh": "键盘锁定",
+    "en": "Keyboard Lock",
+    "pt": "Bloquear teclado"
+  },
+  {
+    "id": 2723,
+    "zh": "性能固件",
+    "en": "Performance Firmware",
+    "pt": "Firmware de Desempenho"
+  },
+  {
+    "id": 2724,
+    "zh": "性能/功耗",
+    "en": "Performance/Power Consumption",
+    "pt": "Desempenho/Consumo de Energia"
+  },
+  {
+    "id": 2725,
+    "zh": "确定要重置配置吗？",
+    "en": "Are you sure you want to reset the configuration?",
+    "pt": "Tem certeza que deseja redefinir a configuração?"
+  },
+  {
+    "id": 2726,
+    "zh": "重置配置",
+    "en": "Reset Configuration",
+    "pt": "Redefinir Configuração"
+  },
+  {
+    "id": 2727,
+    "zh": "性能设置",
+    "en": "Performance Settings",
+    "pt": "Configurações de Desempenho"
+  },
+  {
+    "id": 2728,
+    "zh": "交换WASD开启后，将切换WASD按和方向键",
+    "en": "When Exchange WASD is on, swap WASD and arrow keys",
+    "pt": "Quando troca WASD é ativada, troca WASD e teclas direcionais"
+  },
+  {
+    "id": 2729,
+    "zh": "长按3S恢复出厂设置",
+    "en": "Long press to restore factory settings",
+    "pt": "Pressione longamente para restaurar configurações de fábrica"
+  },
+  {
+    "id": 2730,
+    "zh": "个人中心",
+    "en": "Personal Center",
+    "pt": "Centro Pessoal"
+  },
+  {
+    "id": 2731,
+    "zh": "物理键自定义",
+    "en": "Physical Key Customization",
+    "pt": "Customização de Tecla Física"
+  },
+  {
+    "id": 2732,
+    "zh": "物理键",
+    "en": "Physical Keys",
+    "pt": "Teclas Físicas"
+  },
+  {
+    "id": 2733,
+    "zh": "高级键开关:拨动开关选择启用（左）/关闭（右）高级键【RS、SOCD、OKS】选项",
+    "en": "Advanced Key Switches: Toggle switch to enable (left)/disable (right) advanced key [RS, SOCD, OKS] options",
+    "pt": "Interruptores de tecla avançados: Alternar interruptor para habilitar (esquerda)/desabilitar (direita) opções de tecla avançada [RS, SOCD, OKS]"
+  },
+  {
+    "id": 2734,
+    "zh": "禁用物理按键：禁用该实体拨动开关",
+    "en": "Disable Physical Key: Disable this physical toggle switch",
+    "pt": "Desativar tecla física : Desativa este interruptor físico"
+  },
+  {
+    "id": 2735,
+    "zh": "竞技模式:回报率调至8K 切换至游戏模式的预设板载",
+    "en": "Competitive Mode: Polling rate set to 8K, switch to pre‑set onboard of Game Mode",
+    "pt": "Modo competitivo: Taxa de polling ajustada para 8K, alterna para a configuração pré-definida onboard do modo de jogo"
+  },
+  {
+    "id": 2736,
+    "zh": "RT模式下，物理拨动开关将控制RT键",
+    "en": "In RT Mode, physical toggle switch will control RT key",
+    "pt": "No modo RT, o interruptor físico controla a tecla RT"
+  },
+  {
+    "id": 2737,
+    "zh": "选手配置",
+    "en": "Player Configuration",
+    "pt": "Configuração do jogador"
+  },
+  {
+    "id": 2738,
+    "zh": "请输入键盘按键",
+    "en": "Please input a keyboard key",
+    "pt": "Por favor, digite uma tecla do teclado"
+  },
+  {
+    "id": 2739,
+    "zh": "作者",
+    "en": "Author",
+    "pt": "Author"
+  },
+  {
+    "id": 2740,
+    "zh": "下载次数",
+    "en": "Downloads",
+    "pt": "Downloads"
+  },
+  {
+    "id": 2741,
+    "zh": "下载次数：{n} 次",
+    "en": "Downloads: {n}",
+    "pt": "Downloads: {n}"
+  },
+  {
+    "id": 2742,
+    "zh": "图片无法加载",
+    "en": "Image failed to load",
+    "pt": "Image failed to load"
+  },
+  {
+    "id": 2743,
+    "zh": "下一张",
+    "en": "Next image",
+    "pt": "Next image"
+  },
+  {
+    "id": 2744,
+    "zh": "上一张",
+    "en": "Previous image",
+    "pt": "Previous image"
+  },
+  {
+    "id": 2745,
+    "zh": "已安装版本",
+    "en": "Installed version",
+    "pt": "Installed version"
+  },
+  {
+    "id": 2746,
+    "zh": "已安装：{ver}",
+    "en": "Installed: {ver}",
+    "pt": "Installed: {ver}"
+  },
+  {
+    "id": 2747,
+    "zh": "正在加载详情…",
+    "en": "Loading details…",
+    "pt": "Loading details…"
+  },
+  {
+    "id": 2748,
+    "zh": "概述",
+    "en": "Overview",
+    "pt": "Overview"
+  },
+  {
+    "id": 2749,
+    "zh": "详情",
+    "en": "Details",
+    "pt": "Details"
+  },
+  {
+    "id": 2750,
+    "zh": "隐私",
+    "en": "Privacy",
+    "pt": "Privacy"
+  },
+  {
+    "id": 2751,
+    "zh": "大小",
+    "en": "Size",
+    "pt": "Size"
+  },
+  {
+    "id": 2752,
+    "zh": "大小：{size}",
+    "en": "Size: {size}",
+    "pt": "Size: {size}"
+  },
+  {
+    "id": 2753,
+    "zh": "最近更新",
+    "en": "Last updated",
+    "pt": "Last updated"
+  },
+  {
+    "id": 2754,
+    "zh": "上次更新日期：{date}",
+    "en": "Last updated: {date}",
+    "pt": "Last updated: {date}"
+  },
+  {
+    "id": 2755,
+    "zh": "版本",
+    "en": "Version",
+    "pt": "Version"
+  },
+  {
+    "id": 2756,
+    "zh": "版本：v{version}",
+    "en": "Version: v{version}",
+    "pt": "Version: v{version}"
+  },
+  {
+    "id": 2757,
+    "zh": "下载配置",
+    "en": "Download Config",
+    "pt": "Baixar configuração"
+  },
+  {
+    "id": 2758,
+    "zh": "{n} 次下载",
+    "en": "{n} Downloads",
+    "pt": "{n} downloads"
+  },
+  {
+    "id": 2759,
+    "zh": "试试其他分类，或前往「全部」浏览。",
+    "en": "Try another category or browse All.",
+    "pt": "Try another category or browse All."
+  },
+  {
+    "id": 2760,
+    "zh": "该分类下暂无插件",
+    "en": "No plugins in this category",
+    "pt": "No plugins in this category"
+  },
+  {
+    "id": 2761,
+    "zh": "仅展示当前设备下的安装插件",
+    "en": "Only plugins installed on this device are shown here.",
+    "pt": "Only plugins installed on this device are shown here."
+  },
+  {
+    "id": 2762,
+    "zh": "暂无已安装插件",
+    "en": "No installed plugins yet",
+    "pt": "No installed plugins yet"
+  },
+  {
+    "id": 2763,
+    "zh": "暂无市场插件；已安装的条目可在「已安装」中查看。",
+    "en": "No plugins in the market; items you installed appear under Installed.",
+    "pt": "No plugins in the market; items you installed appear under Installed."
+  },
+  {
+    "id": 2764,
+    "zh": "暂无插件",
+    "en": "No plugins",
+    "pt": "No plugins"
+  },
+  {
+    "id": 2765,
+    "zh": "开源库声明",
+    "en": "Open Source Library Statement",
+    "pt": "Declaração de biblioteca open source"
+  },
+  {
+    "id": 2766,
+    "zh": "申请VIA设备支持",
+    "en": "Request VIA Device Support",
+    "pt": "Solicitar suporte a dispositivo VIA"
+  },
+  {
+    "id": 2767,
+    "zh": "加载中…",
+    "en": "Loading…",
+    "pt": "Loading…"
+  },
+  {
+    "id": 2768,
+    "zh": "无更多数据",
+    "en": "No more items",
+    "pt": "No more items"
+  },
+  {
+    "id": 2769,
+    "zh": "管理配置",
+    "en": "Manage",
+    "pt": "Manage"
+  },
+  {
+    "id": 2770,
+    "zh": "划词功能未开启，无法打开设置。请在环境配置中开启划词功能。",
+    "en": "Floating selection is disabled. Enable it in environment config to open settings.",
+    "pt": "Floating selection is disabled. Enable it in environment config to open settings."
+  },
+  {
+    "id": 2771,
+    "zh": "该插件暂无独立配置页。",
+    "en": "This plugin has no configuration page yet.",
+    "pt": "This plugin has no configuration page yet."
+  },
+  {
+    "id": 2772,
+    "zh": "系统快捷指令界面尚未就绪，请稍候再试或重新安装插件。",
+    "en": "The system shortcut page is not ready yet. Please try again later or reinstall the plugin.",
+    "pt": "A página de atalhos do sistema ainda não está pronta. Tente novamente mais tarde ou reinstale o plugin."
+  },
+  {
+    "id": 2773,
+    "zh": "正在打开…",
+    "en": "Opening…"
+  },
+  {
+    "id": 2774,
+    "zh": "暂无开源组件说明，请稍后再试或联系运营在后台配置。",
+    "en": "No open-source notices yet. Please try again later or ask ops to configure them in the admin.",
+    "pt": "No open-source notices yet. Please try again later or ask ops to configure them in the admin."
+  },
+  {
+    "id": 2775,
+    "zh": "正在加载…",
+    "en": "Loading…",
+    "pt": "Loading…"
+  },
+  {
+    "id": 2776,
+    "zh": "以下为开发者关于数据处理的说明。请仔细阅读。开发者声明：不会将您的数据出售给第三方；不会将数据用于与插件核心功能无关的目的；不会将数据用于信贷等场景。",
+    "en": "Developer notice on data handling. Please read carefully. The developer states: your data will not be sold to third parties; will not be used for purposes unrelated to the plugin’s core features; will not be used for credit or similar scenarios.",
+    "pt": "Developer notice on data handling. Please read carefully. The developer states: your data will not be sold to third parties; will not be used for purposes unrelated to the plugin’s core features; will not be used for credit or similar scenarios."
+  },
+  {
+    "id": 2777,
+    "zh": "问题反馈",
+    "en": "Problem Feedback",
+    "pt": "Feedback de problemas"
+  },
+  {
+    "id": 2778,
+    "zh": "移除",
+    "en": "Remove",
+    "pt": "Remover"
+  },
+  {
+    "id": 2779,
+    "zh": "已从列表移除，但删除本地插件文件失败：{err}",
+    "en": "Removed from the list, but failed to delete local plugin files: {err}",
+    "pt": "Removed from the list, but failed to delete local plugin files: {err}"
+  },
+  {
+    "id": 2780,
+    "zh": "卸载中",
+    "en": "Removing",
+    "pt": "Removing"
+  },
+  {
+    "id": 2781,
+    "zh": "示例插件说明：用于在浏览器中展示与追踪相关数据（如 ATA/ETA 等），具体能力以实际发布版本为准。",
+    "en": "Sample Plugin Description: Used to display and track related data (such as ATA/ETA etc.) in browser. Actual capabilities subject to the released version.",
+    "pt": "Descrição do plugin de exemplo : Usado para exibir e monitorar dados relacionados (como ATA/ETA, etc.) no navegador. As capacidades concretas dependem da versão lançada."
+  },
+  {
+    "id": 2782,
+    "zh": "鼠标示例插件",
+    "en": "Mouse Sample Plugin",
+    "pt": "Exemplo de plugin de mouse"
+  },
+  {
+    "id": 2783,
+    "zh": "键盘侧配置扩展示例，用于演示列表中的「下载中」状态与进度展示。",
+    "en": "Keyboard Side Configuration Expansion Example, used to demonstrate the \"Downloading\" status and progress display in the list.",
+    "pt": "Exemplo de extensão de configuração do lado do teclado, usado para demonstrar o status de “Baixando” e a exibição de progresso na lista."
+  },
+  {
+    "id": 2784,
+    "zh": "键盘示例插件",
+    "en": "Keyboard Sample Plugin",
+    "pt": "Exemplo de plugin de teclado"
+  },
+  {
+    "id": 2785,
+    "zh": "系统工具类示例插件，用于演示已安装状态下的移除与开关。",
+    "en": "System tools sample plugin, used to demonstrate removal and toggle in installed state.",
+    "pt": "Plugin de exemplo de ferramentas do sistema, usado para demonstrar a remoção e alternância no estado instalado."
+  },
+  {
+    "id": 2786,
+    "zh": "系统工具示例",
+    "en": "System Tools Sample",
+    "pt": "Exemplo de Ferramentas do Sistema"
+  },
+  {
+    "id": 2787,
+    "zh": "桌面插件",
+    "en": "Desktop Plugin",
+    "pt": "Plugin de Desktop"
+  },
+  {
+    "id": 2788,
+    "zh": "已安装",
+    "en": "Installed",
+    "pt": "Instalado"
+  },
+  {
+    "id": 2789,
+    "zh": "系统工具",
+    "en": "System Tools",
+    "pt": "Ferramentas do Sistema"
+  },
+  {
+    "id": 2790,
+    "zh": "更新中",
+    "en": "Updating",
+    "pt": "Updating"
+  },
+  {
+    "id": 2791,
+    "zh": "轮询率",
+    "en": "Polling Rate",
+    "pt": "Taxa de Polling"
+  },
+  {
+    "id": 2792,
+    "zh": "设置键盘与电脑间的通信频率。<span style='color: var(--color-text-head-100);'>数值越高，延迟越低，但功耗越高。</span>高轮询率对CPU和内存有一定要求，低配电脑可能出现卡顿或无法达到预设值。",
+    "en": "Sets the communication frequency between keyboard and computer.<span style='color: var(--color-text-head-100);'>Higher value means lower latency but higher power consumption.</span> High polling rate requires certain CPU and memory resources; low-end computers may experience lag or fail to reach the preset value.",
+    "pt": "Configura a frequência de comunicação entre o teclado e o computador.<span style='color: var(--color-text-head-100);'>Quanto maior o valor, menor a latência, mas maior o consumo de energia.</span> Taxas de polling elevadas requerem certos recursos de CPU e memória; computadores de baixa performance podem apresentar lag ou não atingir o valor pré-definido."
+  },
+  {
+    "id": 2793,
+    "zh": "设置键盘与电脑通信频率，提高轮询率可以降低延迟，但会增加部分功耗。",
+    "en": "Sets the communication frequency between keyboard and computer. Increasing polling rate reduces latency but increases some power consumption.",
+    "pt": "Configura a frequência de comunicação entre o teclado e o computador. Aumentar a taxa de polling reduz a latência, mas aumenta o consumo de energia em parte."
+  },
+  {
+    "id": 2794,
+    "zh": "请断开所有键盘设备，并保留一台需要升级的设备进行升级",
+    "en": "Please disconnect all keyboard devices and keep only one device to upgrade.",
+    "pt": "Por favor, desconecte todos os dispositivos de teclado e mantenha apenas um dispositivo para atualizar."
+  },
+  {
+    "id": 2795,
+    "zh": "确认",
+    "en": "Confirm",
+    "pt": "Confirmar"
+  },
+  {
+    "id": 2796,
+    "zh": "确定恢复此按键?",
+    "en": "Restore this button?",
+    "pt": "Restaurar este botão?"
+  },
+  {
+    "id": 2797,
+    "zh": "下载提示",
+    "en": "Download Tips",
+    "pt": "Dicas de Download"
+  },
+  {
+    "id": 2798,
+    "zh": "下载失败",
+    "en": "Download Failed",
+    "pt": "Download Falhou"
+  },
+  {
+    "id": 2799,
+    "zh": "固件下载中断，请检查网络环境是否异常",
+    "en": "Firmware download interrupted, please check network status",
+    "pt": "Download do firmware interrompido, verifique o status da rede"
+  },
+  {
+    "id": 2800,
+    "zh": "下载失败请稍后重试...",
+    "en": "Download failed, please try again later...",
+    "pt": "Download falhou, tente novamente mais tarde..."
+  },
+  {
+    "id": 2801,
+    "zh": "正在升级固件请勿插拔键盘或者移动键盘",
+    "en": "Do not unplug or move the keyboard during firmware upgrade",
+    "pt": "Não desconecte ou mova o teclado durante a atualização do firmware"
+  },
+  {
+    "id": 2802,
+    "zh": "正在升级固件请勿插拔键盘接收器或者移动键盘",
+    "en": "Do not unplug receiver or move keyboard during firmware upgrade",
+    "pt": "Não desconecte o receptor ou mova o teclado durante a atualização do firmware"
+  },
+  {
+    "id": 2803,
+    "zh": "我就要改",
+    "en": "I have to change",
+    "pt": "Eu preciso mudar"
+  },
+  {
+    "id": 2804,
+    "zh": "连接提示",
+    "en": "Connection Tips",
+    "pt": "Dicas de Conexão"
+  },
+  {
+    "id": 2805,
+    "zh": "确定恢复所有默认按键?",
+    "en": "Are you sure to restore all default keys?",
+    "pt": "Tem certeza de restaurar todas as teclas padrão?"
+  },
+  {
+    "id": 2806,
+    "zh": "是否确认退出？",
+    "en": "Are you sure to exit?",
+    "pt": "Tem certeza de sair?"
+  },
+  {
+    "id": 2807,
+    "zh": "1000Hz以上轮询率必须开启性能模式\n",
+    "en": "Performance mode must be enabled for polling rate above 1000Hz\n",
+    "pt": "Modo de desempenho deve ser ativado para taxa de polling acima de 1000Hz\n"
+  },
+  {
+    "id": 2808,
+    "zh": "下载新固件",
+    "en": "Download new firmware",
+    "pt": "Baixar novo firmware"
+  },
+  {
+    "id": 2809,
+    "zh": "好的",
+    "en": "OK",
+    "pt": "OK"
+  },
+  {
+    "id": 2810,
+    "zh": "确认开启",
+    "en": "Confirm to enable",
+    "pt": "Confirmar Ativação"
+  },
+  {
+    "id": 2811,
+    "zh": "保持有线连接状态；\n并拔出其他的有线键盘；\n更新过程中，请勿拔插键盘或移动键盘",
+    "en": "Keep wired connection;\nand unplug other wired keyboards;\nDuring update, do not unplug or move the keyboard",
+    "pt": "Mantenha a conexão cabo;\nDesconecte outros teclados filiados;\nNão desconecte ou mova o teclado durante a atualização"
+  },
+  {
+    "id": 2812,
+    "zh": "立即更新",
+    "en": "Update now",
+    "pt": "Atualizar agora"
+  },
+  {
+    "id": 2813,
+    "zh": "仅{msg}及以上版本支持该功能",
+    "en": "Only supported on {msg} version and above",
+    "pt": "Apenas {msg} e versões posteriores suportam essa função"
+  },
+  {
+    "id": 2814,
+    "zh": "请先在键盘上更换轴体，再将已更换轴体切换为下方对应的轴体。设置完成后，需重新轴体校准，避免轴体类型差异带来的影响",
+    "en": "Please replace the shaft on the keyboard first, then switch to the corresponding shaft below. After the settings are complete, you need to re-calibrate the shaft to avoid the influence of shaft type differences",
+    "pt": "Por favor, substitua primeiro o eixo do teclado e depois alterne para o eixo correspondente abaixo. Após a configuração, você precisará recalibrar o eixo para evitar a influência de diferenças de tipo de eixo"
+  },
+  {
+    "id": 2815,
+    "zh": "准备升级...",
+    "en": "Preparing Upgrade...",
+    "pt": "Preparando atualização..."
+  },
+  {
+    "id": 2816,
+    "zh": "当前处于冠军预设模式，无法修改磁轴行程。若需要修改，请切换回\"自定义\"选项",
+    "en": "Currently in Champion Preset mode, the magnetic axis travel cannot be modified. If you need to modify it, please switch back to the \"Custom\" option",
+    "pt": "Atualmente, o modo Champion Preset está ativado e o deslocamento do eixo magnético não pode ser modificado. Se precisar modificar, por favor, alterne de volta para a opção \"Custom\""
+  },
+  {
+    "id": 2817,
+    "zh": "应用成功后，现有的配置参数将会被覆盖且无法恢复。同时将无法修改磁轴行程，若需要修改，请切换回\"自定义\"选项",
+    "en": "After successful application, existing configuration parameters will be overwritten and cannot be restored. At the same time, the magnetic axis travel cannot be modified. If you need to modify it, please switch back to the \"Custom\" option",
+    "pt": "Após a aplicação bem-sucedida, os parâmetros de configuração existentes serão substituídos e não poderão ser recuperados. Além disso, o deslocamento do eixo magnético não poderá ser modificado. Se precisar modificar, por favor, alterne de volta para a opção \"Custom\""
+  },
+  {
+    "id": 2818,
+    "zh": "预设",
+    "en": "Preset",
+    "pt": "Predefinido"
+  },
+  {
+    "id": 2819,
+    "zh": "长按5秒重新校准",
+    "en": "Press and hold for 5 seconds to recalibrate",
+    "pt": "Mantenha pressionado por 5 segundos para recalibrar"
+  },
+  {
+    "id": 2820,
+    "zh": "上一步",
+    "en": "Previous",
+    "pt": "Anterior"
+  },
+  {
+    "id": 2821,
+    "zh": "隐私政策",
+    "en": "Privacy Policy",
+    "pt": "Política de Privacidade"
+  },
+  {
+    "id": 2822,
+    "zh": "处理中...",
+    "en": "Processing...",
+    "pt": "Processando..."
+  },
+  {
+    "id": 2823,
+    "zh": "加载进度长时间未更新，如页面无响应可尝试刷新",
+    "en": "Progress has not updated for a while. If the page is unresponsive, try refreshing.",
+    "pt": "O progresso não é atualizado há muito tempo. Se a página não responder, tente atualizar"
+  },
+  {
+    "id": 2824,
+    "zh": "刷新页面",
+    "en": "Refresh Page",
+    "pt": "Atualizar página"
+  },
+  {
+    "id": 2825,
+    "zh": "请阅读并勾选协议",
+    "en": "Please read and accept the agreement",
+    "pt": "Por favor, leia e aceite o contrato"
+  },
+  {
+    "id": 2826,
+    "zh": "接收超时",
+    "en": "Receive Timeout",
+    "pt": "Tempo limite de recebimento"
+  },
+  {
+    "id": 2827,
+    "zh": "推荐使用客户端，更新更稳定",
+    "en": "It is recommended to use the client for more stable updates",
+    "pt": "Recomendamos usar o cliente para atualizações mais estáveis"
+  },
+  {
+    "id": 2828,
+    "zh": "刷新",
+    "en": "Refresh",
+    "pt": "Atualizar"
+  },
+  {
+    "id": 2829,
+    "zh": "组合键是一个或多个修饰键（例如 Ctrl、Shift）和一个普通按键的组合",
+    "en": "A combination key is a combination of one or more modifiers (such as Ctrl, Shift) and a normal key",
+    "pt": "Uma tecla combinada é uma combinação de um ou mais modificadores (como Ctrl, Shift) e uma tecla normal"
+  },
+  {
+    "id": 2830,
+    "zh": "编辑层",
+    "en": "Edit Layer",
+    "pt": "Editar Camada"
+  },
+  {
+    "id": 2831,
+    "zh": "FN层",
+    "en": "FN Layer",
+    "pt": "FN Camada"
+  },
+  {
+    "id": 2832,
+    "zh": "选中后，变为修改对应层的按键功能",
+    "en": "After selection, you will modify the key functions of the corresponding layer",
+    "pt": "Após a seleção, você modificará as funções das teclas da camada correspondente"
+  },
+  {
+    "id": 2833,
+    "zh": "单击/长按",
+    "en": "Click/ Hold",
+    "pt": "Clique / Manter"
+  },
+  {
+    "id": 2834,
+    "zh": "长按",
+    "en": "Long Press",
+    "pt": "Pressão Longa"
+  },
+  {
+    "id": 2835,
+    "zh": "可以将一个按键更改为，按压为一种按键，单击为另一种按键",
+    "en": "You can change one key to act as one key when pressed and another when clicked",
+    "pt": "Você pode alterar uma tecla para funcionar como uma tecla quando pressionada e outra quando clicada"
+  },
+  {
+    "id": 2836,
+    "zh": "单击",
+    "en": "Click",
+    "pt": "Clique"
+  },
+  {
+    "id": 2837,
+    "zh": "请先选择需要重新映射的按键",
+    "en": "Please select the key to remap first",
+    "pt": "Por favor, selecione a tecla para remapear primeiro"
+  },
+  {
+    "id": 2838,
+    "zh": "单击按键需要是普通键",
+    "en": "The click key must be a normal key",
+    "pt": "A tecla de clique deve ser uma tecla normal"
+  },
+  {
+    "id": 2839,
+    "zh": "请先选择快捷键",
+    "en": "Please select the shortcut key first",
+    "pt": "Por favor, selecione a tecla de atalho primeiro"
+  },
+  {
+    "id": 2840,
+    "zh": "请先选择按键",
+    "en": "Please select the key first",
+    "pt": "Por favor, selecione a tecla primeiro"
+  },
+  {
+    "id": 2841,
+    "zh": "普通改键",
+    "en": "Normal Remapping",
+    "pt": "Remapeamento Normal"
+  },
+  {
+    "id": 2842,
+    "zh": "普通层",
+    "en": "Normal Layer",
+    "pt": "Camada Normal"
+  },
+  {
+    "id": 2843,
+    "zh": "可以修改按键为系统、键盘、特殊按键",
+    "en": "You can change keys to system, keyboard, or special keys",
+    "pt": "Você pode alterar teclas para teclas de sistema, teclado ou especiais"
+  },
+  {
+    "id": 2844,
+    "zh": "恢复所有默认按键",
+    "en": "Restore All Default Keys",
+    "pt": "Restaurar Todas as Teclas Padrão"
+  },
+  {
+    "id": 2845,
+    "zh": "重命名",
+    "en": "Rename",
+    "pt": "Renomear"
+  },
+  {
+    "id": 2846,
+    "zh": "重置",
+    "en": "Reset",
+    "pt": "Redefinir"
+  },
+  {
+    "id": 2847,
+    "zh": "正在重置",
+    "en": "Resetting",
+    "pt": "Redefinindo"
+  },
+  {
+    "id": 2848,
+    "zh": "正在重置，请稍候...",
+    "en": "Resetting, please wait...",
+    "pt": "Redefinindo, por favor aguarde..."
+  },
+  {
+    "id": 2849,
+    "zh": "立即重启",
+    "en": "Restart Now",
+    "pt": "Reiniciar agora"
+  },
+  {
+    "id": 2850,
+    "zh": "还原",
+    "en": "Restore",
+    "pt": "Restaurar"
+  },
+  {
+    "id": 2851,
+    "zh": "请谨慎操作",
+    "en": "Please operate carefully",
+    "pt": "Por favor, operar com cuidado"
+  },
+  {
+    "id": 2852,
+    "zh": "恢复出厂设置失败，请重试！",
+    "en": "Failed to restore factory settings, please try again!",
+    "pt": "Falha ao restaurar configurações de fábrica, por favor tente novamente!"
+  },
+  {
+    "id": 2853,
+    "zh": "按键将恢复到出厂状态，请谨慎操作。",
+    "en": "Keys will restore to factory state, please operate carefully.",
+    "pt": "As teclas voltarão para o estado de fábrica, por favor operar com cuidado."
+  },
+  {
+    "id": 2854,
+    "zh": "恢复出厂按键设置",
+    "en": "Restore Factory Key Settings",
+    "pt": "Restaurar configurações de fábrica das teclas"
+  },
+  {
+    "id": 2855,
+    "zh": "该操作将会清空按键设置项，确定恢复出厂设置吗？",
+    "en": "This action will clear key settings, are you sure to restore factory settings?",
+    "pt": "Esta ação limpará as configurações das teclas, tem certeza que deseja restaurar as configurações de fábrica?"
+  },
+  {
+    "id": 2856,
+    "zh": "恢复出厂置成功",
+    "en": "Factory settings restored successfully",
+    "pt": "Configurações de fábrica restauradas com sucesso"
+  },
+  {
+    "id": 2857,
+    "zh": "正在恢复中...",
+    "en": "Restoring...",
+    "pt": "Restaurando..."
+  },
+  {
+    "id": 2858,
+    "zh": "立即恢复",
+    "en": "Restore Now",
+    "pt": "Restaurar agora"
+  },
+  {
+    "id": 2859,
+    "zh": "重置鼠标所有设置至出厂状态，请谨慎操作",
+    "en": "Reset all mouse settings to factory state, please operate carefully",
+    "pt": "Redefinir todas as configurações do mouse para o estado de fábrica, por favor operar com cuidado"
+  },
+  {
+    "id": 2860,
+    "zh": "所有设置将恢复到出厂状态，请谨慎操作。",
+    "en": "All settings will restore to factory state, please operate carefully.",
+    "pt": "Todas as configurações voltarão para o estado de fábrica, por favor operar com cuidado"
+  },
+  {
+    "id": 2861,
+    "zh": "该操作将会清空所有设置项，确定恢复出厂设置吗？",
+    "en": "This action will clear all settings, are you sure to restore factory settings?",
+    "pt": "Esta ação limpará todas as configurações, tem certeza que deseja restaurar as configurações de fábrica?"
+  },
+  {
+    "id": 2862,
+    "zh": "RT 模式",
+    "en": "RT Mode",
+    "pt": "Modo RT"
+  },
+  {
+    "id": 2863,
+    "zh": "同步",
+    "en": "Sync",
+    "pt": "Sincronizar"
+  },
+  {
+    "id": 2864,
+    "zh": "保存并选择",
+    "en": "Save and Select",
+    "pt": "Salvar e Selecionar"
+  },
+  {
+    "id": 2865,
+    "zh": "保存并使用",
+    "en": "Save and Use",
+    "pt": "Salvar e Usar"
+  },
+  {
+    "id": 2866,
+    "zh": "微信扫码登录",
+    "en": "Scan WeChat QR Code to Login",
+    "pt": "Escaneie o QR Code no WeChat para Entrar"
+  },
+  {
+    "id": 2867,
+    "zh": "滚动整行",
+    "en": "Scroll Entire Line",
+    "pt": "Rolar Linha Inteira"
+  },
+  {
+    "id": 2868,
+    "zh": "滚动整页",
+    "en": "Scroll Entire Page",
+    "pt": "Rolar Página Inteira"
+  },
+  {
+    "id": 2869,
+    "zh": "搜索",
+    "en": "Search",
+    "pt": "Pesquisar"
+  },
+  {
+    "id": 2870,
+    "zh": "请选择按键",
+    "en": "Please Select a Button",
+    "pt": "Por Favor, Selecione um Botão"
+  },
+  {
+    "id": 2871,
+    "zh": "请在上方选择需要修改的按键",
+    "en": "Please select the button to modify above",
+    "pt": "Selecione o botão a modificar acima"
+  },
+  {
+    "id": 2872,
+    "zh": "配置文件",
+    "en": "Configuration File",
+    "pt": "Arquivo de Configuração"
+  },
+  {
+    "id": 2873,
+    "zh": "选择设备",
+    "en": "Select Device",
+    "pt": "Selecionar Dispositivo"
+  },
+  {
+    "id": 2874,
+    "zh": "首先选择任意按键来绑定高级键。每个配置文件最多可使用 {index} 个高级键。",
+    "en": "First select any button to bind an advanced key. Each profile supports up to {index} advanced keys.",
+    "pt": "Primeiro, selecione qualquer botão para vincular uma tecla avançada. Cada perfil suporta até {index} teclas avançadas."
+  },
+  {
+    "id": 2875,
+    "zh": "请先选择要绑定的鼠标按键",
+    "en": "Please first select the mouse button to bind",
+    "pt": "Por Favor, Selecione a Tecla do Mouse para Vincular Primeiro"
+  },
+  {
+    "id": 2876,
+    "zh": "请选择快捷键",
+    "en": "Please Select a Shortcut",
+    "pt": "Por Favor, Selecione um Atalho"
+  },
+  {
+    "id": 2877,
+    "zh": "发送数据包失败",
+    "en": "Send Packet Failed",
+    "pt": "Falha ao Enviar Pacote"
+  },
+  {
+    "id": 2878,
+    "zh": "发送启动命令...",
+    "en": "Sending Start Command...",
+    "pt": "Enviando Comando de Início..."
+  },
+  {
+    "id": 2879,
+    "zh": "发送切换APP命令...",
+    "en": "Sending Switch App Command...",
+    "pt": "Enviando Comando para Alternar Aplicativo..."
+  },
+  {
+    "id": 2880,
+    "zh": "系列",
+    "en": "Series",
+    "pt": "Série"
+  },
+  {
+    "id": 2881,
+    "zh": "服务协议",
+    "en": "Service Agreement",
+    "pt": "Contrato de serviço"
+  },
+  {
+    "id": 2882,
+    "zh": "设置自动校准失败",
+    "en": "Failed to set auto calibration",
+    "pt": "Falha ao definir autocalibração"
+  },
+  {
+    "id": 2883,
+    "zh": "设置灯光",
+    "en": "Set Light",
+    "pt": "Configurar luz"
+  },
+  {
+    "id": 2884,
+    "zh": "设置预览图外观",
+    "en": "Set Preview Appearance",
+    "pt": "Configurar a aparência da pré-visualização"
+  },
+  {
+    "id": 2885,
+    "zh": "ATK68 V2系列刷固件工具",
+    "en": "ATK68 V2 Firmware Tool",
+    "pt": "Ferramenta de firmware ATK68 V2"
+  },
+  {
+    "id": 2886,
+    "zh": "EDGE60刷固件工具",
+    "en": "EDGE60 Firmware Tool",
+    "pt": "Ferramenta de firmware EDGE60"
+  },
+  {
+    "id": 2887,
+    "zh": "EDGE60(大师版)刷固件工具",
+    "en": "EDGE60 (Master Edition) Firmware Tool",
+    "pt": "Ferramenta de firmware EDGE60 (Edição Mestre)"
+  },
+  {
+    "id": 2888,
+    "zh": "RS7 RGB刷固件工具",
+    "en": "RS7 RGB Firmware Tool",
+    "pt": "Ferramenta de firmware RS7 RGB"
+  },
+  {
+    "id": 2889,
+    "zh": "RS6刷固件工具",
+    "en": "RS6 Firmware Tool",
+    "pt": "Ferramenta de firmware RS6"
+  },
+  {
+    "id": 2890,
+    "zh": "关于ATK HUB",
+    "en": "About ATK HUB",
+    "pt": "Sobre o ATK HUB"
+  },
+  {
+    "id": 2891,
+    "zh": "ATK HOME社区",
+    "en": "ATK HOME Community",
+    "pt": "Comunidade ATK HOME"
+  },
+  {
+    "id": 2892,
+    "zh": "ATK实验室",
+    "en": "ATK Lab",
+    "pt": "Laboratório ATK"
+  },
+  {
+    "id": 2893,
+    "zh": "驱动Bug反馈",
+    "en": "Driver Bug Feedback",
+    "pt": "Feedback de bug do driver"
+  },
+  {
+    "id": 2894,
+    "zh": "大小写锁定提示"
+  },
+  {
+    "id": 2895,
+    "zh": "切换 Caps Lock 时在屏幕右上角显示半透明提示（约 2 秒后消失，仅桌面端）"
+  },
+  {
+    "id": 2896,
+    "zh": "点击设置快捷键",
+    "en": "Click to set shortcut",
+    "pt": "Clique para definir o atalho"
+  },
+  {
+    "id": 2897,
+    "zh": "关闭方式保存失败，请重试。",
+    "en": "Could not save the close behavior. Please try again.",
+    "pt": "Não foi possível salvar esta configuração. Tente novamente."
+  },
+  {
+    "id": 2898,
+    "zh": "关闭探索中心通知",
+    "en": "Turn off Discovery Center notifications",
+    "pt": "Fechar notificações do Centro de descobrimento"
+  },
+  {
+    "id": 2899,
+    "zh": "配置切换通知"
+  },
+  {
+    "id": 2900,
+    "zh": "自动切换板载配置时，在桌面底部居中通知已加载的配置名称"
+  },
+  {
+    "id": 2901,
+    "zh": "已拷贝至剪切板",
+    "en": "Copied to clipboard",
+    "pt": "Copiado para a área de transferência"
+  },
+  {
+    "id": 2902,
+    "zh": "复制提示",
+    "en": "Copy Hint",
+    "pt": "Dica de cópia"
+  },
+  {
+    "id": 2903,
+    "zh": "人工客服",
+    "en": "Customer Service",
+    "pt": "Atendimento ao cliente"
+  },
+  {
+    "id": 2904,
+    "zh": "演示模式",
+    "en": "Demo Mode",
+    "pt": "Modo de demonstração"
+  },
+  {
+    "id": 2905,
+    "zh": "进入演示模式",
+    "en": "Enter Demo Mode",
+    "pt": "Entrar no modo de demonstração"
+  },
+  {
+    "id": 2906,
+    "zh": "退出程序",
+    "en": "Exit application",
+    "pt": "Sair do aplicativo"
+  },
+  {
+    "id": 2907,
+    "zh": "退出检测提示",
+    "en": "Exit detection prompt",
+    "pt": "Exit detection prompt"
+  },
+  {
+    "id": 2908,
+    "zh": "开启后，关闭窗口时若有后台功能运行，将提示选择隐藏到托盘或退出程序。关闭后，按上方设置处理。",
+    "en": "When enabled, closing the window while background features are running prompts you to hide to the tray or quit. When disabled, the setting above applies.",
+    "pt": "When enabled, closing the window while background features are running prompts you to hide to the tray or quit. When disabled, the setting above applies."
+  },
+  {
+    "id": 2909,
+    "zh": "退出检测提示设置保存失败，请重试。",
+    "en": "Could not save the exit prompt setting. Please try again.",
+    "pt": "Could not save the exit prompt setting. Please try again."
+  },
+  {
+    "id": 2910,
+    "zh": "探索中心推送"
+  },
+  {
+    "id": 2911,
+    "zh": "推荐与您相关的设备和活动"
+  },
+  {
+    "id": 2912,
+    "zh": "固件工具",
+    "en": "Firmware Tools",
+    "pt": "Ferramentas de Firmware"
+  },
+  {
+    "id": 2913,
+    "zh": "该快捷键无法注册，可能已被系统或其它应用占用，请更换组合。",
+    "en": "This shortcut cannot be registered. It may be reserved or used by another app. Try a different combination.",
+    "pt": "Este atalho não pode ser registrado. Pode estar reservado ou em uso por outro aplicativo. Tente outra combinação."
+  },
+  {
+    "id": 2914,
+    "zh": "使用包含 Ctrl（macOS 为 ⌘）的组合键：窗口在托盘或最小化时按下可唤醒；在前台时按下可隐藏到托盘。与系统或其它应用占用冲突时将无法保存。",
+    "en": "Use a combination that includes Ctrl (⌘ on macOS). When the window is in the tray or minimized, press to wake; when the window is in front, press to hide to the tray. If the shortcut is taken by the system or another app, it cannot be saved.",
+    "pt": "Use uma combinação que inclua Ctrl (⌘ no macOS). Com a janela na bandeja ou minimizada, pressione para mostrar; em primeiro plano, pressione para ocultar na bandeja. Se o atalho estiver em uso pelo sistema ou outro app, não poderá ser salvo."
+  },
+  {
+    "id": 2915,
+    "zh": "启用全局热键",
+    "en": "Enable global hotkey",
+    "pt": "Ativar atalho global"
+  },
+  {
+    "id": 2916,
+    "zh": "请按下组合键…（Esc 取消）",
+    "en": "Press your key combination… (Esc to cancel)",
+    "pt": "Pressione a combinação de teclas… (Esc para cancelar)"
+  },
+  {
+    "id": 2917,
+    "zh": "录制快捷键",
+    "en": "Record shortcut",
+    "pt": "Gravar atalho"
+  },
+  {
+    "id": 2918,
+    "zh": "恢复默认",
+    "en": "Restore default",
+    "pt": "Restaurar padrão"
+  },
+  {
+    "id": 2919,
+    "zh": "全局热键快捷唤醒和隐藏 HUB",
+    "en": "Global hotkey: wake or hide HUB",
+    "pt": "Atalho global: mostrar ou ocultar o HUB"
+  },
+  {
+    "id": 2920,
+    "zh": "帮助",
+    "en": "Help",
+    "pt": "Ajuda"
+  },
+  {
+    "id": 2921,
+    "zh": "隐藏到任务栏托盘",
+    "en": "Hide to system tray",
+    "pt": "Ocultar na bandeja do sistema"
+  },
+  {
+    "id": 2922,
+    "zh": "界面设置",
+    "en": "Interface Settings",
+    "pt": "Configurações da Interface"
+  },
+  {
+    "id": 2923,
+    "zh": "按键测试",
+    "en": "Key Test",
+    "pt": "Teste de Teclas"
+  },
+  {
+    "id": 2924,
+    "zh": "键盘 Lock 键切换通知"
+  },
+  {
+    "id": 2925,
+    "zh": "切换时将在桌面底部居中位置弹出弹窗提醒（约 2 秒后消失，仅桌面端）"
+  },
+  {
+    "id": 2926,
+    "zh": "Caps lock"
+  },
+  {
+    "id": 2927,
+    "zh": "Num lock"
+  },
+  {
+    "id": 2928,
+    "zh": "Scroll lock"
+  },
+  {
+    "id": 2929,
+    "zh": "设备低电量提醒",
+    "en": "Device Low Battery Alert",
+    "pt": "Alerta de Bateria Baixa do Dispositivo"
+  },
+  {
+    "id": 2930,
+    "zh": "电量低于",
+    "en": "Alert when battery is below",
+    "pt": "Alertar quando a bateria for inferior a"
+  },
+  {
+    "id": 2931,
+    "zh": "电量低于设置的百分比时，会弹出提醒",
+    "en": "A notification will pop up when the battery level drops below the set percentage",
+    "pt": "Uma notificação aparecerá se o nível da bateria cair abaixo do percentual definido"
+  },
+  {
+    "id": 2932,
+    "zh": "为持续监测并保障设备电量稳定，该模式下部分设备将无法进入休眠状态",
+    "en": "To continuously monitor and ensure stable device battery levels, some devices cannot enter sleep mode in this mode",
+    "pt": "Para monitorar constantemente e manter a bateria do dispositivo estável, alguns dispositivos não podem entrar no modo de suspensão"
+  },
+  {
+    "id": 2933,
+    "zh": "烈风系列磁轴键盘固件工具",
+    "en": "Firmware Tool for Magnetic Keyboard of Strong Wind Series"
+  },
+  {
+    "id": 2934,
+    "zh": "54系列鼠标固件工具",
+    "en": "Firmware Tools for 54 Series Mice",
+    "pt": "Ferramentas de Firmware para o Mouse da Série 54"
+  },
+  {
+    "id": 2935,
+    "zh": "鼠标配对",
+    "en": "Mouse Pairing",
+    "pt": "Emparelhamento de Mouse"
+  },
+  {
+    "id": 2936,
+    "zh": "鼠标变砖修复",
+    "en": "Mouse Bricking Repair",
+    "pt": "Reparo de Mouse \"Brickado\""
+  },
+  {
+    "id": 2937,
+    "zh": "通知"
+  },
+  {
+    "id": 2938,
+    "zh": "数字键盘锁定提示"
+  },
+  {
+    "id": 2939,
+    "zh": "切换 Num Lock 时在屏幕右上角显示半透明提示（约 2 秒后消失，仅桌面端）"
+  },
+  {
+    "id": 2940,
+    "zh": "开机自启动",
+    "en": "Open at Login",
+    "pt": "Abrir no Login"
+  },
+  {
+    "id": 2941,
+    "zh": "启用新版首页设备卡片",
+    "en": "Enable new version of home device card",
+    "pt": "Ativar nova versão do cartão de dispositivo da página inicial"
+  },
+  {
+    "id": 2942,
+    "zh": "返回旧版",
+    "en": "Return to old version",
+    "pt": "Voltar à versão antiga"
+  },
+  {
+    "id": 2943,
+    "zh": "快捷键设置",
+    "en": "Shortcut settings",
+    "pt": "Configurações de atalho"
+  },
+  {
+    "id": 2944,
+    "zh": "修饰键 1～2 个（Ctrl / Win / Alt / Shift）+ 普通键 1 个。",
+    "en": "Rules: use 1–2 modifier keys (Ctrl, Win, Alt, Shift) plus one other key.",
+    "pt": "Regras: use 1–2 teclas modificadoras (Ctrl, Win, Alt, Shift) mais uma outra tecla."
+  },
+  {
+    "id": 2945,
+    "zh": "启用快捷键唤醒",
+    "en": "Enable shortcut wake",
+    "pt": "Ativar despertar por atalho"
+  },
+  {
+    "id": 2946,
+    "zh": "自启动时最小化到托盘",
+    "en": "Start minimized to tray",
+    "pt": "Iniciar minimizado na bandeja"
+  },
+  {
+    "id": 2947,
+    "zh": "开机自启动后自动隐藏到系统托盘，不弹出主窗口",
+    "en": "Automatically hide to system tray without popping up main window",
+    "pt": "Ocultar automaticamente na bandeja do sistema sem abrir a janela principal"
+  },
+  {
+    "id": 2948,
+    "zh": "背景动画",
+    "en": "Background Animation",
+    "pt": "Animação de fundo"
+  },
+  {
+    "id": 2949,
+    "zh": "控制页面背景动画的显示与隐藏。",
+    "en": "Show or hide the page background animation.",
+    "pt": "Mostra ou oculta a animação de fundo da página."
+  },
+  {
+    "id": 2950,
+    "zh": "唤起 ATK 助手启动器",
+    "en": "Open ATK Assistant launcher",
+    "pt": "Abrir o launcher do assistente ATK"
+  },
+  {
+    "id": 2951,
+    "zh": "关闭窗口后",
+    "en": "When closing the window",
+    "pt": "Ao fechar a janela"
+  },
+  {
+    "id": 2952,
+    "zh": "板载操作提示",
+    "en": "On-board operation notice",
+    "pt": "Aviso de operação on-board"
+  },
+  {
+    "id": 2953,
+    "zh": "颜色设置",
+    "en": "Color setting",
+    "pt": "Configuração de cor"
+  },
+  {
+    "id": 2954,
+    "zh": "扩展按键",
+    "en": "Extra key",
+    "pt": "Tecla extra"
+  },
+  {
+    "id": 2955,
+    "zh": "侧灯设置",
+    "en": "Side light setting",
+    "pt": "Configuração de luz lateral"
+  },
+  {
+    "id": 2956,
+    "zh": "黑莓粉",
+    "en": "BlackBerry Pink",
+    "pt": "BlackBerry Rosa"
+  },
+  {
+    "id": 2957,
+    "zh": "黑莓侧刻",
+    "en": "BlackBerry Side Engraving",
+    "pt": "BlackBerry Gravura Lateral"
+  },
+  {
+    "id": 2958,
+    "zh": "黑橙",
+    "en": "Black Orange",
+    "pt": "Preto Laranja"
+  },
+  {
+    "id": 2959,
+    "zh": "纯黑侧刻",
+    "en": "Black Side Engraving",
+    "pt": "Preto Gravura Lateral"
+  },
+  {
+    "id": 2960,
+    "zh": "蓝白侧刻",
+    "en": "Blue White Side Engraving",
+    "pt": "Azul Branco Gravura Lateral"
+  },
+  {
+    "id": 2961,
+    "zh": "冰川蓝",
+    "en": "Glacier Blue",
+    "pt": "Azul Gelo"
+  },
+  {
+    "id": 2962,
+    "zh": "极地雪",
+    "en": "Polar Snow",
+    "pt": "Neve Polar"
+  },
+  {
+    "id": 2963,
+    "zh": "玫红色",
+    "en": "Rose Red",
+    "pt": "Rosa Vermelho"
+  },
+  {
+    "id": 2964,
+    "zh": "银蓝",
+    "en": "Silver Blue",
+    "pt": "Prata Azul"
+  },
+  {
+    "id": 2965,
+    "zh": "黑色",
+    "en": "Black",
+    "pt": "Preto"
+  },
+  {
+    "id": 2966,
+    "zh": "灰色",
+    "en": "Gray",
+    "pt": "Cinza"
+  },
+  {
+    "id": 2967,
+    "zh": "白色",
+    "en": "White",
+    "pt": "Branco"
+  },
+  {
+    "id": 2968,
+    "zh": "星宇橙",
+    "en": "Star Orange",
+    "pt": "Laranja Estelar"
+  },
+  {
+    "id": 2969,
+    "zh": "星黛粉",
+    "en": "Star Pink",
+    "pt": "Rosa Estelar"
+  },
+  {
+    "id": 2970,
+    "zh": "白蓝",
+    "en": "White Blue",
+    "pt": "Branco Azul"
+  },
+  {
+    "id": 2971,
+    "zh": "白影战士",
+    "en": "White Shadow Warrior",
+    "pt": "Guerreiro da Sombra Branca"
+  },
+  {
+    "id": 2972,
+    "zh": "纯白侧刻",
+    "en": "Pure White Side Engraving",
+    "pt": "Gravura Lateral Branca Pura"
+  },
+  {
+    "id": 2973,
+    "zh": "航母联名款",
+    "en": "Aircraft Carrier Collaboration",
+    "pt": "Edição Co-branding Porta-aviões"
+  },
+  {
+    "id": 2974,
+    "zh": "阳极黑",
+    "en": "Anode Black",
+    "pt": "Preto Anódico"
+  },
+  {
+    "id": 2975,
+    "zh": "阳极沙金",
+    "en": "Anode Gold",
+    "pt": "Ouro Anódico"
+  },
+  {
+    "id": 2976,
+    "zh": "阳极灰",
+    "en": "Anode Gray",
+    "pt": "Cinza Anódico"
+  },
+  {
+    "id": 2977,
+    "zh": "阳极紫",
+    "en": "Anode Purple",
+    "pt": "Roxo Anódico"
+  },
+  {
+    "id": 2978,
+    "zh": "阳极银",
+    "en": "Anode Silver",
+    "pt": "Prata Anódico"
+  },
+  {
+    "id": 2979,
+    "zh": "极地狐",
+    "en": "Arctic Fox",
+    "pt": "Raposa Ártica"
+  },
+  {
+    "id": 2980,
+    "zh": "Aspas联名款",
+    "en": "Aspas Collaboration",
+    "pt": "Coleção Aspas"
+  },
+  {
+    "id": 2981,
+    "zh": "米黄",
+    "en": "Beige"
+  },
+  {
+    "id": 2982,
+    "zh": "黑",
+    "en": "Black",
+    "pt": "Preto"
+  },
+  {
+    "id": 2983,
+    "zh": "黑金",
+    "en": "Black Gold",
+    "pt": "Preto e dourado"
+  },
+  {
+    "id": 2984,
+    "zh": "黑绿",
+    "en": "Black Green",
+    "pt": "Preto Verde"
+  },
+  {
+    "id": 2985,
+    "zh": "黑武士",
+    "en": "Black Knight",
+    "pt": "Cavaleiro Negro"
+  },
+  {
+    "id": 2986,
+    "zh": "黑色等高线",
+    "en": "Black Outline",
+    "pt": "Contorno Preto"
+  },
+  {
+    "id": 2987,
+    "zh": "黑紫",
+    "en": "Black Purple",
+    "pt": "Preto-Violeta"
+  },
+  {
+    "id": 2988,
+    "zh": "黑透",
+    "en": "Black Translucent",
+    "pt": "Translúcido Preto"
+  },
+  {
+    "id": 2989,
+    "zh": "雾透黑",
+    "en": "Frosted Black",
+    "pt": "Preto Neveado"
+  },
+  {
+    "id": 2990,
+    "zh": "黑色蛛网",
+    "en": "Black Web",
+    "pt": "Rede Preta"
+  },
+  {
+    "id": 2991,
+    "zh": "边境",
+    "en": "Border",
+    "pt": "Fronteira"
+  },
+  {
+    "id": 2992,
+    "zh": "勃艮第红",
+    "en": "Burgundy Red",
+    "pt": "Vermelho Borgonha"
+  },
+  {
+    "id": 2993,
+    "zh": "微光侧刻",
+    "en": "Gunmetal Side Engraving",
+    "pt": "Gravação Lateral Gunmetal"
+  },
+  {
+    "id": 2994,
+    "zh": "云淡紫",
+    "en": "Cloud Purple",
+    "pt": "Rosa Nuvem"
+  },
+  {
+    "id": 2995,
+    "zh": "云胭粉",
+    "en": "Cloud Smoke Pink",
+    "pt": "Pink Fumaça de Nuvem"
+  },
+  {
+    "id": 2996,
+    "zh": "暗渊统御",
+    "en": "Dark Abyss Commander",
+    "pt": "Comandante do Abismo Escuro"
+  },
+  {
+    "id": 2997,
+    "zh": "白昼",
+    "en": "Daylight",
+    "pt": "Luz do dia"
+  },
+  {
+    "id": 2998,
+    "zh": "炫彩",
+    "en": "Dazzle Colour",
+    "pt": "Cores Dazzle"
+  },
+  {
+    "id": 2999,
+    "zh": "沙丘",
+    "en": "Dune",
+    "pt": "Duna"
+  },
+  {
+    "id": 3000,
+    "zh": "极速争胜",
+    "en": "Extreme Speed",
+    "pt": "Velocidade Extrema"
+  },
+  {
+    "id": 3001,
+    "zh": "焰墨银",
+    "en": "Flame Ink Silver",
+    "pt": "Prata Incêndio-Tinta"
+  },
+  {
+    "id": 3002,
+    "zh": "Fleet18联名款",
+    "en": "Fleet18 Collaboration",
+    "pt": "Colaboração Fleet18"
+  },
+  {
+    "id": 3003,
+    "zh": "流影黑",
+    "en": "Flowing Shadow Black",
+    "pt": "Sombra Flutuante Preta"
+  },
+  {
+    "id": 3004,
+    "zh": "霜白圣裁",
+    "en": "Frost White Blessing",
+    "pt": "Bênção de Gelo Branco"
+  },
+  {
+    "id": 3005,
+    "zh": "耿鬼联名款",
+    "en": "Gengar Co-Branded Edition",
+    "pt": "Edição Co-branding Gengar"
+  },
+  {
+    "id": 3006,
+    "zh": "灰",
+    "en": "Gray",
+    "pt": "Cinza"
+  },
+  {
+    "id": 3007,
+    "zh": "绿透",
+    "en": "Green Translucent",
+    "pt": "Translúcido Verde"
+  },
+  {
+    "id": 3008,
+    "zh": "黑莓侧刻",
+    "en": "Blackberry Side Engraving",
+    "pt": "Gravação Lateral Blackberry"
+  },
+  {
+    "id": 3009,
+    "zh": "黑曜石",
+    "en": "Obsidian",
+    "pt": "Obsidiana"
+  },
+  {
+    "id": 3010,
+    "zh": "冰透",
+    "en": "Ice Translucent",
+    "pt": "Translúcido de Gelo"
+  },
+  {
+    "id": 3011,
+    "zh": "加勒比海",
+    "en": "Caribbean",
+    "pt": "Caribe"
+  },
+  {
+    "id": 3012,
+    "zh": "湖水绿",
+    "en": "Lake Green",
+    "pt": "Verde Lago"
+  },
+  {
+    "id": 3013,
+    "zh": "柠檬黄",
+    "en": "Lemon Yellow",
+    "pt": "Amarelo Limão"
+  },
+  {
+    "id": 3014,
+    "zh": "利维坦联名款",
+    "en": "Leviathan Co-Branded",
+    "pt": "Edição Co-branding Leviathan"
+  },
+  {
+    "id": 3015,
+    "zh": "金属黑",
+    "en": "Metal Black",
+    "pt": "Preto Metal"
+  },
+  {
+    "id": 3016,
+    "zh": "金属紫",
+    "en": "Metal Purple",
+    "pt": "Roxo Metal"
+  },
+  {
+    "id": 3017,
+    "zh": "金属红",
+    "en": "Metal Red",
+    "pt": "Vermelho Metal"
+  },
+  {
+    "id": 3018,
+    "zh": "金属银",
+    "en": "Metal Silver",
+    "pt": "Prata Metal"
+  },
+  {
+    "id": 3019,
+    "zh": "金属白",
+    "en": "Metal White",
+    "pt": "Branco Metal"
+  },
+  {
+    "id": 3020,
+    "zh": "陨石灰",
+    "en": "Meteorite Gray",
+    "pt": "Cinza Meteorito"
+  },
+  {
+    "id": 3021,
+    "zh": "曜夜黑",
+    "en": "Midnight Black",
+    "pt": "Preto Meia-Noite"
+  },
+  {
+    "id": 3022,
+    "zh": "月光银",
+    "en": "Moonlight Silver",
+    "pt": "Prata Luar"
+  },
+  {
+    "id": 3023,
+    "zh": "暗夜猎手",
+    "en": "Night Hunter",
+    "pt": "Caçador da Noite"
+  },
+  {
+    "id": 3024,
+    "zh": "曜夜白",
+    "en": "Midnight White",
+    "pt": "Branco Meia-Noite"
+  },
+  {
+    "id": 3025,
+    "zh": "橙",
+    "en": "Orange",
+    "pt": "Laranja"
+  },
+  {
+    "id": 3026,
+    "zh": "橙透",
+    "en": "Translucent Orange",
+    "pt": "Laranja Translúcido"
+  },
+  {
+    "id": 3027,
+    "zh": "装甲军团",
+    "en": "Panzer Corps",
+    "pt": "Corpo de Tanques"
+  },
+  {
+    "id": 3028,
+    "zh": "桃夭",
+    "en": "Peach Blossom",
+    "pt": "Flor de Pêssego"
+  },
+  {
+    "id": 3029,
+    "zh": "桃灼领域",
+    "en": "Peach Flame Domain",
+    "pt": "Domínio de Chamas de Pêssego"
+  },
+  {
+    "id": 3030,
+    "zh": "珠光蓝",
+    "en": "Pearl Blue",
+    "pt": "Azul Perola"
+  },
+  {
+    "id": 3031,
+    "zh": "幻蓝精灵",
+    "en": "Phantom Blue Spirit",
+    "pt": "Espírito Azul Fantasma"
+  },
+  {
+    "id": 3032,
+    "zh": "幻影橙",
+    "en": "Phantom Orange",
+    "pt": "Laranja Fantasma"
+  },
+  {
+    "id": 3033,
+    "zh": "魅影粉",
+    "en": "Phantom Pink",
+    "pt": "Rosa Fantasma"
+  },
+  {
+    "id": 3034,
+    "zh": "皮卡丘联名款",
+    "en": "Pikachu Co-Branded Edition",
+    "pt": "Edição Co-branding Pikachu"
+  },
+  {
+    "id": 3035,
+    "zh": "粉",
+    "en": "Pink",
+    "pt": "Rosa"
+  },
+  {
+    "id": 3036,
+    "zh": "粉刃精灵",
+    "en": "Pink Blade Spirit",
+    "pt": "Espírito da Lâmina Rosa"
+  },
+  {
+    "id": 3037,
+    "zh": "粉武士",
+    "en": "Pink Knight",
+    "pt": "Cavaleiro Rosa"
+  },
+  {
+    "id": 3038,
+    "zh": "粉色限定",
+    "en": "Pink Limited Edition",
+    "pt": "Edição Limitada Rosa"
+  },
+  {
+    "id": 3039,
+    "zh": "雾透粉",
+    "en": "Foggy Pink Transparent",
+    "pt": "Rosa Transparente Nebulosa"
+  },
+  {
+    "id": 3040,
+    "zh": "粉白",
+    "en": "Pink White",
+    "pt": "Rosa Branco"
+  },
+  {
+    "id": 3041,
+    "zh": "极地",
+    "en": "Polar Region",
+    "pt": "Região Polar"
+  },
+  {
+    "id": 3042,
+    "zh": "原初",
+    "en": "Primordia",
+    "pt": "Primordia"
+  },
+  {
+    "id": 3043,
+    "zh": "小王子联名款",
+    "en": "Little Prince Collaboration",
+    "pt": "Colaboração Pequeno Príncipe"
+  },
+  {
+    "id": 3044,
+    "zh": "紫",
+    "en": "Purple",
+    "pt": "Roxo"
+  },
+  {
+    "id": 3045,
+    "zh": "紫电",
+    "en": "Purple Electric",
+    "pt": "Eletro Roxo"
+  },
+  {
+    "id": 3046,
+    "zh": "紫透",
+    "en": "Purple Translucent",
+    "pt": "Roxo Translúcido"
+  },
+  {
+    "id": 3047,
+    "zh": "幽静游侠",
+    "en": "Quiet Rogue",
+    "pt": "Rouge Calmo"
+  },
+  {
+    "id": 3048,
+    "zh": "晴雨",
+    "en": "Rain Shine",
+    "pt": "Brilho da Chuva"
+  },
+  {
+    "id": 3049,
+    "zh": "虹",
+    "en": "Rainbow",
+    "pt": "Arco-íris"
+  },
+  {
+    "id": 3050,
+    "zh": "红",
+    "en": "Red",
+    "pt": "Vermelho"
+  },
+  {
+    "id": 3051,
+    "zh": "红透",
+    "en": "Red Translucent",
+    "pt": "Translúcido Vermelho"
+  },
+  {
+    "id": 3052,
+    "zh": "玫粉",
+    "en": "Rose Pink",
+    "pt": "Rosa Rosa Claro"
+  },
+  {
+    "id": 3053,
+    "zh": "粉晶",
+    "en": "Rose Quartz",
+    "pt": "Quartzo Rosa"
+  },
+  {
+    "id": 3054,
+    "zh": "樱花粉",
+    "en": "Sakura Pink",
+    "pt": "Rosa Sakura"
+  },
+  {
+    "id": 3055,
+    "zh": "樱花战姬",
+    "en": "Sakura War Princess",
+    "pt": "Princesa da Guerra Sakura"
+  },
+  {
+    "id": 3056,
+    "zh": "朱红",
+    "en": "Scarlet",
+    "pt": "Escarlate"
+  },
+  {
+    "id": 3057,
+    "zh": "海盐",
+    "en": "Sea Salt",
+    "pt": "Sal Marinho"
+  },
+  {
+    "id": 3058,
+    "zh": "银",
+    "en": "Silver",
+    "pt": "Prata"
+  },
+  {
+    "id": 3059,
+    "zh": "银刃白",
+    "en": "Silver Blade White",
+    "pt": "Lâmina de Prata Branca"
+  },
+  {
+    "id": 3060,
+    "zh": "银武士",
+    "en": "Silver Knight",
+    "pt": "Cavaleiro de Prata"
+  },
+  {
+    "id": 3061,
+    "zh": "日蚀",
+    "en": "Solar Eclipse",
+    "pt": "Eclipse Solar"
+  },
+  {
+    "id": 3062,
+    "zh": "喷涂超淡粉",
+    "en": "Spray Ultra Light Pink",
+    "pt": "Pintura Rosa Muito Claro"
+  },
+  {
+    "id": 3063,
+    "zh": "闪白",
+    "en": "Shiny White",
+    "pt": "Pintura Brilhante Branca"
+  },
+  {
+    "id": 3064,
+    "zh": "星粉",
+    "en": "Star Powder",
+    "pt": "Pó Estrelado"
+  },
+  {
+    "id": 3065,
+    "zh": "星夜",
+    "en": "Starry Night",
+    "pt": "Noite Estrelada"
+  },
+  {
+    "id": 3066,
+    "zh": "落日橙",
+    "en": "Sunset Orange",
+    "pt": "Laranja Pôr do Sol"
+  },
+  {
+    "id": 3067,
+    "zh": "闪银",
+    "en": "Flash Silver",
+    "pt": "Prata Flash"
+  },
+  {
+    "id": 3068,
+    "zh": "白",
+    "en": "White",
+    "pt": "Branco"
+  },
+  {
+    "id": 3069,
+    "zh": "云雾白",
+    "en": "White Cloud",
+    "pt": "Nuvem Branca"
+  },
+  {
+    "id": 3070,
+    "zh": "白金",
+    "en": "White Gold",
+    "pt": "Branco e dourado"
+  },
+  {
+    "id": 3071,
+    "zh": "白武士",
+    "en": "White Knight",
+    "pt": "Cavaleiro Branco"
+  },
+  {
+    "id": 3072,
+    "zh": "白橙",
+    "en": "White Orange",
+    "pt": "Branco Laranja"
+  },
+  {
+    "id": 3073,
+    "zh": "白色等高线",
+    "en": "White Outline",
+    "pt": "Contorno Branco"
+  },
+  {
+    "id": 3074,
+    "zh": "白透",
+    "en": "White Translucent",
+    "pt": "Translúcido Branco"
+  },
+  {
+    "id": 3075,
+    "zh": "雾透白",
+    "en": "Frosted White",
+    "pt": "Branco Opaco-Transparente"
+  },
+  {
+    "id": 3076,
+    "zh": "狼队联名款",
+    "en": "Wolf Team Co-Branding Edition",
+    "pt": "Edição Co-Branding Wolf Team"
+  },
+  {
+    "id": 3077,
+    "zh": "黄",
+    "en": "Yellow",
+    "pt": "Amarelo"
+  },
+  {
+    "id": 3078,
+    "zh": "元素周期黑",
+    "en": "Periodic Table Black",
+    "pt": "Tabela Periódica Preto"
+  },
+  {
+    "id": 3079,
+    "zh": "元素周期银",
+    "en": "Periodic Table Silver",
+    "pt": "Tabela Periódica Prata"
+  },
+  {
+    "id": 3080,
+    "zh": "休眠设置",
+    "en": "Sleep Settings",
+    "pt": "Configurações de Sono"
+  },
+  {
+    "id": 3081,
+    "zh": "30分钟",
+    "en": "30 minutes",
+    "pt": "30 minutos"
+  },
+  {
+    "id": 3082,
+    "zh": "10分钟",
+    "en": "10 minutes",
+    "pt": "10 minutos"
+  },
+  {
+    "id": 3083,
+    "zh": "1分钟",
+    "en": "1 minute",
+    "pt": "1 minuto"
+  },
+  {
+    "id": 3084,
+    "zh": "从不",
+    "en": "Never",
+    "pt": "Nunca"
+  },
+  {
+    "id": 3085,
+    "zh": "3分钟",
+    "en": "3 minutes",
+    "pt": "3 minutos"
+  },
+  {
+    "id": 3086,
+    "zh": "1小时",
+    "en": "1 hour",
+    "pt": "1 hora"
+  },
+  {
+    "id": 3087,
+    "zh": "5分钟",
+    "en": "5 minutes",
+    "pt": "5 minutos"
+  },
+  {
+    "id": 3088,
+    "zh": "15分钟",
+    "en": "15 minutes",
+    "pt": "15 minutos"
+  },
+  {
+    "id": 3089,
+    "zh": "2.4G/蓝牙模式下，键盘静止一段时间后，将进入休眠模式，关闭键盘背光。",
+    "en": "In 2.4G/Bluetooth mode, if the keyboard is idle for a period of time, it will enter sleep mode and turn off the keyboard backlight.",
+    "pt": "No modo 2.4G/Bluetooth, se o teclado ficar inativo por um período de tempo, ele entrará no modo de suspensão e desligará a iluminação do teclado."
+  },
+  {
+    "id": 3090,
+    "zh": "启用档位",
+    "en": "Active profile",
+    "pt": "Nível ativo"
+  },
+  {
+    "id": 3091,
+    "zh": "设备仍在校准模式，请先退出再重新开始。",
+    "en": "The device is still in calibration mode. Exit before starting again.",
+    "pt": "O dispositivo ainda está no modo de calibração. Saia antes de reiniciar."
+  },
+  {
+    "id": 3092,
+    "zh": "应用失败：{error}",
+    "en": "Failed to apply: {error}",
+    "pt": "Falha ao aplicar: {error}"
+  },
+  {
+    "id": 3093,
+    "zh": "正在应用三档参数…",
+    "en": "Applying all three levels…",
+    "pt": "Aplicando os três níveis…"
+  },
+  {
+    "id": 3094,
+    "zh": "校准响应指令不匹配",
+    "en": "Calibration response command mismatch",
+    "pt": "Comando de resposta da calibração incompatível"
+  },
+  {
+    "id": 3095,
+    "zh": "校准链路忙",
+    "en": "Calibration channel busy",
+    "pt": "Canal de calibração ocupado"
+  },
+  {
+    "id": 3096,
+    "zh": "已退出校准，未应用的候选值已丢弃",
+    "en": "Calibration exited. Unapplied candidate values discarded.",
+    "pt": "Calibração encerrada. Valores propostos não aplicados foram descartados."
+  },
+  {
+    "id": 3097,
+    "zh": "设备校准结果与提交值不一致，请重新读取配置",
+    "en": "Calibration results differ from the submitted values. Read settings again.",
+    "pt": "Os resultados da calibração diferem dos valores enviados. Leia as configurações novamente."
+  },
+  {
+    "id": 3098,
+    "zh": "滑条模组未进入校准模式",
+    "en": "The slider module did not enter calibration mode",
+    "pt": "O módulo da barra não entrou no modo de calibração"
+  },
+  {
+    "id": 3099,
+    "zh": "准备就绪，开始后依次采集三档触摸力度。",
+    "en": "Ready. Start to capture the three touch pressure levels in order.",
+    "pt": "Pronto. Inicie para capturar os três níveis de pressão em sequência."
+  },
+  {
+    "id": 3100,
+    "zh": "滑条模组已退出校准，请重新开始。",
+    "en": "The slider module exited calibration. Please start again.",
+    "pt": "O módulo da barra saiu da calibração. Inicie novamente."
+  },
+  {
+    "id": 3101,
+    "zh": "等待滑条校准状态超时，请退出后重试",
+    "en": "Timed out waiting for slider calibration status. Exit and retry.",
+    "pt": "Tempo de espera pelo estado de calibração esgotado. Saia e tente novamente."
+  },
+  {
+    "id": 3102,
+    "zh": "灵敏度校准",
+    "en": "Sensitivity calibration",
+    "pt": "Calibração de sensibilidade"
+  },
+  {
+    "id": 3103,
+    "zh": "候选阈值",
+    "en": "Candidate threshold",
+    "pt": "Limiar proposto"
+  },
+  {
+    "id": 3104,
+    "zh": "采集完成，可使用新值、保留原值或重新采集。",
+    "en": "Capture complete. Use the new value, keep the original, or capture again.",
+    "pt": "Captura concluída. Use o novo valor, mantenha o original ou capture novamente."
+  },
+  {
+    "id": 3105,
+    "zh": "{profile}档：{hint}。",
+    "en": "{profile}: {hint}.",
+    "pt": "{profile}: {hint}."
+  },
+  {
+    "id": 3106,
+    "zh": "清除选择",
+    "en": "Clear selection",
+    "pt": "Limpar seleção"
+  },
+  {
+    "id": 3107,
+    "zh": "已读取设备配置",
+    "en": "Device settings loaded",
+    "pt": "Configurações do dispositivo carregadas"
+  },
+  {
+    "id": 3108,
+    "zh": "设备键码 {code}",
+    "en": "Device keycode {code}",
+    "pt": "Código de tecla do dispositivo {code}"
+  },
+  {
+    "id": 3109,
+    "zh": "设备已断开，重新连接后请重新读取配置。",
+    "en": "Device disconnected. Reconnect and read settings again.",
+    "pt": "Dispositivo desconectado. Reconecte e leia as configurações novamente."
+  },
+  {
+    "id": 3110,
+    "zh": "正在进入校准模式…",
+    "en": "Entering calibration mode…",
+    "pt": "Entrando no modo de calibração…"
+  },
+  {
+    "id": 3111,
+    "zh": "退出校准",
+    "en": "Exit calibration",
+    "pt": "Sair da calibração"
+  },
+  {
+    "id": 3112,
+    "zh": "退出失败：{error}",
+    "en": "Failed to exit: {error}",
+    "pt": "Falha ao sair: {error}"
+  },
+  {
+    "id": 3113,
+    "zh": "{error}，请先退出校准。",
+    "en": "{error}. Please exit calibration first.",
+    "pt": "{error}. Saia da calibração primeiro."
+  },
+  {
+    "id": 3114,
+    "zh": "设备仍在校准模式，请重试退出",
+    "en": "The device is still in calibration mode. Try exiting again.",
+    "pt": "O dispositivo ainda está no modo de calibração. Tente sair novamente."
+  },
+  {
+    "id": 3115,
+    "zh": "正在退出校准…",
+    "en": "Exiting calibration…",
+    "pt": "Saindo da calibração…"
+  },
+  {
+    "id": 3116,
+    "zh": "用较重力度触摸一次并完整松开",
+    "en": "Touch firmly once, then release fully",
+    "pt": "Toque com firmeza uma vez e solte completamente"
+  },
+  {
+    "id": 3117,
+    "zh": "高敏",
+    "en": "High",
+    "pt": "Alta"
+  },
+  {
+    "id": 3118,
+    "zh": "按下后保持到松手",
+    "en": "Keep pressed until release",
+    "pt": "Mantenha pressionado até soltar"
+  },
+  {
+    "id": 3119,
+    "zh": "长按下半区域",
+    "en": "Hold lower half",
+    "pt": "Manter a metade inferior pressionada"
+  },
+  {
+    "id": 3120,
+    "zh": "长按上半区域",
+    "en": "Hold upper half",
+    "pt": "Manter a metade superior pressionada"
+  },
+  {
+    "id": 3121,
+    "zh": "滑条校准状态数据不完整",
+    "en": "Incomplete slider calibration status data",
+    "pt": "Dados incompletos do estado de calibração da barra"
+  },
+  {
+    "id": 3122,
+    "zh": "滑条采样数据不完整",
+    "en": "Incomplete slider sample data",
+    "pt": "Dados de amostragem da barra incompletos"
+  },
+  {
+    "id": 3123,
+    "zh": "目标按键数据不完整",
+    "en": "Incomplete target key data",
+    "pt": "Dados incompletos das teclas de destino"
+  },
+  {
+    "id": 3124,
+    "zh": "配置长度错误",
+    "en": "Invalid configuration length",
+    "pt": "Comprimento de configuração inválido"
+  },
+  {
+    "id": 3125,
+    "zh": "键码或矩阵位置无效",
+    "en": "Invalid keycode or matrix position",
+    "pt": "Código de tecla ou posição de matriz inválidos"
+  },
+  {
+    "id": 3126,
+    "zh": "阈值需为 1～255 的整数，且高敏 < 默认 < 低敏。",
+    "en": "Thresholds must be integers from 1 to 255, with High < Default < Low.",
+    "pt": "Os limiares devem ser inteiros de 1 a 255, com Alta < Padrão < Baixa."
+  },
+  {
+    "id": 3127,
+    "zh": "滑条映射参数无效",
+    "en": "Invalid slider mapping parameters",
+    "pt": "Parâmetros de mapeamento da barra inválidos"
+  },
+  {
+    "id": 3128,
+    "zh": "参数不合法",
+    "en": "Invalid parameters",
+    "pt": "Parâmetros inválidos"
+  },
+  {
+    "id": 3129,
+    "zh": "滑条灵敏度档位无效",
+    "en": "Invalid slider sensitivity profile",
+    "pt": "Nível de sensibilidade da barra inválido"
+  },
+  {
+    "id": 3130,
+    "zh": "设备未响应滑条指令或返回数据不完整，请检查连接及固件支持。",
+    "en": "No response or incomplete data for the slider command. Check the connection and firmware support.",
+    "pt": "Sem resposta ou dados incompletos para o comando da barra. Verifique a conexão e o suporte do firmware."
+  },
+  {
+    "id": 3131,
+    "zh": "设备返回的侧键功能无效",
+    "en": "Device returned an invalid side key function",
+    "pt": "O dispositivo retornou uma função de botão lateral inválida"
+  }
+]

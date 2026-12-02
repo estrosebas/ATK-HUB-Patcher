@@ -1,0 +1,3082 @@
+[
+  {
+    "id": 1044,
+    "zh": "取消全选",
+    "en": "Deselect All",
+    "pt": "Desmarcar Todos"
+  },
+  {
+    "id": 1045,
+    "zh": "开发固件",
+    "en": "Development Firmware",
+    "pt": "Firmware de Desenvolvimento"
+  },
+  {
+    "id": 1046,
+    "zh": "新增设备",
+    "en": "Add Device",
+    "pt": "Adicionar Dispositivo"
+  },
+  {
+    "id": 1047,
+    "zh": "电量",
+    "en": "Battery Level",
+    "pt": "Nível de Bateria"
+  },
+  {
+    "id": 1048,
+    "zh": "蓝牙模式",
+    "en": "Bluetooth Mode",
+    "pt": "Modo Bluetooth"
+  },
+  {
+    "id": 1049,
+    "zh": "连接线",
+    "en": "Cable",
+    "pt": "Cabo"
+  },
+  {
+    "id": 1050,
+    "zh": "充电中",
+    "en": "Charging",
+    "pt": "Carregando"
+  },
+  {
+    "id": 1051,
+    "zh": "(充电中)",
+    "en": "(Charging)",
+    "pt": "(Carregando)"
+  },
+  {
+    "id": 1052,
+    "zh": "驱动无法识别",
+    "en": "Driver Cannot Recognize",
+    "pt": "Driver não consegue reconhecer"
+  },
+  {
+    "id": 1053,
+    "zh": "固件升级入口",
+    "en": "Firmware Upgrade Portal",
+    "pt": "Portal de Atualização de Firmware"
+  },
+  {
+    "id": 1054,
+    "zh": "星闪连接",
+    "en": "NearLink Connection",
+    "pt": "Conexão NearLink"
+  },
+  {
+    "id": 1055,
+    "zh": "其他连接",
+    "en": "Other Connection",
+    "pt": "Outra Conexão"
+  },
+  {
+    "id": 1056,
+    "zh": "产品说明书",
+    "en": "Product Manual",
+    "pt": "Manual do Produto"
+  },
+  {
+    "id": 1057,
+    "zh": "接收器",
+    "en": "Receiver",
+    "pt": "Receptor"
+  },
+  {
+    "id": 1058,
+    "zh": "接收器模式",
+    "en": "Receiver Mode",
+    "pt": "Modo Receptor"
+  },
+  {
+    "id": 1059,
+    "zh": "接收器配对",
+    "en": "Receiver Pairing",
+    "pt": "Emparelhamento do Receptor"
+  },
+  {
+    "id": 1060,
+    "zh": "无法解析设备",
+    "en": "Unable to Parse the Device",
+    "pt": "Não foi possível analisar o dispositivo"
+  },
+  {
+    "id": 1061,
+    "zh": "有线连接",
+    "en": "Wired Connection",
+    "pt": "Conexão com Fio"
+  },
+  {
+    "id": 1062,
+    "zh": "2.4G连接",
+    "en": "2.4G Connection",
+    "pt": "Conexão 2.4G"
+  },
+  {
+    "id": 1063,
+    "zh": "设备已断开连接",
+    "en": "Device Disconnected",
+    "pt": "Dispositivo Desconectado"
+  },
+  {
+    "id": 1064,
+    "zh": "设备列表",
+    "en": "Device List",
+    "pt": "Lista de Dispositivos"
+  },
+  {
+    "id": 1065,
+    "zh": "设备可能已开始重启",
+    "en": "Device May Be Restarting",
+    "pt": "Dispositivo Pode Estar Reiniciando"
+  },
+  {
+    "id": 1066,
+    "zh": "设备未连接",
+    "en": "Device Not Connected",
+    "pt": "Dispositivo Não Conectado"
+  },
+  {
+    "id": 1067,
+    "zh": "请检查固件安装注意事项，确认无误后",
+    "en": "Please check the firmware installation notes and confirm they are correct",
+    "pt": "Verifique as notas de instalação do firmware e confirme sua exatidão"
+  },
+  {
+    "id": 1068,
+    "zh": "常见错误1：未连接到设备，请在设备连接弹窗中选择需要升级的设备",
+    "en": "Common Error 1: Not connected to device. Please select the device to upgrade in the device connection popup",
+    "pt": "Erro Comum 1: Não conectado ao dispositivo. Selecione o dispositivo para atualizar no popup de conexão do dispositivo"
+  },
+  {
+    "id": 1069,
+    "zh": "常见错误1：固件错误，请检查升级设备与固件是否匹配",
+    "en": "Common Error 1: Firmware error. Please check if the device and firmware match",
+    "pt": "Erro Comum 1: Erro de Firmware. Verifique se o dispositivo e o firmware correspondem"
+  },
+  {
+    "id": 1070,
+    "zh": "常见错误2：固件错误，请检查升级设备与固件是否匹配",
+    "en": "Common Error 2: Firmware Error, Check Device-Firmware Compatibility",
+    "pt": "Erro Comum 2: Erro de Firmware, Verifique a Compatibilidade do Dispositivo com o Firmware"
+  },
+  {
+    "id": 1071,
+    "zh": "常见错误3：设备未进入升级模式，请检查设备是否进入升级模式",
+    "en": "Common Error 3: Device Not in Boot Mode, Check Boot Mode Entry",
+    "pt": "Erro Comum 3: Dispositivo Não no Modo de Inicialização, Verifique o Modo de Inicialização"
+  },
+  {
+    "id": 1072,
+    "zh": "常见错误：",
+    "en": "Common Errors:",
+    "pt": "Erros Comuns:"
+  },
+  {
+    "id": 1073,
+    "zh": "确定[Enter]",
+    "en": "Confirm [Enter]",
+    "pt": "Confirmar [Enter]"
+  },
+  {
+    "id": 1074,
+    "zh": "联系客服",
+    "en": "Contact Support",
+    "pt": "Contatar Suporte"
+  },
+  {
+    "id": 1075,
+    "zh": "设备已断开连接，请重新选择",
+    "en": "Device Disconnected, Re-Select",
+    "pt": "Dispositivo Desconectado, Reescolha"
+  },
+  {
+    "id": 1076,
+    "zh": "设备名称可能是未知设备",
+    "en": "Device Name May Be Unknown",
+    "pt": "Nome do Dispositivo Pode Ser Desconhecido"
+  },
+  {
+    "id": 1077,
+    "zh": "设备报告升级失败：{message}",
+    "en": "The device reported an upgrade failure: {message}",
+    "pt": "O dispositivo relatou uma falha na atualização: {message}"
+  },
+  {
+    "id": 1078,
+    "zh": "设备类型不匹配",
+    "en": "Device type mismatch",
+    "pt": "O tipo de dispositivo não corresponde"
+  },
+  {
+    "id": 1079,
+    "zh": "立即去下载",
+    "en": "Download Now",
+    "pt": "Baixar Agora"
+  },
+  {
+    "id": 1080,
+    "zh": "请确保鼠标与接收器同时有线连接至设备！",
+    "en": "Ensure Mouse and Receiver are Wired!",
+    "pt": "Certifique-se que o Mouse e Receptor estejam Conectados via Cabo!"
+  },
+  {
+    "id": 1081,
+    "zh": "已选择:",
+    "en": "Selected:",
+    "pt": "Selecionado:"
+  },
+  {
+    "id": 1082,
+    "zh": "固件",
+    "en": "Firmware",
+    "pt": "Firmware"
+  },
+  {
+    "id": 1083,
+    "zh": "固件检测失败，请检查固件是否正确",
+    "en": "Firmware check failed. Check that the firmware is correct.",
+    "pt": "Falha na verificação do firmware. Verifique se o firmware está correto."
+  },
+  {
+    "id": 1084,
+    "zh": "固件图标",
+    "en": "Firmware Icon",
+    "pt": "Ícone de Firmware"
+  },
+  {
+    "id": 1085,
+    "zh": "固件不匹配，请检查固件是否正确",
+    "en": "Firmware mismatch. Check that the firmware is correct.",
+    "pt": "O firmware não corresponde. Verifique se o firmware está correto."
+  },
+  {
+    "id": 1086,
+    "zh": "固件文件读取失败",
+    "en": "Failed to read the firmware file",
+    "pt": "Falha ao ler o arquivo de firmware"
+  },
+  {
+    "id": 1087,
+    "zh": "请前往官网下载固件文件，执行.exe文件进行固件升级",
+    "en": "Download Firmware File from Official Website and Run .exe to Update",
+    "pt": "Baixe o Arquivo de Firmware no Site Oficial e Execute o .exe para Atualizar"
+  },
+  {
+    "id": 1088,
+    "zh": "固件更新中...",
+    "en": "Updating Firmware...",
+    "pt": "Atualizando Firmware..."
+  },
+  {
+    "id": 1089,
+    "zh": "固件验证开始...",
+    "en": "Firmware Verification Started...",
+    "pt": "Verificação de Firmware Iniciada..."
+  },
+  {
+    "id": 1090,
+    "zh": "鼠标和接收器固件版本不匹配，请检查固件是否正确",
+    "en": "Mouse & Receiver Firmware Versions Mismatch, Check Firmware",
+    "pt": "Versões de Firmware do Mouse e Receptor Não Correspondem, Verifique o Firmware"
+  },
+  {
+    "id": 1091,
+    "zh": "固件升级过程中，请保持USB连接，<span class='highlight'>请勿拔插USB线</span>",
+    "en": "During the firmware upgrade, keep the USB connection, <span class='highlight'>do not unplug the USB cable</span>",
+    "pt": "Durante a atualização do firmware, mantenha a conexão USB, <span class='highlight'>não desconecte o cabo USB</span>"
+  },
+  {
+    "id": 1092,
+    "zh": "安装",
+    "en": "Install",
+    "pt": "Instalar"
+  },
+  {
+    "id": 1093,
+    "zh": "最新",
+    "en": "Latest",
+    "pt": "Última"
+  },
+  {
+    "id": 1094,
+    "zh": "加载设备[R]",
+    "en": "Load Device[R]",
+    "pt": "Carregar dispositivo[R]"
+  },
+  {
+    "id": 1095,
+    "zh": "请点击加载设备，载入对应设备",
+    "en": "Please click Load Device to load the corresponding device",
+    "pt": "Clique em Load Device para carregar o dispositivo correspondente"
+  },
+  {
+    "id": 1096,
+    "zh": "（优先尝试）",
+    "en": "（Try first）",
+    "pt": "（Tente primeiro）"
+  },
+  {
+    "id": 1097,
+    "zh": "先拔掉鼠标的连接线，再点击设备卡片下方的",
+    "en": "First, unplug the mouse cable, then click below",
+    "pt": "Primeiro, desconecte o cabo do mouse, depois clique em baixo"
+  },
+  {
+    "id": 1098,
+    "zh": "，按照弹窗提示完成",
+    "en": "，complete according to the prompt in the pop-up window",
+    "pt": "，complete de acordo com o prompt na janela pop-up"
+  },
+  {
+    "id": 1099,
+    "zh": "方法1：重新配对",
+    "en": "Method 1: Re-pair",
+    "pt": "Método 1: Re-pair"
+  },
+  {
+    "id": 1100,
+    "zh": "若配对后仍无法使用，点击设备卡片下方的",
+    "en": "If it still doesn't work after re-pairing, click on the bottom of the device card",
+    "pt": "Se ainda não funcionar após o re-pairing, clique na parte inferior do cartão do dispositivo"
+  },
+  {
+    "id": 1101,
+    "zh": "将鼠标和接收器",
+    "en": "Mouse and receiver",
+    "pt": "Mouse e receptor"
+  },
+  {
+    "id": 1102,
+    "zh": "方法2：升级最新固件",
+    "en": "Method 2: Update latest firmware",
+    "pt": "Método 2: Atualizar última firmware"
+  },
+  {
+    "id": 1103,
+    "zh": "鼠标设备",
+    "en": "Mouse device",
+    "pt": "Dispositivo de mouse"
+  },
+  {
+    "id": 1104,
+    "zh": "鼠标固件有误，请使用远端获取最新固件",
+    "en": "The mouse firmware is wrong, please use remote to get the latest firmware",
+    "pt": "O firmware do mouse está errado, por favor use remote para obter o último firmware"
+  },
+  {
+    "id": 1105,
+    "zh": "鼠标固件已选择",
+    "en": "Mouse firmware selected",
+    "pt": "Firmware do mouse selecionado"
+  },
+  {
+    "id": 1106,
+    "zh": "暂无固件",
+    "en": "No firmware",
+    "pt": "Nenhum firmware"
+  },
+  {
+    "id": 1107,
+    "zh": "当前设备暂未检测到可用固件",
+    "en": "Currently, no available firmware updates are detected for the current device",
+    "pt": "Atualmente, nenhum firmware disponível foi detectado para o dispositivo atual"
+  },
+  {
+    "id": 1108,
+    "zh": "当前设备暂未检测到可用固件，请稍后重试或尝试刷新列表。",
+    "en": "No available firmware updates are detected for the current device, please try again later or refresh the list",
+    "pt": "Nenhum firmware disponível foi detectado para o dispositivo atual, por favor tente novamente mais tarde ou atualize a lista"
+  },
+  {
+    "id": 1109,
+    "zh": "暂未获取到远端固件，请稍后再试",
+    "en": "Failed to load the latest firmware, please try again later",
+    "pt": "Falha ao carregar o último firmware, por favor tente novamente mais tarde"
+  },
+  {
+    "id": 1110,
+    "zh": "未找到匹配的 NRF54H 升级接口。",
+    "en": "No matching NRF54H upgrade interface was found.",
+    "pt": "Nenhuma interface de atualização NRF54H correspondente foi encontrada."
+  },
+  {
+    "id": 1111,
+    "zh": "接收器配对图标",
+    "en": "Receiver Pairing Icon",
+    "pt": "Ícone de Emparelhamento do Receptor"
+  },
+  {
+    "id": 1112,
+    "zh": "请选择设备",
+    "en": "Please Select Device",
+    "pt": "Por favor, selecione o dispositivo"
+  },
+  {
+    "id": 1113,
+    "zh": "请先选择需要升级的设备",
+    "en": "Please Select the Device to Upgrade First",
+    "pt": "Por favor, selecione primeiro o dispositivo a ser atualizado"
+  },
+  {
+    "id": 1114,
+    "zh": "请选择要升级的鼠标设备",
+    "en": "Please Select the Mouse Device to Upgrade",
+    "pt": "Por favor, selecione o dispositivo mouse a ser atualizado"
+  },
+  {
+    "id": 1115,
+    "zh": "请选择鼠标设备",
+    "en": "Please Select Mouse Device",
+    "pt": "Por favor, selecione o dispositivo mouse"
+  },
+  {
+    "id": 1116,
+    "zh": "请选择接收器设备",
+    "en": "Please Select Receiver Device",
+    "pt": "Por favor, selecione o dispositivo receptor"
+  },
+  {
+    "id": 1117,
+    "zh": "请选择要升级的接收器设备",
+    "en": "Please Select the Receiver Device to Upgrade",
+    "pt": "Por favor, selecione o dispositivo receptor a ser atualizado"
+  },
+  {
+    "id": 1118,
+    "zh": "重新配对",
+    "en": "Re-Pair",
+    "pt": "Re-Emparelhamento"
+  },
+  {
+    "id": 1119,
+    "zh": "接收器设备",
+    "en": "Receiver Device",
+    "pt": "Dispositivo Receptor"
+  },
+  {
+    "id": 1120,
+    "zh": "接收器固件有误，请使用远端获取最新固件",
+    "en": "Receiver Firmware Error, Please Use Remote Service to Get Latest Firmware",
+    "pt": "Erro no firmware do receptor. Por favor, use o serviço remoto para obter o firmware mais recente"
+  },
+  {
+    "id": 1121,
+    "zh": "接收器固件已选择",
+    "en": "Receiver Firmware Selected",
+    "pt": "Firmware do receptor selecionado"
+  },
+  {
+    "id": 1122,
+    "zh": "重新获取固件",
+    "en": "Refetch Firmware",
+    "pt": "Recuperar Firmware Novamente"
+  },
+  {
+    "id": 1123,
+    "zh": "刷新设备",
+    "en": "Refresh Device",
+    "pt": "Atualizar Dispositivo"
+  },
+  {
+    "id": 1124,
+    "zh": "刷新固件列表失败，请稍后重试",
+    "en": "Failed to Refresh Firmware List, Please Retry Later",
+    "pt": "Falha ao atualizar a lista de firmwares. Por favor, tente novamente mais tarde"
+  },
+  {
+    "id": 1125,
+    "zh": "升级设备响应超时，请重新连接后恢复。",
+    "en": "The upgrade device timed out. Reconnect it to resume.",
+    "pt": "O dispositivo não respondeu a tempo. Reconecte-o para retomar a atualização."
+  },
+  {
+    "id": 1126,
+    "zh": "选择",
+    "en": "Select",
+    "pt": "Selecionar"
+  },
+  {
+    "id": 1127,
+    "zh": "选择设备：",
+    "en": "Select Device:",
+    "pt": "Selecionar Dispositivo:"
+  },
+  {
+    "id": 1128,
+    "zh": "请选择要升级的鼠标设备",
+    "en": "Select the mouse device to upgrade",
+    "pt": "Selecione o mouse que deseja atualizar"
+  },
+  {
+    "id": 1129,
+    "zh": "已选择",
+    "en": "Selected",
+    "pt": "Selecionado"
+  },
+  {
+    "id": 1130,
+    "zh": "升级已结束。",
+    "en": "The upgrade has ended.",
+    "pt": "A atualização foi encerrada."
+  },
+  {
+    "id": 1131,
+    "zh": "如果您的鼠标无法使用或配对，请尝试升级",
+    "en": "If your mouse is not working or pairing, try upgrading",
+    "pt": "Se seu mouse não funcionar ou não se parear, tente atualizar"
+  },
+  {
+    "id": 1132,
+    "zh": "开始刷入固件",
+    "en": "Start Flashing Firmware",
+    "pt": "Iniciar atualização do firmware"
+  },
+  {
+    "id": 1133,
+    "zh": "检测到当前设备需接收器/鼠标同步升级，请检查对应接收器/鼠标是否已升级",
+    "en": "It is detected that the current device requires synchronized upgrade of receiver and mouse. Please check if the corresponding receiver or mouse has been upgraded",
+    "pt": "Foi detectado que o dispositivo atual requer upgrade sincronizado do receptor/mouse. Verifique se o receptor/mouse correspondente foi atualizado"
+  },
+  {
+    "id": 1134,
+    "zh": "未找到唯一的升级目标，请仅连接本次设备。",
+    "en": "A unique upgrade target could not be found. Connect only the device you want to upgrade.",
+    "pt": "Não foi possível identificar um único destino. Conecte apenas o dispositivo que deseja atualizar."
+  },
+  {
+    "id": 1135,
+    "zh": "未知设备",
+    "en": "Unknown Device",
+    "pt": "Dispositivo desconhecido"
+  },
+  {
+    "id": 1136,
+    "zh": "更新内容",
+    "en": "Update Content",
+    "pt": "Conteúdo da atualização"
+  },
+  {
+    "id": 1137,
+    "zh": "重新升级",
+    "en": "Upgrade Again",
+    "pt": "Atualizar novamente"
+  },
+  {
+    "id": 1138,
+    "zh": "升级配对鼠标/接收器",
+    "en": "Upgrade Paired Mouse/Receiver",
+    "pt": "Atualizar mouse/receptor emparelhado"
+  },
+  {
+    "id": 1139,
+    "zh": "设备未找到，请检查设备或固件是否正确",
+    "en": "Device not found. Check that the device and firmware are correct.",
+    "pt": "Dispositivo não encontrado. Verifique o dispositivo e o firmware."
+  },
+  {
+    "id": 1140,
+    "zh": "设备未准备好，请检查设备或固件是否正确",
+    "en": "Device not ready. Check that the device and firmware are correct.",
+    "pt": "Dispositivo não está pronto. Verifique o dispositivo e o firmware."
+  },
+  {
+    "id": 1141,
+    "zh": "升级过程中发生错误，请稍后重试",
+    "en": "An error occurred during upgrade, please try again later",
+    "pt": "Ocorreu um erro durante o upgrade, tente novamente mais tarde"
+  },
+  {
+    "id": 1142,
+    "zh": "升级失败，请检查设备连接或稍后重试",
+    "en": "Upgrade failed. Please check device connection or try again later",
+    "pt": "Falha na atualização. Verifique a conexão do dispositivo ou tente novamente mais tarde"
+  },
+  {
+    "id": 1143,
+    "zh": "鼠标固件升级失败，接收器固件已升级成功",
+    "en": "Mouse firmware upgrade failed, receiver firmware upgraded successfully",
+    "pt": "Falha na atualização do firmware do mouse, atualização do firmware do receptor foi bem-sucedida"
+  },
+  {
+    "id": 1144,
+    "zh": "接收器固件升级失败，请检查设备连接或稍后重试",
+    "en": "Receiver firmware upgrade failed. Please check device connection or try again later",
+    "pt": "Falha na atualização do firmware do receptor. Verifique a conexão do dispositivo ou tente novamente mais tarde"
+  },
+  {
+    "id": 1145,
+    "zh": "固件升级失败",
+    "en": "Firmware Upgrade Failed",
+    "pt": "Falha na atualização do firmware"
+  },
+  {
+    "id": 1146,
+    "zh": "固件升级过程中，请保持数据线连接。",
+    "en": "Keep the data cable connected during firmware upgrade.",
+    "pt": "Mantenha o cabo de dados conectado durante a atualização do firmware."
+  },
+  {
+    "id": 1147,
+    "zh": "请勿拔插数据线",
+    "en": "Do not unplug or plug the cable",
+    "pt": "Não desconecte ou conecte o cabo"
+  },
+  {
+    "id": 1148,
+    "zh": "升级过程中鼠标将无法使用，请使用",
+    "en": "During upgrade, mouse will not work, use",
+    "pt": "Durante o upgrade, o mouse não funcionará, use"
+  },
+  {
+    "id": 1149,
+    "zh": "Tab键、方向键和回车键",
+    "en": "Tab, arrow keys and enter key",
+    "pt": "Teclas Tab, setas e Enter"
+  },
+  {
+    "id": 1150,
+    "zh": "完成后续操作",
+    "en": "to complete subsequent operations",
+    "pt": "para completar as operações subsequentes"
+  },
+  {
+    "id": 1151,
+    "zh": "鼠标/接收器固件升级后，请",
+    "en": "After mouse/receiver firmware upgrade, please",
+    "pt": "Após a atualização do firmware do mouse ou receptor, verifique"
+  },
+  {
+    "id": 1152,
+    "zh": "检查对应接收器/鼠标",
+    "en": "the corresponding receiver/mouse",
+    "pt": "o receptor/mouse correspondente"
+  },
+  {
+    "id": 1153,
+    "zh": "是否需要升级",
+    "en": "Need to Upgrade",
+    "pt": "Precisa de upgrade"
+  },
+  {
+    "id": 1154,
+    "zh": "检测到当前设备需接收器/鼠标{0}，请{1}是否已升级",
+    "en": "It is detected that the current device requires {0} for receiver/mouse. Please {1} if it has been upgraded",
+    "pt": "Foi detectado que o dispositivo atual requer {0} para receptor/mouse. Por favor, {1} se foi atualizado"
+  },
+  {
+    "id": 1155,
+    "zh": "同步升级",
+    "en": "Synchronous Upgrade",
+    "pt": "Upgrade sincrono"
+  },
+  {
+    "id": 1156,
+    "zh": "提示：",
+    "en": "Notice:",
+    "pt": "Aviso:"
+  },
+  {
+    "id": 1157,
+    "zh": "若选择设备页未展示该设备，请点击新增设备添加",
+    "en": "If the device is not displayed on the device selection page, click Add Device to add it",
+    "pt": "Se o dispositivo não aparecer na página de seleção de dispositivos, clique em \"Adicionar dispositivo\" para adicioná-lo"
+  },
+  {
+    "id": 1158,
+    "zh": "两个设备的固件已全部更新完成",
+    "en": "The firmware of both devices has been fully updated",
+    "pt": "O firmware dos dois dispositivos foi completamente atualizado"
+  },
+  {
+    "id": 1159,
+    "zh": "固件升级成功",
+    "en": "Firmware Upgrade Successful",
+    "pt": "Upgrade de firmware bem-sucedido"
+  },
+  {
+    "id": 1160,
+    "zh": "固件升级预计1分钟，升级过程请勿切换进程，请勿关闭窗口，保持窗口置顶",
+    "en": "Firmware upgrade takes about 1 minute. During the upgrade, do not switch processes, close the window, or keep it topmost",
+    "pt": "O upgrade de firmware levará cerca de 1 minuto. Durante o upgrade, não alterne processos, não feche a janela e mantenha-a em primeiro plano"
+  },
+  {
+    "id": 1161,
+    "zh": "固件升级至最近版本",
+    "en": "Upgrade Firmware to Latest Version",
+    "pt": "Upgrade do firmware para a última versão"
+  },
+  {
+    "id": 1162,
+    "zh": "正在升级鼠标固件...",
+    "en": "Upgrading mouse firmware...",
+    "pt": "Atualizando firmware do mouse..."
+  },
+  {
+    "id": 1163,
+    "zh": "正在升级接收器固件...",
+    "en": "Upgrading receiver firmware...",
+    "pt": "Atualizando firmware do receptor..."
+  },
+  {
+    "id": 1164,
+    "zh": "上传固件文件",
+    "en": "Upload Firmware File",
+    "pt": "Carregar arquivo de firmware"
+  },
+  {
+    "id": 1165,
+    "zh": "关闭自动校准",
+    "en": "Disable auto calibration",
+    "pt": "Desativar autocalibração"
+  },
+  {
+    "id": 1166,
+    "zh": "禁用模式",
+    "en": "Disable Mode",
+    "pt": "Modo desativado"
+  },
+  {
+    "id": 1167,
+    "zh": "DKS触发行程设置",
+    "en": "DKS Trigger Trip Setting",
+    "pt": "Configuração da viagem do gatilho DKS"
+  },
+  {
+    "id": 1168,
+    "zh": "连接接收器",
+    "en": "Connect Receiver",
+    "pt": "Conectar receptor"
+  },
+  {
+    "id": 1169,
+    "zh": "请将无线接收器插入电脑USB口，然后点击\"连接设备\"按钮进行授权",
+    "en": "Please plug the wireless receiver into the computer's USB port, then click the \"Connect Device\" button to authorize",
+    "pt": "Por favor, plugue o receptor sem fio na porta USB do computador, depois clique no botão \"Conectar dispositivo\" para autorizar"
+  },
+  {
+    "id": 1170,
+    "zh": "接收器升级",
+    "en": "Receiver Upgrade",
+    "pt": "Upgrade do receptor"
+  },
+  {
+    "id": 1171,
+    "zh": "确定要升级无线接收器固件吗？升级过程中请勿拔出接收器。",
+    "en": "Are you sure you want to upgrade the wireless receiver firmware? Do not unplug the receiver during the upgrade process.",
+    "pt": "Tem certeza que deseja atualizar o firmware do receptor sem fio? Não desconecte o receptor durante o processo de atualização."
+  },
+  {
+    "id": 1172,
+    "zh": "升级无线接收器固件",
+    "en": "Upgrade wireless receiver firmware",
+    "pt": "Atualizar firmware do receptor sem fio"
+  },
+  {
+    "id": 1173,
+    "zh": "接收器升级成功",
+    "en": "Receiver upgrade successful",
+    "pt": "Atualização do receptor bem-sucedida"
+  },
+  {
+    "id": 1174,
+    "zh": "无线接收器固件已升级完成，请重新插拔接收器。",
+    "en": "Wireless receiver firmware has been successfully upgraded, please re-plug the receiver.",
+    "pt": "O firmware do receptor sem fio foi atualizado com sucesso, por favor desconecte e conecte o receptor novamente."
+  },
+  {
+    "id": 1175,
+    "zh": "画笔颜色",
+    "en": "Brush Color",
+    "pt": "Cor do Pincel"
+  },
+  {
+    "id": 1176,
+    "zh": "缓存",
+    "en": "Cache",
+    "pt": "Cache"
+  },
+  {
+    "id": 1177,
+    "zh": "清空",
+    "en": "Clear",
+    "pt": "Limpar"
+  },
+  {
+    "id": 1178,
+    "zh": "自定义缓存",
+    "en": "Custom Cache",
+    "pt": "Cache Personalizado"
+  },
+  {
+    "id": 1179,
+    "zh": "点阵屏编辑器",
+    "en": "Dot Matrix Screen Editor",
+    "pt": "Editor de Tela de Pontos"
+  },
+  {
+    "id": 1180,
+    "zh": "橡皮擦",
+    "en": "Eraser",
+    "pt": "Borracha"
+  },
+  {
+    "id": 1181,
+    "zh": "填充",
+    "en": "Fill",
+    "pt": "Preencher"
+  },
+  {
+    "id": 1182,
+    "zh": "读取",
+    "en": "Load",
+    "pt": "Carregar"
+  },
+  {
+    "id": 1183,
+    "zh": "画笔",
+    "en": "Pen",
+    "pt": "Caneta"
+  },
+  {
+    "id": 1184,
+    "zh": "由于兼容性问题，请使用Chrome或Edge浏览器",
+    "en": "Due to compatibility issues, please use Chrome or Edge browser",
+    "pt": "Devido a problemas de compatibilidade, use o navegador Chrome ou Edge"
+  },
+  {
+    "id": 1185,
+    "zh": "工具",
+    "en": "Tools",
+    "pt": "Ferramentas"
+  },
+  {
+    "id": 1186,
+    "zh": "更新鼠标和接收器固件到最新版本",
+    "en": "Update mouse and receiver firmware to latest version",
+    "pt": "Atualize o firmware do mouse e do receptor para a versão mais recente"
+  },
+  {
+    "id": 1187,
+    "zh": "下载完成",
+    "en": "Download Complete",
+    "pt": "Download Concluído"
+  },
+  {
+    "id": 1188,
+    "zh": "请检查网络连接或稍后重试",
+    "en": "Please check your network connection or try again later",
+    "pt": "Verifique sua conexão de rede ou tente novamente mais tarde"
+  },
+  {
+    "id": 1189,
+    "zh": "立即安装",
+    "en": "Install Now",
+    "pt": "Instalar agora"
+  },
+  {
+    "id": 1190,
+    "zh": "安装过程中会自动重启应用，请耐心等待...",
+    "en": "The app will automatically restart during installation. Please wait patiently...",
+    "pt": "O aplicativo reiniciará automaticamente durante a instalação. Por favor, aguarde..."
+  },
+  {
+    "id": 1191,
+    "zh": "下载中",
+    "en": "Downloading",
+    "pt": "Baixando"
+  },
+  {
+    "id": 1192,
+    "zh": "正在下载中...",
+    "en": "Downloading...",
+    "pt": "Baixando..."
+  },
+  {
+    "id": 1193,
+    "zh": "立即下载",
+    "en": "Download Now",
+    "pt": "Baixar agora"
+  },
+  {
+    "id": 1194,
+    "zh": "下载云端的数据，将添加到当前设备的设置，确定要下载吗？",
+    "en": "Downloading cloud data will add it to the current device's settings. Are you sure you want to download?",
+    "pt": "Baixar dados da nuvem adicionará ao dispositivo atual. Tem certeza que quer baixar?"
+  },
+  {
+    "id": 1195,
+    "zh": "下载固件",
+    "en": "Download Firmware",
+    "pt": "Baixar firmware"
+  },
+  {
+    "id": 1196,
+    "zh": "下载固件失败，请检查网络连接",
+    "en": "Failed to download firmware. Please check your network connection.",
+    "pt": "Falha ao baixar firmware. Verifique sua conexão de rede."
+  },
+  {
+    "id": 1197,
+    "zh": "下载中...",
+    "en": "Downloading...",
+    "pt": "Baixando..."
+  },
+  {
+    "id": 1198,
+    "zh": "正在下载固件...",
+    "en": "Downloading Firmware...",
+    "pt": "Baixando firmware..."
+  },
+  {
+    "id": 1199,
+    "zh": "DPI指示灯",
+    "en": "DPI Indicator Light",
+    "pt": "Luz indicadora DPI"
+  },
+  {
+    "id": 1200,
+    "zh": "请将DPI指示灯与鼠标底部对齐，并保持与鼠标底部对齐",
+    "en": "Align the DPI indicator light with the bottom of the mouse and keep it aligned",
+    "pt": "Alinhe a luz indicadora DPI com a base do mouse e mantenha alinhada"
+  },
+  {
+    "id": 1201,
+    "zh": "DPI范围",
+    "en": "DPI Range",
+    "pt": "Intervalo de DPI"
+  },
+  {
+    "id": 1202,
+    "zh": "DPI设置",
+    "en": "DPI Settings",
+    "pt": "Configuração DPI"
+  },
+  {
+    "id": 1203,
+    "zh": "您已评价过该版本",
+    "en": "You have already rated this version"
+  },
+  {
+    "id": 1204,
+    "zh": "匿名评价",
+    "en": "Submit anonymously"
+  },
+  {
+    "id": 1205,
+    "zh": "驱动评分",
+    "en": "Rate driver"
+  },
+  {
+    "id": 1206,
+    "zh": "稍后提醒",
+    "en": "Remind me later"
+  },
+  {
+    "id": 1207,
+    "zh": "正在加载...",
+    "en": "Loading..."
+  },
+  {
+    "id": 1208,
+    "zh": "请先登录，或选择匿名评价",
+    "en": "Please sign in or submit anonymously"
+  },
+  {
+    "id": 1209,
+    "zh": "告诉我们哪里还可以更好（选填）",
+    "en": "Tell us what could be better (optional)"
+  },
+  {
+    "id": 1210,
+    "zh": "选择评分",
+    "en": "Select a rating"
+  },
+  {
+    "id": 1211,
+    "zh": "{count} 星",
+    "en": "{count} star"
+  },
+  {
+    "id": 1212,
+    "zh": "提交评价",
+    "en": "Submit rating"
+  },
+  {
+    "id": 1213,
+    "zh": "评价提交失败，请稍后重试",
+    "en": "Failed to submit rating. Please try again later"
+  },
+  {
+    "id": 1214,
+    "zh": "提交中...",
+    "en": "Submitting..."
+  },
+  {
+    "id": 1215,
+    "zh": "你的反馈会帮助我们持续优化驱动体验",
+    "en": "Your feedback helps us continuously improve the driver experience"
+  },
+  {
+    "id": 1216,
+    "zh": "驱动客户端评分",
+    "en": "Rate the Driver"
+  },
+  {
+    "id": 1217,
+    "zh": "编辑",
+    "en": "Edit",
+    "pt": "Editar"
+  },
+  {
+    "id": 1218,
+    "zh": "开启自动校准",
+    "en": "Enable auto calibration",
+    "pt": "Ativar autocalibração"
+  },
+  {
+    "id": 1219,
+    "zh": "保存校准",
+    "en": "Save Calibration",
+    "pt": "Salvar calibração"
+  },
+  {
+    "id": 1220,
+    "zh": "请输入你的手机号",
+    "en": "Please enter your phone number",
+    "pt": "Digite seu número de telefone"
+  },
+  {
+    "id": 1221,
+    "zh": "请输入验证码",
+    "en": "Please enter the verification code",
+    "pt": "Digite o código de verificação"
+  },
+  {
+    "id": 1222,
+    "zh": "搭载高性能竞技固件，开启后RT最低可达{min}mm（极限状态下，任何轻微抖动都可能被识别并执行，请谨慎使用）",
+    "en": "Equipped with high-performance competitive firmware, after activation, the minimum RT can reach {min}mm (in extreme conditions, any slight jitter may be recognized and executed, please use with caution)",
+    "pt": "Equipado com firmware competitivo de alto desempenho, após ativação, a RT mínima pode chegar a {min}mm (em condições extremas, qualquer tremor leve pode ser reconhecido e executado, use com cuidado)"
+  },
+  {
+    "id": 1223,
+    "zh": "异常日志",
+    "en": "Error Log",
+    "pt": "Registro de erros"
+  },
+  {
+    "id": 1224,
+    "zh": "超出限制！该设备本次同步最多可勾选 {number} 条配置文件",
+    "en": "Limit Exceeded! This device can select up to {number} profiles for synchronization",
+    "pt": "Limite Excedido! Este dispositivo pode selecionar até {number} perfis para sincronização"
+  },
+  {
+    "id": 1225,
+    "zh": "导出配置",
+    "en": "Export Config",
+    "pt": "Exportar configuração"
+  },
+  {
+    "id": 1226,
+    "zh": "鼠标后退键点击",
+    "en": "Mouse Back Button Click",
+    "pt": "Clique no botão voltar do mouse"
+  },
+  {
+    "id": 1227,
+    "zh": "背光颜色切换",
+    "en": "Back Light Color Switch",
+    "pt": "Alternar cor da luz de fundo"
+  },
+  {
+    "id": 1228,
+    "zh": "背光模式切换",
+    "en": "Back Light Mode Switch",
+    "pt": "Alternar modo de luz de fundo"
+  },
+  {
+    "id": 1229,
+    "zh": "中间键",
+    "en": "Center Key",
+    "pt": "Tecla central"
+  },
+  {
+    "id": 1230,
+    "zh": "控制键和字符键",
+    "en": "Ctrl And Char Key",
+    "pt": "Ctrl e tecla de caractere"
+  },
+  {
+    "id": 1231,
+    "zh": "自定义灯效1",
+    "en": "Custom Light Effect 1",
+    "pt": "Efeito de luz personalizado 1"
+  },
+  {
+    "id": 1232,
+    "zh": "自定义灯效2",
+    "en": "Custom Light Effect 2",
+    "pt": "Efeito de luz personalizado 2"
+  },
+  {
+    "id": 1233,
+    "zh": "自定义灯效3",
+    "en": "Custom Light Effect 3",
+    "pt": "Efeito de luz personalizado 3"
+  },
+  {
+    "id": 1234,
+    "zh": "减小色调",
+    "en": "Decrease Hue",
+    "pt": "Diminuir Matiz"
+  },
+  {
+    "id": 1235,
+    "zh": "减少LOGO灯亮度",
+    "en": "Decrease Logo Light Brightness",
+    "pt": "Diminuir Brilho do Logo"
+  },
+  {
+    "id": 1236,
+    "zh": "减小RGB效果速度",
+    "en": "Decrease RGB Effect Speed",
+    "pt": "Diminuir Velocidade do Efeito RGB"
+  },
+  {
+    "id": 1237,
+    "zh": "减小亮度",
+    "en": "Decrease Brightness",
+    "pt": "Diminuir Luminosidade"
+  },
+  {
+    "id": 1238,
+    "zh": "点阵屏亮度调节-",
+    "en": "Dot Screen Brightness -",
+    "pt": "Brilho da Tela de Pontos -"
+  },
+  {
+    "id": 1239,
+    "zh": "点阵屏亮度调节+",
+    "en": "Dot Screen Brightness +",
+    "pt": "Brilho da Tela de Pontos +"
+  },
+  {
+    "id": 1240,
+    "zh": "点阵屏颜色调节+",
+    "en": "Dot Screen Color +",
+    "pt": "Cor da Tela de Pontos +"
+  },
+  {
+    "id": 1241,
+    "zh": "点阵屏效果调节+",
+    "en": "Dot Screen Effect +",
+    "pt": "Efeito da Tela de Pontos +"
+  },
+  {
+    "id": 1242,
+    "zh": "空按键",
+    "en": "Empty Key",
+    "pt": "Tecla Vazia"
+  },
+  {
+    "id": 1243,
+    "zh": "拓展键",
+    "en": "Expansion Keys",
+    "pt": "Teclas de Expansão"
+  },
+  {
+    "id": 1244,
+    "zh": "增加色调",
+    "en": "Increase Hue",
+    "pt": "Aumentar Matiz"
+  },
+  {
+    "id": 1245,
+    "zh": "增加LOGO灯亮度",
+    "en": "Increase Logo Light Brightness",
+    "pt": "Aumentar Brilho do Logo"
+  },
+  {
+    "id": 1246,
+    "zh": "增加RGB效果速度",
+    "en": "Increase RGB Effect Speed",
+    "pt": "Aumentar Velocidade do Efeito RGB"
+  },
+  {
+    "id": 1247,
+    "zh": "增加亮度",
+    "en": "Increase brightness",
+    "pt": "Aumentar brilho"
+  },
+  {
+    "id": 1248,
+    "zh": "ISO/国际布局按键",
+    "en": "ISO/International layout keys",
+    "pt": "Teclas de layout ISO/internacional"
+  },
+  {
+    "id": 1249,
+    "zh": "ISO布局：反斜杠和竖线（位于左Shift右侧）",
+    "en": "ISO layout: backslash and pipe key (right of Left Shift)",
+    "pt": "Layout ISO: tecla de barra invertida e barra vertical (à direita do Shift esquerdo)"
+  },
+  {
+    "id": 1250,
+    "zh": "ISO布局：井号和波浪号（位于Enter键左侧）",
+    "en": "ISO layout: hash and tilde key (left of Enter)",
+    "pt": "Layout ISO: tecla de cerquilha e til (à esquerda do Enter)"
+  },
+  {
+    "id": 1251,
+    "zh": "按键1",
+    "en": "Key 1",
+    "pt": "Tecla 1"
+  },
+  {
+    "id": 1252,
+    "zh": "按键2",
+    "en": "Key 2",
+    "pt": "Tecla 2"
+  },
+  {
+    "id": 1253,
+    "zh": "按键按下时切换层",
+    "en": "Switch layer on key press",
+    "pt": "Mudar camada ao pressionar"
+  },
+  {
+    "id": 1254,
+    "zh": "上一曲",
+    "en": "Previous track",
+    "pt": "Música anterior"
+  },
+  {
+    "id": 1255,
+    "zh": "鼠标左键点击",
+    "en": "Left mouse click",
+    "pt": "Clique esquerdo do mouse"
+  },
+  {
+    "id": 1256,
+    "zh": "左旋",
+    "en": "Left rotation",
+    "pt": "Rotação para a esquerda"
+  },
+  {
+    "id": 1257,
+    "zh": "字母和数字键",
+    "en": "Letter and number keys",
+    "pt": "Teclas de letra e número"
+  },
+  {
+    "id": 1258,
+    "zh": "关闭灯组",
+    "en": "Turn Off Light Group",
+    "pt": "Desligar grupo de iluminação"
+  },
+  {
+    "id": 1259,
+    "zh": "灯条颜色切换",
+    "en": "Light strip color switch",
+    "pt": "Trocar cor da faixa de luz"
+  },
+  {
+    "id": 1260,
+    "zh": "灯条模式切换",
+    "en": "Light strip mode switch",
+    "pt": "Trocar modo da faixa de luz"
+  },
+  {
+    "id": 1261,
+    "zh": "锁Win键",
+    "en": "Lock Win key",
+    "pt": "Bloquear tecla Win"
+  },
+  {
+    "id": 1262,
+    "zh": "媒体播放器",
+    "en": "Media player",
+    "pt": "Reprodutor de mídia"
+  },
+  {
+    "id": 1263,
+    "zh": "鼠标中键点击",
+    "en": "Middle mouse click",
+    "pt": "Clique central do mouse"
+  },
+  {
+    "id": 1264,
+    "zh": "鼠标指针向下滑动",
+    "en": "Mouse Pointer Down",
+    "pt": "Cursor do Mouse para Baixo"
+  },
+  {
+    "id": 1265,
+    "zh": "鼠标指针向左滑动",
+    "en": "Mouse Pointer Left",
+    "pt": "Cursor do Mouse para a Esquerda"
+  },
+  {
+    "id": 1266,
+    "zh": "鼠标指针向右滑动",
+    "en": "Mouse Pointer Right",
+    "pt": "Cursor do Mouse para a Direita"
+  },
+  {
+    "id": 1267,
+    "zh": "鼠标指针向上滑动",
+    "en": "Mouse Pointer Up",
+    "pt": "Cursor do Mouse para Cima"
+  },
+  {
+    "id": 1268,
+    "zh": "多媒体功能",
+    "en": "Multimedia Function",
+    "pt": "Função Multimídia"
+  },
+  {
+    "id": 1269,
+    "zh": "下一个LOGO灯模式",
+    "en": "Next Logo Light Mode",
+    "pt": "Próximo Modo de Luz do Logo"
+  },
+  {
+    "id": 1270,
+    "zh": "下一曲",
+    "en": "Next Song",
+    "pt": "Próxima Música"
+  },
+  {
+    "id": 1271,
+    "zh": "办公按键",
+    "en": "Office Key",
+    "pt": "Tecla do Office"
+  },
+  {
+    "id": 1272,
+    "zh": "长按3秒，切换板载1",
+    "en": "Hold 3s, Switch to Onboard 1",
+    "pt": "Segurar 3s, Mudar para Onboard 1"
+  },
+  {
+    "id": 1273,
+    "zh": "长按3秒，切换板载2",
+    "en": "Hold 3s, Switch to Onboard 2",
+    "pt": "Segurar 3s, Mudar para Onboard 2"
+  },
+  {
+    "id": 1274,
+    "zh": "长按3秒，切换板载3",
+    "en": "Hold 3s, Switch to Onboard 3",
+    "pt": "Segurar 3s, Mudar para Onboard 3"
+  },
+  {
+    "id": 1275,
+    "zh": "长按3秒，切换板载4",
+    "en": "Hold 3s, Switch to Onboard 4",
+    "pt": "Segurar 3s, Mudar para Onboard 4"
+  },
+  {
+    "id": 1276,
+    "zh": "板载循环",
+    "en": "Onboard Cycle",
+    "pt": "Ciclo Onboard"
+  },
+  {
+    "id": 1277,
+    "zh": "穿透按键",
+    "en": "Penetrating Key",
+    "pt": "Tecla penetrante"
+  },
+  {
+    "id": 1278,
+    "zh": "电源",
+    "en": "Power",
+    "pt": "Energia"
+  },
+  {
+    "id": 1279,
+    "zh": "上一个LOGO灯模式",
+    "en": "Previous LOGO Light Mode",
+    "pt": "Modo de luz LOGO anterior"
+  },
+  {
+    "id": 1280,
+    "zh": "充电状态查询",
+    "en": "Battery Charge Query",
+    "pt": "Consulta de status de carga"
+  },
+  {
+    "id": 1281,
+    "zh": "电量查询",
+    "en": "Battery Level Query",
+    "pt": "Consulta de nível de bateria"
+  },
+  {
+    "id": 1282,
+    "zh": "上一个RGB模式",
+    "en": "Previous RGB Mode",
+    "pt": "Modo RGB anterior"
+  },
+  {
+    "id": 1283,
+    "zh": "循环RGB模式",
+    "en": "RGB Mode Loop",
+    "pt": "Loop de modo RGB"
+  },
+  {
+    "id": 1284,
+    "zh": "下一个RGB模式",
+    "en": "Next RGB Mode",
+    "pt": "Próximo modo RGB"
+  },
+  {
+    "id": 1285,
+    "zh": "打开或关闭RGB灯光",
+    "en": "Toggle RGB Light",
+    "pt": "Alternar luz RGB"
+  },
+  {
+    "id": 1286,
+    "zh": "鼠标右键点击",
+    "en": "Right Mouse Click",
+    "pt": "Clique direito do mouse"
+  },
+  {
+    "id": 1287,
+    "zh": "右旋",
+    "en": "Right Rotation",
+    "pt": "Rotação direita"
+  },
+  {
+    "id": 1288,
+    "zh": "流光灯亮度调节-",
+    "en": "Side Light Brightness-",
+    "pt": "Brilho da luz lateral-"
+  },
+  {
+    "id": 1289,
+    "zh": "流光灯亮度调节+",
+    "en": "Side Light Brightness+",
+    "pt": "Brilho da luz lateral+"
+  },
+  {
+    "id": 1290,
+    "zh": "流光灯颜色调节+",
+    "en": "Side Light Color+",
+    "pt": "Cor da luz lateral+"
+  },
+  {
+    "id": 1291,
+    "zh": "流光灯灯效调节+",
+    "en": "Side Light Effect+",
+    "pt": "Efeito da luz lateral+"
+  },
+  {
+    "id": 1292,
+    "zh": "睡眠",
+    "en": "Sleep",
+    "pt": "Dormir"
+  },
+  {
+    "id": 1293,
+    "zh": "切换蓝牙",
+    "en": "Switch Bluetooth",
+    "pt": "Alternar Bluetooth"
+  },
+  {
+    "id": 1294,
+    "zh": "切换蓝牙2.4G",
+    "en": "Switch Bluetooth 2.4G",
+    "pt": "Alternar Bluetooth 2.4G"
+  },
+  {
+    "id": 1295,
+    "zh": "切换蓝牙通道1",
+    "en": "Switch Bluetooth Channel 1",
+    "pt": "Alternar canal Bluetooth 1"
+  },
+  {
+    "id": 1296,
+    "zh": "切换蓝牙通道2",
+    "en": "Switch Bluetooth Channel 2",
+    "pt": "Alternar canal Bluetooth 2"
+  },
+  {
+    "id": 1297,
+    "zh": "切换蓝牙通道3",
+    "en": "Switch Bluetooth Channel 3",
+    "pt": "Alternar canal Bluetooth 3"
+  },
+  {
+    "id": 1298,
+    "zh": "切换灯标开关",
+    "en": "Switch light indicators",
+    "pt": "Alternar indicadores de luz"
+  },
+  {
+    "id": 1299,
+    "zh": "切换到MAC FN层",
+    "en": "Switch to MAC FN layer",
+    "pt": "Alternar para camada MAC FN"
+  },
+  {
+    "id": 1300,
+    "zh": "切换到Win FN层",
+    "en": "Switch to Win FN Layer",
+    "pt": "Mudar para a Camada Win FN"
+  },
+  {
+    "id": 1301,
+    "zh": "系统功能",
+    "en": "System Function",
+    "pt": "Função do Sistema"
+  },
+  {
+    "id": 1302,
+    "zh": "唤醒驱动",
+    "en": "Wake Driver",
+    "pt": "Acordar Driver"
+  },
+  {
+    "id": 1303,
+    "zh": "网页向前",
+    "en": "Web Forward",
+    "pt": "Web Avançar"
+  },
+  {
+    "id": 1304,
+    "zh": "网页喜爱",
+    "en": "Web Liking",
+    "pt": "Web Favorito"
+  },
+  {
+    "id": 1305,
+    "zh": "网页刷新",
+    "en": "Web Page Refresh",
+    "pt": "Atualizar Página Web"
+  },
+  {
+    "id": 1306,
+    "zh": "网页返回",
+    "en": "Web Page Return",
+    "pt": "Voltar à Página Web"
+  },
+  {
+    "id": 1307,
+    "zh": "网页搜索",
+    "en": "Web Search",
+    "pt": "Pesquisa Web"
+  },
+  {
+    "id": 1308,
+    "zh": "www主页",
+    "en": "WWW Home Page",
+    "pt": "Página Inicial WWW"
+  },
+  {
+    "id": 1309,
+    "zh": "一键返回桌面（Mac）",
+    "en": "Show desktop (Mac)",
+    "pt": "Mostrar área de trabalho (Mac)"
+  },
+  {
+    "id": 1310,
+    "zh": "一键返回桌面（Win）",
+    "en": "Show desktop (Win)",
+    "pt": "Mostrar área de trabalho (Win)"
+  },
+  {
+    "id": 1311,
+    "zh": "一键锁屏",
+    "en": "Lock screen"
+  },
+  {
+    "id": 1312,
+    "zh": "已关闭-极限模式",
+    "en": "Closed — Extreme Mode",
+    "pt": "Fechado — Modo Extremo"
+  },
+  {
+    "id": 1313,
+    "zh": "极限模式",
+    "en": "Extreme Mode",
+    "pt": "Modo Extremo"
+  },
+  {
+    "id": 1314,
+    "zh": "已开启-极限模式",
+    "en": "Opened — Extreme Mode",
+    "pt": "Aberto — Modo Extremo"
+  },
+  {
+    "id": 1315,
+    "zh": "常见问题",
+    "en": "FAQ",
+    "pt": "Perguntas Frequentes"
+  },
+  {
+    "id": 1316,
+    "zh": "已是最新版本",
+    "en": "Already up to date",
+    "pt": "Já está na versão mais recente"
+  },
+  {
+    "id": 1317,
+    "zh": "当前固件 V {version}",
+    "en": "Current Firmware V {version}",
+    "pt": "Firmware Atual V {version}"
+  },
+  {
+    "id": 1318,
+    "zh": "如果设备识别错误，可能会导致固件更新失\n败，可前往",
+    "en": "If there is a device recognition error, the firmware update may fail.\nYou can go to",
+    "pt": "Se houver um erro de reconhecimento do dispositivo, a atualização do firmware pode falhar.\nVocê pode acessar"
+  },
+  {
+    "id": 1319,
+    "zh": "固件下载开始",
+    "en": "Firmware Download Starts",
+    "pt": "Download do Firmware Inicia"
+  },
+  {
+    "id": 1320,
+    "zh": "固件下载完成",
+    "en": "Firmware download complete",
+    "pt": "Download do firmware concluído"
+  },
+  {
+    "id": 1321,
+    "zh": "固件更新成功",
+    "en": "Firmware update successful",
+    "pt": "Atualização do firmware bem-sucedida"
+  },
+  {
+    "id": 1322,
+    "zh": "固件验证开始",
+    "en": "Firmware validation starts",
+    "pt": "Validação do firmware iniciada"
+  },
+  {
+    "id": 1323,
+    "zh": "固件验证完成",
+    "en": "Firmware verification complete",
+    "pt": "Validação do firmware concluída"
+  },
+  {
+    "id": 1324,
+    "zh": "新固件 V {version}",
+    "en": "New Firmware V {version}",
+    "pt": "Novo firmware V {version}"
+  },
+  {
+    "id": 1325,
+    "zh": "鼠标新固件 V {version}",
+    "en": "Mouse New Firmware V {version}",
+    "pt": "Novo firmware do mouse V {version}"
+  },
+  {
+    "id": 1326,
+    "zh": "接收器新固件 V {version}",
+    "en": "Receiver New Firmware V {version}",
+    "pt": "Novo firmware do receptor V {version}"
+  },
+  {
+    "id": 1327,
+    "zh": "手动修正识别",
+    "en": "Manual correction recognition",
+    "pt": "Correção manual de reconhecimento"
+  },
+  {
+    "id": 1328,
+    "zh": "有新版本可用",
+    "en": "Update available",
+    "pt": "Atualização disponível"
+  },
+  {
+    "id": 1329,
+    "zh": "该设备需更新固件才能使用",
+    "en": "This device requires a firmware update to use",
+    "pt": "Este dispositivo precisa de atualização de firmware para funcionar"
+  },
+  {
+    "id": 1330,
+    "zh": "手动升级",
+    "en": "Manual Upgrade",
+    "pt": "Atualização manual"
+  },
+  {
+    "id": 1331,
+    "zh": "固件刷入成功",
+    "en": "Firmware flash successful",
+    "pt": "Gravação do firmware bem-sucedida"
+  },
+  {
+    "id": 1332,
+    "zh": "请使用有线模式进行设备升级",
+    "en": "Please use wired mode for device upgrade",
+    "pt": "Use o modo cabeado para atualizar o dispositivo"
+  },
+  {
+    "id": 1333,
+    "zh": "请使用无线模式进行设备升级",
+    "en": "Please use wireless mode for device upgrade",
+    "pt": "Use o modo sem fio para atualizar o dispositivo"
+  },
+  {
+    "id": 1334,
+    "zh": "更新中...",
+    "en": "Updating...",
+    "pt": "Atualizando..."
+  },
+  {
+    "id": 1335,
+    "zh": "固件数据为空",
+    "en": "Firmware data empty",
+    "pt": "Dados do firmware vazios"
+  },
+  {
+    "id": 1336,
+    "zh": "固件更新",
+    "en": "Firmware Update",
+    "pt": "Atualização de Firmware"
+  },
+  {
+    "id": 1337,
+    "zh": "固件升级",
+    "en": "Firmware Upgrade",
+    "pt": "Upgrade do Firmware"
+  },
+  {
+    "id": 1338,
+    "zh": "已检测到升级模式设备，请点击确认后在弹窗中选择 IAP 设备继续升级。",
+    "en": "Upgrade mode device detected. Please click Confirm and select the IAP device in the pop-up window to continue upgrading.",
+    "pt": "Dispositivo em modo de upgrade detectado. Clique em Confirmar e selecione o dispositivo IAP na janela pop-up para continuar o upgrade."
+  },
+  {
+    "id": 1339,
+    "zh": "设备可能仍在启动中，请点击确认后在弹窗中选择 IAP 设备继续升级。如未看到设备，请稍等后重试。",
+    "en": "The device may still be booting. Please click Confirm and select the IAP device in the pop-up window to continue upgrading. If the device is not visible, please wait a moment and retry.",
+    "pt": "O dispositivo pode ainda estar inicializando. Clique em Confirmar e selecione o dispositivo IAP na janela pop-up para continuar o upgrade. Se o dispositivo não for visível, aguarde um momento e tente novamente."
+  },
+  {
+    "id": 1340,
+    "zh": "确定要进行固件升级吗？升级过程中请勿断开设备。",
+    "en": "Are you sure you want to perform a firmware upgrade? Do not disconnect the device during the upgrade.",
+    "pt": "Tem certeza que deseja realizar um upgrade do firmware? Não desconecte o dispositivo durante o upgrade."
+  },
+  {
+    "id": 1341,
+    "zh": "使用本地固件文件升级设备固件",
+    "en": "Upgrade the device firmware using a local firmware file",
+    "pt": "Atualize o firmware do dispositivo usando um arquivo de firmware local"
+  },
+  {
+    "id": 1342,
+    "zh": "升级失败",
+    "en": "Upgrade Failed",
+    "pt": "Atualização falhou"
+  },
+  {
+    "id": 1343,
+    "zh": "升级成功",
+    "en": "Upgrade Successful",
+    "pt": "Atualização bem-sucedida"
+  },
+  {
+    "id": 1344,
+    "zh": "固件升级成功完成",
+    "en": "Firmware Upgrade Successfully Completed",
+    "pt": "Atualização de firmware concluída com sucesso"
+  },
+  {
+    "id": 1345,
+    "zh": "固件升级成功！设备将自动重启。",
+    "en": "Firmware upgrade successful! Device will restart automatically.",
+    "pt": "Atualização de firmware bem-sucedida! O dispositivo reiniciará automaticamente."
+  },
+  {
+    "id": 1346,
+    "zh": "持续触发",
+    "en": "Continuous Trigger",
+    "pt": "Disparo contínuo"
+  },
+  {
+    "id": 1347,
+    "zh": "点击间隔",
+    "en": "Click Interval",
+    "pt": "Intervalo de clique"
+  },
+  {
+    "id": 1348,
+    "zh": "间隔和次数",
+    "en": "Interval and Count",
+    "pt": "Intervalo e contagem"
+  },
+  {
+    "id": 1349,
+    "zh": "点击按键",
+    "en": "Click Key",
+    "pt": "Tecla de clique"
+  },
+  {
+    "id": 1350,
+    "zh": "按键类型",
+    "en": "Key Type",
+    "pt": "Tipo de tecla"
+  },
+  {
+    "id": 1351,
+    "zh": "键盘按键",
+    "en": "Keyboard Key",
+    "pt": "Tecla do teclado"
+  },
+  {
+    "id": 1352,
+    "zh": "根据设置的间隔和次数持续点击左键",
+    "en": "Continuously click left mouse button according to set interval and count.",
+    "pt": "Clique continuamente no botão esquerdo do mouse de acordo com o intervalo e contagem definidos."
+  },
+  {
+    "id": 1353,
+    "zh": "根据设置的间隔和次数持续设置按键",
+    "en": "Continuously press the configured key according to set interval and count.",
+    "pt": "Pressione continuamente a tecla configurada de acordo com o intervalo e contagem definidos."
+  },
+  {
+    "id": 1354,
+    "zh": "根据设置的间隔和次数持续点击按键。",
+    "en": "Continuously press the key according to set interval and count.",
+    "pt": "Pressione continuamente a tecla de acordo com o intervalo e contagem definidos."
+  },
+  {
+    "id": 1355,
+    "zh": "点击次数设置为0时，按下按键后一直触发",
+    "en": "When click count is set to 0, the key will keep triggering after being pressed.",
+    "pt": "Quando a contagem de cliques é definida como 0, a tecla continuará disparando após ser pressionada."
+  },
+  {
+    "id": 1356,
+    "zh": "鼠标按键",
+    "en": "Mouse Key",
+    "pt": "Tecla do mouse"
+  },
+  {
+    "id": 1357,
+    "zh": "未选择",
+    "en": "Not Selected",
+    "pt": "Não selecionado"
+  },
+  {
+    "id": 1358,
+    "zh": "请按下任意键盘键设置",
+    "en": "Press any keyboard key to set",
+    "pt": "Pressione qualquer tecla do teclado para configurar"
+  },
+  {
+    "id": 1359,
+    "zh": "保存并设置",
+    "en": "Save and Set",
+    "pt": "Salvar e configurar"
+  },
+  {
+    "id": 1360,
+    "zh": "请选择鼠标按键",
+    "en": "Please select a mouse key",
+    "pt": "Selecione um botão do mouse"
+  },
+  {
+    "id": 1361,
+    "zh": "3.设置火力键按键",
+    "en": "3. Set Fire Key Button",
+    "pt": "3. Configure o botão da tecla de fogo"
+  },
+  {
+    "id": 1362,
+    "zh": "3.设置要快速触发的按键",
+    "en": "3. Set the key for rapid trigger",
+    "pt": "3. Defina a tecla para disparo rápido"
+  },
+  {
+    "id": 1363,
+    "zh": "单/多次触发",
+    "en": "Single/multiple trigger",
+    "pt": "Disparo único/múltiplo"
+  },
+  {
+    "id": 1364,
+    "zh": "单次/次数",
+    "en": "Single/count",
+    "pt": "Único/Contagem"
+  },
+  {
+    "id": 1365,
+    "zh": "点击次数",
+    "en": "Click count",
+    "pt": "Número de cliques"
+  },
+  {
+    "id": 1366,
+    "zh": "Flash写入完成",
+    "en": "Flash write complete",
+    "pt": "Gravação Flash concluída"
+  },
+  {
+    "id": 1367,
+    "zh": "Flash写入失败",
+    "en": "Flash write failed",
+    "pt": "Gravação Flash falhou"
+  },
+  {
+    "id": 1368,
+    "zh": "切换后，变为修改Fn对应键的按键功能",
+    "en": "After switching, changes Fn key's corresponding button function",
+    "pt": "Após alternar, modifica a função da tecla correspondente ao Fn"
+  },
+  {
+    "id": 1369,
+    "zh": "跟随系统",
+    "en": "Follow system",
+    "pt": "Seguir o sistema"
+  },
+  {
+    "id": 1370,
+    "zh": "鼠标前进键点击",
+    "en": "Mouse forward button click",
+    "pt": "Clique no botão avanço do mouse"
+  },
+  {
+    "id": 1371,
+    "zh": "由左至右",
+    "en": "From left to right",
+    "pt": "Da esquerda para a direita"
+  },
+  {
+    "id": 1372,
+    "zh": "由右至左",
+    "en": "From right to left",
+    "pt": "Da direita para a esquerda"
+  },
+  {
+    "id": 1373,
+    "zh": "全彩模式",
+    "en": "Full color mode",
+    "pt": "Modo de cor completa"
+  },
+  {
+    "id": 1374,
+    "zh": "按键设置",
+    "en": "Key bindings"
+  },
+  {
+    "id": 1375,
+    "zh": "清空并关闭",
+    "en": "Clear and turn off"
+  },
+  {
+    "id": 1376,
+    "zh": "将清空「{name}」的双击 / 长按动作，保留短按。",
+    "en": "Clear double press / hold actions for “{name}” and keep its Press action."
+  },
+  {
+    "id": 1377,
+    "zh": "关闭额外手势？",
+    "en": "Turn off extra gestures?"
+  },
+  {
+    "id": 1378,
+    "zh": "循环切换板载配置",
+    "en": "Cycle onboard profiles"
+  },
+  {
+    "id": 1379,
+    "zh": "特殊键功能",
+    "en": "Special key functions"
+  },
+  {
+    "id": 1380,
+    "zh": "特殊键示意图",
+    "en": "Special key diagram"
+  },
+  {
+    "id": 1381,
+    "zh": "键盘示意 · 按键名称以当前设备为准",
+    "en": "Keyboard illustration · Names follow the connected device"
+  },
+  {
+    "id": 1382,
+    "zh": "键盘已断开，请重新连接。",
+    "en": "Keyboard disconnected. Please reconnect."
+  },
+  {
+    "id": 1383,
+    "zh": "完成",
+    "en": "Done"
+  },
+  {
+    "id": 1384,
+    "zh": "双击",
+    "en": "Double press"
+  },
+  {
+    "id": 1385,
+    "zh": "已绑定其他动作（保留）",
+    "en": "Other assigned action (preserved)"
+  },
+  {
+    "id": 1386,
+    "zh": "此动作需要持续按住：不能绑定双击；短按绑定此动作时，请先更换短按，再设置额外手势。",
+    "en": "This action requires a sustained hold and cannot use double press. Replace the Press action before assigning extra gestures."
+  },
+  {
+    "id": 1387,
+    "zh": "此动作不支持绑定到特殊键。",
+    "en": "This action cannot be assigned to a special key."
+  },
+  {
+    "id": 1388,
+    "zh": "键盘响应无效，请检查连接和固件版本后重新读取。",
+    "en": "Invalid keyboard response. Check the connection and firmware, then reload."
+  },
+  {
+    "id": 1389,
+    "zh": "当前设备不支持此特殊键或手势。",
+    "en": "This device does not support this key or gesture."
+  },
+  {
+    "id": 1390,
+    "zh": "长按",
+    "en": "Hold"
+  },
+  {
+    "id": 1391,
+    "zh": "改键失败，请检查键盘连接后重试。",
+    "en": "Remapping failed. Check the keyboard connection and try again."
+  },
+  {
+    "id": 1392,
+    "zh": "无操作",
+    "en": "No action"
+  },
+  {
+    "id": 1393,
+    "zh": "读取失败，请检查连接和固件是否支持特殊键改键。",
+    "en": "Could not read. Check the connection and firmware support for special keys."
+  },
+  {
+    "id": 1394,
+    "zh": "重做",
+    "en": "Redo"
+  },
+  {
+    "id": 1395,
+    "zh": "重新读取",
+    "en": "Reload"
+  },
+  {
+    "id": 1396,
+    "zh": "所有板载配置共用，不区分 Win / Mac 层。",
+    "en": "Shared by all onboard profiles and Win / Mac layers."
+  },
+  {
+    "id": 1397,
+    "zh": "搜索或选择动作",
+    "en": "Search or select an action"
+  },
+  {
+    "id": 1398,
+    "zh": "短按",
+    "en": "Press"
+  },
+  {
+    "id": 1399,
+    "zh": "切换侧灯灯效",
+    "en": "Cycle side lighting"
+  },
+  {
+    "id": 1400,
+    "zh": "特殊键改键",
+    "en": "Special key remapping"
+  },
+  {
+    "id": 1401,
+    "zh": "未能确认键盘配置，已暂停编辑。请检查连接后重新读取。",
+    "en": "Keyboard configuration is unconfirmed. Editing is paused. Check the connection and reload."
+  },
+  {
+    "id": 1402,
+    "zh": "撤销",
+    "en": "Undo"
+  },
+  {
+    "id": 1403,
+    "zh": "键盘未保存所选动作。",
+    "en": "The keyboard did not save this action."
+  },
+  {
+    "id": 1404,
+    "zh": "功能按键",
+    "en": "Function key",
+    "pt": "Tecla de função"
+  },
+  {
+    "id": 1405,
+    "zh": "F区功能键",
+    "en": "F area function keys",
+    "pt": "Teclas de função da área F"
+  },
+  {
+    "id": 1406,
+    "zh": "关闭通知",
+    "en": "Disable notifications",
+    "pt": "Desativar notificações"
+  },
+  {
+    "id": 1407,
+    "zh": "开启通知",
+    "en": "Enable notifications",
+    "pt": "Ativar notificações"
+  },
+  {
+    "id": 1408,
+    "zh": "添加游戏/应用",
+    "en": "Add game/app",
+    "pt": "Adicionar jogo/aplicativo"
+  },
+  {
+    "id": 1409,
+    "zh": "已添加",
+    "en": "Added",
+    "pt": "Adicionado"
+  },
+  {
+    "id": 1410,
+    "zh": "默认",
+    "en": "Default",
+    "pt": "Padrão"
+  },
+  {
+    "id": 1411,
+    "zh": "此操作将会清空{name}下所有已关联设备,是否继续",
+    "en": "This action will clear all associated devices under {name}. Continue?",
+    "pt": "Esta ação limpará todos os dispositivos associados a {name}. Continuar?"
+  },
+  {
+    "id": 1412,
+    "zh": "删除游戏/应用",
+    "en": "Delete Game/App",
+    "pt": "Excluir Jogo/App"
+  },
+  {
+    "id": 1413,
+    "zh": "在设备配置页面时，自动切换功能暂停使用，以免打断您的配置操作",
+    "en": "When configuring devices, automatic switch is paused to avoid interrupting your operations.",
+    "pt": "Ao configurar o dispositivo, a função de switch automático é pausada para evitar interrupções nas operações."
+  },
+  {
+    "id": 1414,
+    "zh": "{name}模式（默认）",
+    "en": "{name} Mode (Default)",
+    "pt": "Modo {name} (padrão)"
+  },
+  {
+    "id": 1415,
+    "zh": "该应用已存在，请删除后再添加",
+    "en": "App already exists. Please delete and add again.",
+    "pt": "Aplicativo já existe. Exclua e adicione novamente."
+  },
+  {
+    "id": 1416,
+    "zh": "自动切换板载 OFF",
+    "en": "Auto Onboard Switch Off",
+    "pt": "Auto Switch Onboard Desligado"
+  },
+  {
+    "id": 1417,
+    "zh": "自动切换板载 ON",
+    "en": "Auto Onboard Switch On",
+    "pt": "Auto Switch Onboard Ligado"
+  },
+  {
+    "id": 1418,
+    "zh": "管理游戏/应用配置",
+    "en": "Manage Game/App Configuration",
+    "pt": "Gerenciar configuração do jogo/app"
+  },
+  {
+    "id": 1419,
+    "zh": "如需恢复使用，请点击",
+    "en": "To restore, click",
+    "pt": "Para restaurar, clique"
+  },
+  {
+    "id": 1420,
+    "zh": "离开当前页面",
+    "en": "Leave Page",
+    "pt": "Sair da página"
+  },
+  {
+    "id": 1421,
+    "zh": "关联游戏/应用",
+    "en": "Link Game/App",
+    "pt": "Vincular Jogo/App"
+  },
+  {
+    "id": 1422,
+    "zh": "使用教程",
+    "en": "Usage Guide",
+    "pt": "Manual de Uso"
+  },
+  {
+    "id": 1423,
+    "zh": "切换窗口后自动识别当前应用...",
+    "en": "Reading current active process...",
+    "pt": "Lendo processo ativo..."
+  },
+  {
+    "id": 1424,
+    "zh": "选择应用",
+    "en": "Select Application",
+    "pt": "Selecione uma aplicação"
+  },
+  {
+    "id": 1425,
+    "zh": "请选择板载",
+    "en": "Select Onboard",
+    "pt": "Selecione Onboard"
+  },
+  {
+    "id": 1426,
+    "zh": "关联游戏/应用后，即可开启此功能",
+    "en": "Link a game/app to activate this function",
+    "pt": "Vincule um jogo/app para ativar esta função"
+  },
+  {
+    "id": 1427,
+    "zh": "自动切换板载配置",
+    "en": "Auto Switch Onboard",
+    "pt": "Auto Switch Onboard"
+  },
+  {
+    "id": 1428,
+    "zh": "已启动{name}板载配置",
+    "en": "{name} Onboard Configuration activated",
+    "pt": "Configuração Onboard {name} ativa"
+  },
+  {
+    "id": 1429,
+    "zh": "自动配置切换",
+    "en": "Auto Configuration Switch",
+    "pt": "Switch de Configuração Automática"
+  },
+  {
+    "id": 1430,
+    "zh": "当前配置切换处于禁用状态",
+    "en": "The current profile switch is disabled",
+    "pt": "O switch de perfil atual está desativado"
+  },
+  {
+    "id": 1431,
+    "zh": "点击开启自动切换板载配置功能",
+    "en": "Click to enable automatic onboard profile switching",
+    "pt": "Clique para habilitar a alternância automática de perfil embarcado"
+  },
+  {
+    "id": 1432,
+    "zh": "自动切换板载配置已开启，切换应用时将自动加载对应配置",
+    "en": "Automatic onboard profile switching is enabled; corresponding profiles will load automatically when switching apps",
+    "pt": "A alternância automática de perfil embarcado está ativada; perfis correspondentes carregam automaticamente ao alternar apps"
+  },
+  {
+    "id": 1433,
+    "zh": "为什么无法使用？",
+    "en": "Why can't I use this?",
+    "pt": "Por que não posso usar?"
+  },
+  {
+    "id": 1434,
+    "zh": "（默认）",
+    "en": "(Default)",
+    "pt": "(Padrão)"
+  },
+  {
+    "id": 1435,
+    "zh": "度",
+    "en": "deg"
+  },
+  {
+    "id": 1436,
+    "zh": "清除所有按键映射",
+    "en": "Clear all button mappings",
+    "pt": "Limpar todos os mappins de botão"
+  },
+  {
+    "id": 1437,
+    "zh": "确定清除所有手柄映射？",
+    "en": "Are you sure you want to clear all gamepad mappings?",
+    "pt": "Tem certeza que deseja limpar todos os mappins do gamepad?"
+  },
+  {
+    "id": 1438,
+    "zh": "请先开启模拟手柄开关后，再进行映射与摇杆等配置。",
+    "en": "Please enable the simulated gamepad switch first before configuring mappings and joysticks",
+    "pt": "Ative primeiro o switch do gamepad simulado antes de configurar mappins e joysticks"
+  },
+  {
+    "id": 1439,
+    "zh": "配置为空",
+    "en": "Configuration is empty"
+  },
+  {
+    "id": 1440,
+    "zh": "按键按压深度(mm)",
+    "en": "Key press depth (mm)"
+  },
+  {
+    "id": 1441,
+    "zh": "输出值",
+    "en": "Output value"
+  },
+  {
+    "id": 1442,
+    "zh": "全部同步",
+    "en": "Sync All",
+    "pt": "Sincronizar tudo"
+  },
+  {
+    "id": 1443,
+    "zh": "删除此映射",
+    "en": "Delete this mapping",
+    "pt": "Excluir este mapping"
+  },
+  {
+    "id": 1444,
+    "zh": "模拟手柄开关",
+    "en": "Simulated Gamepad Switch",
+    "pt": "Switch do gamepad simulado"
+  },
+  {
+    "id": 1445,
+    "zh": "极值优先摇杆",
+    "en": "Extreme Priority Stick",
+    "pt": "Controle com prioridade extremo"
+  },
+  {
+    "id": 1446,
+    "zh": "模拟手柄输入模式",
+    "en": "Simulated Gamepad Input Mode",
+    "pt": "Modo de entrada do gamepad simulado"
+  },
+  {
+    "id": 1447,
+    "zh": "隐藏说明",
+    "en": "Hide description"
+  },
+  {
+    "id": 1448,
+    "zh": "全部禁用",
+    "en": "Disable All",
+    "pt": "Desativar tudo"
+  },
+  {
+    "id": 1449,
+    "zh": "禁用键盘输入，该模式下只可输出映射好的手柄按键。建议设置Select/Start按键或者快捷键切换键盘板载，方便您退出当前游戏。",
+    "en": "Disable keyboard input. Only mapped gamepad buttons can output in this mode. It is recommended to set Select/Start button or shortcut to switch keyboard onboard for convenient game exit.",
+    "pt": "Desative a entrada do teclado. Apenas os botões do gamepad mapeados podem enviar dados nesse modo. É recomendado configurar o botão Select/Start ou um atalho para alternar a placa do teclado, facilitando a saída do jogo atual."
+  },
+  {
+    "id": 1450,
+    "zh": "按键输出模式",
+    "en": "Key Output Mode",
+    "pt": "Modo de Saída da Tecla"
+  },
+  {
+    "id": 1451,
+    "zh": "按键输出模式说明",
+    "en": "Key Output Mode Description"
+  },
+  {
+    "id": 1452,
+    "zh": "正常",
+    "en": "Normal",
+    "pt": "Normal"
+  },
+  {
+    "id": 1453,
+    "zh": "映射按键和键盘按键值之间混合输入。",
+    "en": "Mixed input between mapped keys and keyboard key values.",
+    "pt": "Entrada mista entre teclas mapeadas e valores de teclas do teclado."
+  },
+  {
+    "id": 1454,
+    "zh": "覆盖映射键",
+    "en": "Override Mapped Keys",
+    "pt": "Substituir Teclas Mapeadas"
+  },
+  {
+    "id": 1455,
+    "zh": "已映射好的手柄按键会覆盖掉键盘按键值，此时映射按键的优先级高于键盘本身的按键值。",
+    "en": "Mapped gamepad buttons override keyboard key values. Mapped keys have higher priority than keyboard key values.",
+    "pt": "As teclas do gamepad mapeadas substituem os valores das teclas do teclado. Nesse momento, as teclas mapeadas têm prioridade sobre os valores das teclas do teclado."
+  },
+  {
+    "id": 1456,
+    "zh": "线性曲线",
+    "en": "Linear Curve",
+    "pt": "Curva Linear"
+  },
+  {
+    "id": 1457,
+    "zh": "暂无映射，请在键盘上选键后点选中间手柄键位",
+    "en": "No mapping. Please select a key on keyboard and click middle gamepad button.",
+    "pt": "Nenhuma mapeamento. Por favor, selecione uma tecla no teclado e clique na tecla do gamepad no meio."
+  },
+  {
+    "id": 1458,
+    "zh": "已配置键盘按键",
+    "en": "Configured Keyboard Keys",
+    "pt": "Teclas do Teclado Configuradas"
+  },
+  {
+    "id": 1459,
+    "zh": "摇杆",
+    "en": "Joystick",
+    "pt": "Joystick"
+  },
+  {
+    "id": 1460,
+    "zh": "按钮/扳机",
+    "en": "Buttons/Trigger",
+    "pt": "Botões/Trigger"
+  },
+  {
+    "id": 1461,
+    "zh": "激进",
+    "en": "Aggressive",
+    "pt": "Agressivo"
+  },
+  {
+    "id": 1462,
+    "zh": "预设曲线",
+    "en": "Preset Curves",
+    "pt": "Curvas Pré-configuradas"
+  },
+  {
+    "id": 1463,
+    "zh": "即时",
+    "en": "Instant",
+    "pt": "Instantâneo"
+  },
+  {
+    "id": 1464,
+    "zh": "线性",
+    "en": "Linear",
+    "pt": "Linear"
+  },
+  {
+    "id": 1465,
+    "zh": "缓慢",
+    "en": "Slow",
+    "pt": "Lento"
+  },
+  {
+    "id": 1466,
+    "zh": "平滑",
+    "en": "Smooth",
+    "pt": "Suave"
+  },
+  {
+    "id": 1467,
+    "zh": "陡峭",
+    "en": "Steep",
+    "pt": "Forte"
+  },
+  {
+    "id": 1468,
+    "zh": "极速",
+    "en": "Turbo",
+    "pt": "Turbo"
+  },
+  {
+    "id": 1469,
+    "zh": "显示说明",
+    "en": "Show description"
+  },
+  {
+    "id": 1470,
+    "zh": "方档摇杆输出",
+    "en": "Square Gate Output",
+    "pt": "Saída de porta quadrada"
+  },
+  {
+    "id": 1471,
+    "zh": "左摇杆",
+    "en": "Left Stick",
+    "pt": "Joystick esquerdo"
+  },
+  {
+    "id": 1472,
+    "zh": "右摇杆",
+    "en": "Right Stick",
+    "pt": "Joystick direito"
+  },
+  {
+    "id": 1473,
+    "zh": "合成角度",
+    "en": "Synthetic Angle",
+    "pt": "Ângulo sintético"
+  },
+  {
+    "id": 1474,
+    "zh": "摇杆设置",
+    "en": "Stick Settings",
+    "pt": "Configurações do joystick"
+  },
+  {
+    "id": 1475,
+    "zh": "布局和映射",
+    "en": "Layout and Mapping",
+    "pt": "Layout e mapeamento"
+  },
+  {
+    "id": 1476,
+    "zh": "A键",
+    "en": "Button A",
+    "pt": "Botão A"
+  },
+  {
+    "id": 1477,
+    "zh": "B键",
+    "en": "Button B",
+    "pt": "Botão B"
+  },
+  {
+    "id": 1478,
+    "zh": "X键",
+    "en": "Button X",
+    "pt": "Botão X"
+  },
+  {
+    "id": 1479,
+    "zh": "Y键",
+    "en": "Button Y",
+    "pt": "Botão Y"
+  },
+  {
+    "id": 1480,
+    "zh": "方向键向下",
+    "en": "D-Pad Down",
+    "pt": "D-Pad para baixo"
+  },
+  {
+    "id": 1481,
+    "zh": "方向键向左",
+    "en": "D-Pad Left",
+    "pt": "D-Pad para a esquerda"
+  },
+  {
+    "id": 1482,
+    "zh": "方向键向右",
+    "en": "D-Pad Right",
+    "pt": "D-Pad para a direita"
+  },
+  {
+    "id": 1483,
+    "zh": "方向键向上",
+    "en": "D-Pad Up",
+    "pt": "D-Pad para cima"
+  },
+  {
+    "id": 1484,
+    "zh": "菜单",
+    "en": "Menu",
+    "pt": "Menu"
+  },
+  {
+    "id": 1485,
+    "zh": "左肩键",
+    "en": "Left Shoulder Button",
+    "pt": "Botão de ombro esquerdo"
+  },
+  {
+    "id": 1486,
+    "zh": "左摇杆按下",
+    "en": "Left Stick Press",
+    "pt": "Pressão do joystick esquerdo"
+  },
+  {
+    "id": 1487,
+    "zh": "左扳机",
+    "en": "Left Trigger",
+    "pt": "Gatilho esquerdo"
+  },
+  {
+    "id": 1488,
+    "zh": "左摇杆向下",
+    "en": "Left Stick Down",
+    "pt": "Palanca Esquerda para Baixo"
+  },
+  {
+    "id": 1489,
+    "zh": "左摇杆向左",
+    "en": "Left Stick Left",
+    "pt": "Palanca Esquerda para a Esquerda"
+  },
+  {
+    "id": 1490,
+    "zh": "左摇杆向右",
+    "en": "Left Stick Right",
+    "pt": "Palanca Esquerda para a Direita"
+  },
+  {
+    "id": 1491,
+    "zh": "左摇杆向上",
+    "en": "Left Stick Up",
+    "pt": "Palanca Esquerda para Cima"
+  },
+  {
+    "id": 1492,
+    "zh": "右肩键",
+    "en": "Right Shoulder Button",
+    "pt": "Botão de Ombro Direito"
+  },
+  {
+    "id": 1493,
+    "zh": "右摇杆按下",
+    "en": "Right Stick Press",
+    "pt": "Pressionar Palanca Direita"
+  },
+  {
+    "id": 1494,
+    "zh": "右扳机",
+    "en": "Right Trigger",
+    "pt": "Gatilho Direito"
+  },
+  {
+    "id": 1495,
+    "zh": "右摇杆向下",
+    "en": "Right Stick Down",
+    "pt": "Palanca Direita para Baixo"
+  },
+  {
+    "id": 1496,
+    "zh": "右摇杆向左",
+    "en": "Right Stick Left",
+    "pt": "Palanca Direita para a Esquerda"
+  },
+  {
+    "id": 1497,
+    "zh": "右摇杆向右",
+    "en": "Right Stick Right",
+    "pt": "Palanca Direita para a Direita"
+  },
+  {
+    "id": 1498,
+    "zh": "右摇杆向上",
+    "en": "Right Stick Up",
+    "pt": "Palanca Direita para Cima"
+  },
+  {
+    "id": 1499,
+    "zh": "开始",
+    "en": "Start",
+    "pt": "Iniciar"
+  },
+  {
+    "id": 1500,
+    "zh": "生成",
+    "en": "Generate",
+    "pt": "Gerar"
+  },
+  {
+    "id": 1501,
+    "zh": "选择文件",
+    "en": "Select File",
+    "pt": "Selecionar Arquivo"
+  },
+  {
+    "id": 1502,
+    "zh": "去校准",
+    "en": "Calibrate",
+    "pt": "Calibrar"
+  },
+  {
+    "id": 1503,
+    "zh": "前往下载客户端",
+    "en": "Go to Download Client",
+    "pt": "Baixar Cliente"
+  },
+  {
+    "id": 1504,
+    "zh": "正在唤起浏览器登录...",
+    "en": "Opening browser to login...",
+    "pt": "Abrindo navegador para login..."
+  },
+  {
+    "id": 1505,
+    "zh": "去更新",
+    "en": "Update",
+    "pt": "Atualizar"
+  },
+  {
+    "id": 1506,
+    "zh": "{action}：{target}",
+    "en": "{action}: {target}",
+    "pt": "{action}: {target}"
+  },
+  {
+    "id": 1507,
+    "zh": "使用中",
+    "en": "Active",
+    "pt": "Em uso"
+  },
+  {
+    "id": 1508,
+    "zh": "处理中…",
+    "en": "Processing…",
+    "pt": "Processando…"
+  },
+  {
+    "id": 1509,
+    "zh": "虚拟 7.1 环绕音效",
+    "en": "Virtual 7.1 surround sound",
+    "pt": "Som surround virtual 7.1"
+  },
+  {
+    "id": 1510,
+    "zh": "选择音频驱动",
+    "en": "Choose an audio driver",
+    "pt": "Escolher driver de áudio"
+  },
+  {
+    "id": 1511,
+    "zh": "正在清理耳机连接记录",
+    "en": "Clearing headset connection records",
+    "pt": "Limpando os registros de conexão do headset"
+  },
+  {
+    "id": 1512,
+    "zh": "开始清理",
+    "en": "Start cleanup",
+    "pt": "Iniciar limpeza"
+  },
+  {
+    "id": 1513,
+    "zh": "正在清理剩余驱动文件和服务",
+    "en": "Removing remaining driver files and services",
+    "pt": "Removendo arquivos e serviços restantes do driver"
+  },
+  {
+    "id": 1514,
+    "zh": "安装和系统复查已完成。若设备未恢复，请重新插拔接收器或 USB 线，再进入设备并试听。",
+    "en": "Installation and system verification are complete. If the device has not returned, reconnect the receiver or USB cable, reopen the device and test playback.",
+    "pt": "Instalação e verificação concluídas. Se o dispositivo não voltar, reconecte o receptor ou cabo USB, reabra o dispositivo e teste o som."
+  },
+  {
+    "id": 1515,
+    "zh": "设置",
+    "en": "Set up",
+    "pt": "Configurar"
+  },
+  {
+    "id": 1516,
+    "zh": "两套驱动存在冲突，请选择要保留的一套",
+    "en": "Driver conflict. Choose which driver to keep.",
+    "pt": "Conflito de drivers. Escolha qual manter."
+  },
+  {
+    "id": 1517,
+    "zh": "错误详情",
+    "en": "Error details",
+    "pt": "Detalhes do erro"
+  },
+  {
+    "id": 1518,
+    "zh": "尚未安装音频驱动，推荐安装 {target}",
+    "en": "No audio driver installed. We recommend installing {target}.",
+    "pt": "Nenhum driver de áudio instalado. Recomendamos instalar {target}."
+  },
+  {
+    "id": 1519,
+    "zh": "尚未安装音频驱动，推荐安装 THX 空间音效",
+    "en": "No audio driver installed. THX Spatial Audio is recommended.",
+    "pt": "Nenhum driver de áudio instalado. Recomendamos o THX Spatial Audio."
+  },
+  {
+    "id": 1520,
+    "zh": "操作未完成",
+    "en": "Operation incomplete",
+    "pt": "Operação incompleta"
+  },
+  {
+    "id": 1521,
+    "zh": "本次操作未完成。请查看错误详情；若耳机无法使用，请重新插拔设备后，到「其他设置」重新检测。",
+    "en": "This operation did not finish. Check the error details. If the headset does not work, reconnect it and check again in Other settings.",
+    "pt": "A operação não foi concluída. Consulte os detalhes do erro. Se o headset não funcionar, reconecte-o e verifique novamente em “Outras configurações”."
+  },
+  {
+    "id": 1522,
+    "zh": "正在继续卸载旧驱动，请稍候",
+    "en": "Continuing to remove the old driver. Please wait.",
+    "pt": "Continuando a remoção do driver antigo. Aguarde."
+  },
+  {
+    "id": 1523,
+    "zh": "正在检查驱动与关联设备",
+    "en": "Checking drivers and related devices",
+    "pt": "Verificando drivers e dispositivos relacionados"
+  },
+  {
+    "id": 1524,
+    "zh": "将安装 {target}。两套驱动只能使用一套，之后可在其他设置中切换。",
+    "en": "Install {target}. Only one driver can be used at a time; you can switch later in Other settings.",
+    "pt": "Instalar {target}. Apenas um driver pode ser usado por vez; você poderá trocar em Outras configurações."
+  },
+  {
+    "id": 1525,
+    "zh": "安装完成，可稍后重启",
+    "en": "Installation complete. Restart later.",
+    "pt": "Instalação concluída. Reinicie mais tarde."
+  },
+  {
+    "id": 1526,
+    "zh": "正在安装驱动。如弹出 Windows 权限提示，请选择“是”",
+    "en": "Installing the driver. If Windows asks for permission, select “Yes”.",
+    "pt": "Instalando o driver. Se o Windows pedir permissão, selecione “Sim”."
+  },
+  {
+    "id": 1527,
+    "zh": "知道了，稍后重启",
+    "en": "Got it, restart later",
+    "pt": "Entendi, reiniciar depois"
+  },
+  {
+    "id": 1528,
+    "zh": "管理与切换",
+    "en": "Manage or switch",
+    "pt": "Gerenciar ou trocar"
+  },
+  {
+    "id": 1529,
+    "zh": "未安装",
+    "en": "Not installed",
+    "pt": "Não instalado"
+  },
+  {
+    "id": 1530,
+    "zh": "无声音修复",
+    "en": "Fix no sound",
+    "pt": "Corrigir ausência de som"
+  },
+  {
+    "id": 1531,
+    "zh": "知道了",
+    "en": "Got it",
+    "pt": "Entendi"
+  },
+  {
+    "id": 1532,
+    "zh": "设备可能暂时消失，后台仍在执行。请勿退出客户端或拔插设备，等待最终结果。",
+    "en": "The device may temporarily disappear while work continues. Do not exit the app or unplug the device. Wait for the final result.",
+    "pt": "O dispositivo pode desaparecer temporariamente enquanto a operação continua. Não feche o app nem desconecte o dispositivo. Aguarde o resultado final."
+  },
+  {
+    "id": 1533,
+    "zh": "驱动安装不完整，请在其他设置中修复",
+    "en": "Driver installation incomplete. Repair it in Other settings.",
+    "pt": "Instalação incompleta. Repare em Outras configurações."
+  },
+  {
+    "id": 1534,
+    "zh": "正在下载并校验安装包",
+    "en": "Downloading and verifying packages",
+    "pt": "Baixando e verificando pacotes"
+  },
+  {
+    "id": 1535,
+    "zh": "安装 THX 后，即可使用空间音效。是否前往安装？\n取消后不再提醒，你仍可在「其他设置 → 音频驱动」中安装。",
+    "en": "Install THX to use spatial audio. Go to installation?\nCancel to stop future reminders. You can still install it under Other settings → Audio driver.",
+    "pt": "Instale o THX para usar áudio espacial. Ir para a instalação?\nAo cancelar, este lembrete não será exibido novamente. Você ainda poderá instalar em “Outras configurações → Driver de áudio”."
+  },
+  {
+    "id": 1536,
+    "zh": "开启 THX 空间音效",
+    "en": "Enable THX Spatial Audio",
+    "pt": "Ativar áudio espacial THX"
+  },
+  {
+    "id": 1537,
+    "zh": "音效已就绪",
+    "en": "Audio effects ready",
+    "pt": "Efeitos de áudio prontos"
+  },
+  {
+    "id": 1538,
+    "zh": "切换尚未完成，需要重启后继续",
+    "en": "Switching is incomplete. Restart to continue.",
+    "pt": "Mudança incompleta. Reinicie para continuar."
+  },
+  {
+    "id": 1539,
+    "zh": "请在方便时重启电脑，再到「其他设置」重新开始切换。客户端不会自动重启电脑。",
+    "en": "When convenient, restart your computer, then start switching again in Other settings. The app will not restart your computer automatically.",
+    "pt": "Quando for conveniente, reinicie o computador e inicie a mudança novamente em “Outras configurações”. O aplicativo não reiniciará seu computador automaticamente."
+  },
+  {
+    "id": 1540,
+    "zh": "推荐安装 THX",
+    "en": "THX recommended",
+    "pt": "THX recomendado"
+  },
+  {
+    "id": 1541,
+    "zh": "推荐安装 {target}",
+    "en": "Install {target}",
+    "pt": "Instalar {target}"
+  },
+  {
+    "id": 1542,
+    "zh": "请重新连接设备并试听",
+    "en": "Reconnect and test the sound",
+    "pt": "Reconecte e teste o som"
+  },
+  {
+    "id": 1543,
+    "zh": "拔下耳机接收器或 USB 线，等待几秒后重新插入。保持此窗口打开，设备就绪后将自动继续。",
+    "en": "Unplug the headset receiver or USB cable, wait a few seconds, then plug it back in. Keep this window open; setup will continue automatically when ready.",
+    "pt": "Desconecte o receptor ou o cabo USB, aguarde alguns segundos e conecte novamente. Mantenha esta janela aberta; a configuração continuará automaticamente."
+  },
+  {
+    "id": 1544,
+    "zh": "剩余 {seconds} 秒",
+    "en": "{seconds} seconds remaining",
+    "pt": "Restam {seconds} segundos"
+  },
+  {
+    "id": 1545,
+    "zh": "等待超时，未能确认设备就绪。请检查接收器或 USB 线连接，再前往其他设置重新检测。",
+    "en": "Timed out waiting for the device. Check the receiver or USB cable, then check again in Other Settings.",
+    "pt": "O tempo de espera terminou. Verifique o receptor ou o cabo USB e faça uma nova verificação em Outras configurações."
+  },
+  {
+    "id": 1546,
+    "zh": "请现在重新插拔设备",
+    "en": "Reconnect your headset now",
+    "pt": "Reconecte seu headset agora"
+  },
+  {
+    "id": 1547,
+    "zh": "驱动包已安装，正在等待设备连接",
+    "en": "Driver packages installed. Waiting for the device to connect.",
+    "pt": "Pacotes de driver instalados. Aguardando a conexão do dispositivo."
+  },
+  {
+    "id": 1548,
+    "zh": "重新检测",
+    "en": "Check again",
+    "pt": "Verificar novamente"
+  },
+  {
+    "id": 1549,
+    "zh": "正在卸载原驱动",
+    "en": "Removing the previous driver",
+    "pt": "Removendo o driver anterior"
+  },
+  {
+    "id": 1550,
+    "zh": "修复",
+    "en": "Repair",
+    "pt": "Reparar"
+  },
+  {
+    "id": 1551,
+    "zh": "请先确认 Windows 的声音输出已选择当前耳机，且未静音。\n清理会重置此型号耳机的连接记录，耳机和麦克风会暂时断开，已安装的驱动和其他型号设备不受影响。\n请先结束通话或录音。清理完成后，按提示重新插拔接收器或 USB 线；如需重启，会另行提示。",
+    "en": "First select this headset as the Windows audio output and make sure it is not muted.\nCleanup resets connection records for this headset model. The headset and microphone will disconnect temporarily. Installed drivers and other device models are unaffected.\nEnd calls or recordings first. After cleanup, follow the instructions to reconnect the receiver or USB cable. We will let you know if a restart is needed.",
+    "pt": "Primeiro, selecione este headset como saída de áudio do Windows e verifique se não está no mudo.\nA limpeza redefine os registros de conexão deste modelo. O headset e o microfone serão desconectados temporariamente. Os drivers instalados e outros modelos não serão afetados.\nEncerre chamadas ou gravações antes de começar. Após a limpeza, siga as instruções para reconectar o receptor ou cabo USB. Avisaremos se for necessário reiniciar."
+  },
+  {
+    "id": 1552,
+    "zh": "清理完成。请重新插拔接收器或 USB 线，再播放声音，检查是否恢复。若仍无声音，请确认 Windows 的声音输出已选择当前耳机。",
+    "en": "Cleanup complete. Unplug and reconnect the receiver or USB cable, then play audio to check whether sound has returned. If there is still no sound, select this headset as the Windows audio output.",
+    "pt": "Limpeza concluída. Desconecte e reconecte o receptor ou cabo USB e reproduza um áudio para verificar se o som voltou. Se ainda não houver som, selecione este headset como saída de áudio do Windows."
+  },
+  {
+    "id": 1553,
+    "zh": "检测到驱动残留。请点击对应驱动的“清理”，确认卸载后再重新检测。",
+    "en": "Leftover drivers detected. Select Clean up on the affected driver, confirm removal, then check again.",
+    "pt": "Drivers residuais detectados. Selecione Limpar no driver afetado, confirme a remoção e verifique novamente."
+  },
+  {
+    "id": 1554,
+    "zh": "部分更改可能在重启后生效。你可以稍后自行重启电脑；若无声音或音效异常，建议重启后再试。",
+    "en": "Some changes may take effect after a restart. You can restart your computer yourself later. If sound is missing or effects are not working correctly, try again after restarting.",
+    "pt": "Algumas alterações podem entrar em vigor após uma reinicialização. Você pode reiniciar o computador manualmente mais tarde. Se o som ou os efeitos não funcionarem corretamente, tente novamente após reiniciar."
+  },
+  {
+    "id": 1555,
+    "zh": "建议稍后重启",
+    "en": "Restart recommended",
+    "pt": "Reinicialização recomendada"
+  },
+  {
+    "id": 1556,
+    "zh": "正在切换音频驱动",
+    "en": "Switching audio driver",
+    "pt": "Trocando driver de áudio"
+  },
+  {
+    "id": 1557,
+    "zh": "前往其他设置",
+    "en": "Go to Other settings",
+    "pt": "Ir para outras configurações"
+  },
+  {
+    "id": 1558,
+    "zh": "声卡驱动",
+    "en": "Sound card driver",
+    "pt": "Driver da placa de som"
+  },
+  {
+    "id": 1559,
+    "zh": "开始切换",
+    "en": "Start switching",
+    "pt": "Iniciar mudança"
+  },
+  {
+    "id": 1560,
+    "zh": "实际执行步骤",
+    "en": "Operation steps",
+    "pt": "Etapas da operação"
+  },
+  {
+    "id": 1561,
+    "zh": "正在停止旧驱动服务",
+    "en": "Stopping the previous driver service",
+    "pt": "Parando o serviço do driver anterior"
+  },
+  {
+    "id": 1562,
+    "zh": "切换完成",
+    "en": "Switch complete",
+    "pt": "Troca concluída"
+  },
+  {
+    "id": 1563,
+    "zh": "切换",
+    "en": "Switch",
+    "pt": "Trocar"
+  },
+  {
+    "id": 1564,
+    "zh": "切换后将使用 {target}，原有音效将停用。\n过程中声音会暂时中断，请勿拔出设备。若需要重启，我们会提示你下一步操作。",
+    "en": "You will use {target} after switching. Your current audio effects will be disabled.\nSound will stop temporarily. Do not unplug the device. If a restart is needed, we will explain what to do next.",
+    "pt": "Após a mudança, você usará {target}. Os efeitos de áudio atuais serão desativados.\nO som será interrompido temporariamente. Não desconecte o dispositivo. Se for necessário reiniciar, indicaremos o próximo passo."
+  },
+  {
+    "id": 1565,
+    "zh": "切换到 {target}？",
+    "en": "Switch to {target}?",
+    "pt": "Mudar para {target}?"
+  }
+]

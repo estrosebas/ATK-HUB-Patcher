@@ -1,0 +1,3134 @@
+[
+  {
+    "id": 0,
+    "zh": "ATK官网",
+    "en": "ATK Official Website",
+    "pt": "Site Oficial da ATK"
+  },
+  {
+    "id": 1,
+    "zh": "继续",
+    "en": "Continue",
+    "pt": "Continuar"
+  },
+  {
+    "id": 2,
+    "zh": "自定义",
+    "en": "Customization",
+    "pt": "Customização"
+  },
+  {
+    "id": 3,
+    "zh": "本地",
+    "en": "Local",
+    "pt": "Local"
+  },
+  {
+    "id": 4,
+    "zh": "行程",
+    "en": "Travel",
+    "pt": "Viagem"
+  },
+  {
+    "id": 5,
+    "zh": "未知",
+    "en": "Unknown",
+    "pt": "Desconhecido"
+  },
+  {
+    "id": 6,
+    "zh": "更新",
+    "en": "Update",
+    "pt": "Atualizar"
+  },
+  {
+    "id": 7,
+    "zh": "一个快捷指令最多可录制{max}个动作",
+    "en": "A macro can record up to {max} actions",
+    "pt": "Um macro pode gravar até {max} ações"
+  },
+  {
+    "id": 8,
+    "zh": "鼠标异常休眠，点我！",
+    "en": "Abnormal mouse sleep, click me!",
+    "pt": "Dormir anormal da mouse, clique em mim!"
+  },
+  {
+    "id": 9,
+    "zh": "关于我们",
+    "en": "About Us",
+    "pt": "Sobre nós"
+  },
+  {
+    "id": 10,
+    "zh": "绝对按键1优先",
+    "en": "Absolute Key 1 Priority",
+    "pt": "Prioridade da tecla absoluta 1"
+  },
+  {
+    "id": 11,
+    "zh": "绝对按键2优先",
+    "en": "Absolute Key 2 Priority",
+    "pt": "Prioridade da tecla absoluta 2"
+  },
+  {
+    "id": 12,
+    "zh": "账号登录",
+    "en": "Account Login",
+    "pt": "Login da conta"
+  },
+  {
+    "id": 13,
+    "zh": "设备应答错误",
+    "en": "Device ack error",
+    "pt": "Erro de resposta do dispositivo"
+  },
+  {
+    "id": 14,
+    "zh": "添加",
+    "en": "Add",
+    "pt": "Adicionar"
+  },
+  {
+    "id": 15,
+    "zh": "新增配置",
+    "en": "Add config",
+    "pt": "Adicionar configuração"
+  },
+  {
+    "id": 16,
+    "zh": "新增DPI档位",
+    "en": "Add DPI file",
+    "pt": "Adicionar arquivo DPI"
+  },
+  {
+    "id": 17,
+    "zh": "前进",
+    "en": "Advance",
+    "pt": "Avançar"
+  },
+  {
+    "id": 18,
+    "zh": "已配置高级键",
+    "en": "Advanced key already configured",
+    "pt": "Tecla avançada já configurada"
+  },
+  {
+    "id": 19,
+    "zh": "请点击上方键盘按键绑定",
+    "en": "Click the keyboard key above to bind",
+    "pt": "Clique na tecla do teclado acima para vincular"
+  },
+  {
+    "id": 20,
+    "zh": "2.设置组合键",
+    "en": "2. Set combination key",
+    "pt": "2. Defina a tecla de combinação"
+  },
+  {
+    "id": 21,
+    "zh": "触底",
+    "en": "Bottom touch",
+    "pt": "Tocar o fundo"
+  },
+  {
+    "id": 22,
+    "zh": "将一个按键根据按压和松开的程度不同，绑定1至4种功能",
+    "en": "Bind 1 to 4 functions to a single key based on press and release intensity",
+    "pt": "Vincule 1 a 4 funções a uma tecla com base na intensidade de pressão e liberação"
+  },
+  {
+    "id": 23,
+    "zh": "- 点击 \"+\" 图标：设置单次触发",
+    "en": "- Click the \"+\" icon: Set single trigger",
+    "pt": "- Clique no ícone \"+\" : Configure disparo único"
+  },
+  {
+    "id": 24,
+    "zh": "- 再次点击 \"+\" 图标：取消选中",
+    "en": "- Click the \"+\" icon again: Cancel selection",
+    "pt": "- Clique novamente no ícone \"+\" : Cancelar seleção"
+  },
+  {
+    "id": 25,
+    "zh": "- 如需重复动作，只需回到原键程位置即可继续，无需重设",
+    "en": "- For repeated actions, simply return to the original key travel position to continue; no reset needed",
+    "pt": "- Para ações repetidas, basta retornar à posição original da tecla para continuar — sem necessidade de reconfigurar"
+  },
+  {
+    "id": 26,
+    "zh": "- 按住拖动：连续触发",
+    "en": "- Hold and drag: Continuous trigger",
+    "pt": "- Segure e arraste : Disparo contínuo"
+  },
+  {
+    "id": 27,
+    "zh": "复位",
+    "en": "Reset",
+    "pt": "Redefinir"
+  },
+  {
+    "id": 28,
+    "zh": "1.设置动态按键",
+    "en": "1.Set Dynamic Keys",
+    "pt": "1.Configurar teclas dinâmicas"
+  },
+  {
+    "id": 29,
+    "zh": "按压",
+    "en": "Press",
+    "pt": "Pressão"
+  },
+  {
+    "id": 30,
+    "zh": "2.间隔和次数",
+    "en": "2. Interval and Count",
+    "pt": "2.Intervalo e contagem"
+  },
+  {
+    "id": 31,
+    "zh": "按键 {num}",
+    "en": "Key {num}",
+    "pt": "Tecla {num}"
+  },
+  {
+    "id": 32,
+    "zh": "已达到最大绑定数量",
+    "en": "Maximum binding count reached",
+    "pt": "Número máximo de vinculações atingido"
+  },
+  {
+    "id": 33,
+    "zh": "单键可区分点击与长按，分别触发不同功能",
+    "en": "A single key can distinguish between click and long press to trigger different functions",
+    "pt": "Uma única tecla pode distinguir entre clique e pressão prolongada para acionar funções diferentes"
+  },
+  {
+    "id": 34,
+    "zh": "按下键盘按键",
+    "en": "Press the keyboard key",
+    "pt": "Pressione a tecla do teclado"
+  },
+  {
+    "id": 35,
+    "zh": "由于需要判断是否为单击需要判断时间，触发单击时会比正常按键稍慢。开启快速触发并降低重置距离可改善体验，但仍不如正常按键流畅",
+    "en": "Since identifying a click requires time, single click triggers slightly slower than a normal key. Enable Quick Trigger and reduce Reset Distance to improve experience, but it won't be as smooth as a normal key",
+    "pt": "Como a identificação de um clique requer tempo, o disparo de clique único é um pouco mais lento que uma tecla normal. Ative o Disparo Rápido e reduza a Distância de Redefinição para melhorar a experiência, mas não será tão suave quanto uma tecla normal"
+  },
+  {
+    "id": 36,
+    "zh": "设置MT按键",
+    "en": "Set MT Key",
+    "pt": "Configurar tecla MT"
+  },
+  {
+    "id": 37,
+    "zh": "短按",
+    "en": "Short Press",
+    "pt": "Pressão Curta"
+  },
+  {
+    "id": 38,
+    "zh": "按下键盘或从上方预览图中选择按键",
+    "en": "Press the keyboard or select keys from the preview above",
+    "pt": "Pressione o teclado ou clique para selecionar a tecla"
+  },
+  {
+    "id": 39,
+    "zh": "按下键盘或点击选择按键",
+    "en": "Press the keyboard or click to select the key",
+    "pt": "Pressione o teclado ou clique para selecionar a tecla"
+  },
+  {
+    "id": 40,
+    "zh": "快速触发",
+    "en": "Rapid Trigger",
+    "pt": "Gatilho Rápido"
+  },
+  {
+    "id": 41,
+    "zh": "同时按下两个按键时，触发按下键程更深的那个按键",
+    "en": "When pressing two keys at the same time, trigger the key with deeper press travel",
+    "pt": "Ao pressionar duas teclas ao mesmo tempo, acione a tecla com percurso de pressão mais profundo"
+  },
+  {
+    "id": 42,
+    "zh": "1.选择按键",
+    "en": "1.Select Key",
+    "pt": "1. Selecione a Tecla"
+  },
+  {
+    "id": 43,
+    "zh": "2.设置行程",
+    "en": "2.Set Travel",
+    "pt": "2. Defina o Percurso"
+  },
+  {
+    "id": 44,
+    "zh": "从上方预览图中选择按键",
+    "en": "Select keys from the preview above",
+    "pt": "Selecione teclas na pré-visualização acima"
+  },
+  {
+    "id": 45,
+    "zh": "高级键的触发行程会覆盖已有行程设置",
+    "en": "The trigger travel of the advanced key overrides existing travel settings",
+    "pt": "O percurso de ativação da tecla avançada substitui as configurações de percurso existentes"
+  },
+  {
+    "id": 46,
+    "zh": "迅洁（RS）",
+    "en": "Rapid Switching (RS)",
+    "pt": "Rapid Switch (RS)"
+  },
+  {
+    "id": 47,
+    "zh": "选择按键",
+    "en": "Select Key",
+    "pt": "Selecione a Tecla"
+  },
+  {
+    "id": 48,
+    "zh": "从上方键盘选择按键",
+    "en": "Select keys from the keyboard above",
+    "pt": "Selecione teclas do teclado acima"
+  },
+  {
+    "id": 49,
+    "zh": "同时按下两个按键时，根据预设快速触发指定按键",
+    "en": "When pressing two buttons simultaneously, quickly triggers the preset specified button",
+    "pt": "Ao pressionar duas teclas simultaneamente, aciona rapidamente a tecla especificada"
+  },
+  {
+    "id": 50,
+    "zh": "2.行为模式",
+    "en": "2.Behavior Mode",
+    "pt": "2.Modo de Comportamento"
+  },
+  {
+    "id": 51,
+    "zh": "3.设置行程",
+    "en": "3.Set Stroke",
+    "pt": "3.Configurar Curso"
+  },
+  {
+    "id": 52,
+    "zh": "选择两个按键同时触发时的行为",
+    "en": "Select behavior when both buttons are triggered simultaneously",
+    "pt": "Selecione o comportamento quando ambas forem acionadas"
+  },
+  {
+    "id": 53,
+    "zh": "SOCD功能目前已被部分游戏（如CS2）限制或禁用。请勿在竞技对战环境中开启该功能，以免触发封禁或其他处罚风险。",
+    "en": "SOCD function is currently restricted or disabled in some games (e.g., CS2). Do not enable it in competitive environments to avoid bans or penalties.",
+    "pt": "A função SOCD está restrita ou desativada em alguns jogos (ex. CS2). Não ativá-la em ambientes competitivos."
+  },
+  {
+    "id": 54,
+    "zh": "瞬时释放 (SOCD)",
+    "en": "Instant Release (SOCD)",
+    "pt": "Liberação Instantânea (SOCD)"
+  },
+  {
+    "id": 55,
+    "zh": "单击按键可开关持续触发，长按则正常触发",
+    "en": "Single click toggles continuous activation, long press triggers normally",
+    "pt": "Clique simples ativa/desativa ativação contínua, pressão longa aciona normalmente"
+  },
+  {
+    "id": 56,
+    "zh": "单击按键可开关持续触发",
+    "en": "Single click toggles continuous activation",
+    "pt": "Clique simples ativa/desativa ativação contínua"
+  },
+  {
+    "id": 57,
+    "zh": "设置TGL按键",
+    "en": "Set TGL Button",
+    "pt": "Configurar Tecla TGL"
+  },
+  {
+    "id": 58,
+    "zh": "添加高级键",
+    "en": "Add Advanced Key",
+    "pt": "Adicionar tecla avançada"
+  },
+  {
+    "id": 59,
+    "zh": "动态键程 (DKS)",
+    "en": "Dynamic Keystroke Length (DKS)",
+    "pt": "Comprimento de Tecla Dinâmico (DKS)"
+  },
+  {
+    "id": 60,
+    "zh": "可将按下触发和松开重置磁轴的过程中7种状态，分配至多4种不同的改键。实现在不同按压程度和不同松开程度，分别触发不同按键，如按下触发A，松开触发D来实现快速急停。",
+    "en": "Distributes 7 states of the magnetic axis during press and release to up to 4 different key remaps. Enables triggering different keys at different press and release degrees, such as pressing triggers A and releasing triggers D for rapid emergency stop.",
+    "pt": "Distribui 7 estados do eixo magnético durante o pressionamento e soltura para até 4 remapeamentos de teclas diferentes. Permite acionar teclas diferentes em diferentes graus de pressionamento e soltura, como pressionar aciona A e soltar aciona D para parada de emergência rápida."
+  },
+  {
+    "id": 61,
+    "zh": "磁轴高级键，可以将一个按键根据按压和松开的程度不同，绑定1至4种功能",
+    "en": "Magnetic advanced key allows you to bind 1 to 4 functions to a single key based on the degree of pressing and releasing.",
+    "pt": "A tecla avançada magnética permite vincular 1 a 4 funções a uma única tecla com base no grau de pressão e liberação."
+  },
+  {
+    "id": 62,
+    "zh": "可以将一个按键根据按压和松开的程度",
+    "en": "A button can be configured based on the degree of pressing and releasing",
+    "pt": "Um botão pode ser configurado com base no grau de pressão e liberação"
+  },
+  {
+    "id": 63,
+    "zh": "不同，绑定1至4种功能",
+    "en": "Different, bind 1 to 4 functions",
+    "pt": "Diferente, vincular 1 a 4 funções"
+  },
+  {
+    "id": 64,
+    "zh": "按住/单击 (MT)",
+    "en": "Hold/Click (MT)",
+    "pt": "Segurar/Clicar (MT)"
+  },
+  {
+    "id": 65,
+    "zh": "可通过监测磁轴是按住还是快速单击一下，来实现分别触发不同的按键，如长按持续触发A，单击触发一次D。",
+    "en": "Allows configuring different keys for holding or quickly clicking the magnetic axis, e.g., holding triggers A continuously, quick click triggers D once.",
+    "pt": "Permite configurar teclas diferentes para segurar ou clicar rapidamente no eixo magnético, por exemplo, segurar dispara A continuamente e clicar rapidamente dispara D uma vez."
+  },
+  {
+    "id": 66,
+    "zh": "磁轴高级键，可以将一个按键更改为，按压为一种按键，单击为另一种按键",
+    "en": "Advanced Magnetic Axis Key: Configures one key such that pressing and clicking perform different functions.",
+    "pt": "Tecla Avançada de Eixo Magnético: Configura uma tecla para que pressão e clique executem funções diferentes."
+  },
+  {
+    "id": 67,
+    "zh": "按住为一种按键，",
+    "en": "Hold for one type of key,",
+    "pt": "Segure para um tipo de tecla,"
+  },
+  {
+    "id": 68,
+    "zh": "单击为另一种按键。",
+    "en": "Click for another key.",
+    "pt": "Clique para uma tecla diferente."
+  },
+  {
+    "id": 69,
+    "zh": "切换开关 (TGL)",
+    "en": "Toggle Switch (TGL)",
+    "pt": "Interruptor Toggle (TGL)"
+  },
+  {
+    "id": 70,
+    "zh": "单击按键可开关持续触发，按住按键则为正常触发行为。如可设置为单击后持续触发C，再次单击后停止触发C，长按为正常触发C，在游戏中实现动态的切换蹲下和长按蹲下。",
+    "en": "A single click toggles continuous trigger on/off, while holding the button is normal trigger behavior. For example, it can be set to continuously trigger C with a single click, stop triggering C with another click, and trigger C normally when held, realizing dynamic switching between crouching and long-press crouching in games.",
+    "pt": "Um clique alterna o disparo contínuo entre ligado/desligado, enquanto segurar o botão é o comportamento normal de disparo. Por exemplo, pode ser configurado para disparar C continuamente com um clique, parar o disparo de C com outro clique e disparar C normalmente quando segurado, realizando a troca dinâmica entre agachar e agachar com pressionamento longo em jogos."
+  },
+  {
+    "id": 71,
+    "zh": "单击按键可开关持续触发，按住按键则为正常触发行为",
+    "en": "Click the key to toggle continuous trigger; hold the key for normal trigger behavior",
+    "pt": "Clique na tecla para alternar o gatilho contínuo; segure a tecla para comportamento de gatilho normal"
+  },
+  {
+    "id": 72,
+    "zh": "单击按键可切换开启或关闭持续触发。",
+    "en": "Click the key to toggle continuous trigger on or off.",
+    "pt": "Clique na tecla para alternar o gatilho contínuo."
+  },
+  {
+    "id": 73,
+    "zh": "按住按键则为常触发行为。 ",
+    "en": "Holding the key triggers normally.",
+    "pt": "Segurar a tecla é o comportamento de gatilho normal."
+  },
+  {
+    "id": 74,
+    "zh": "常规改键",
+    "en": "Normal Key Remapping",
+    "pt": "Remapeamento de tecla normal"
+  },
+  {
+    "id": 75,
+    "zh": "可以修改按键为系统、键盘，或绑定一个录制快捷指令",
+    "en": "You can change the key to system, keyboard, or bind a recorded shortcut",
+    "pt": "Você pode alterar a tecla para sistema, teclado ou vincular um atalho gravado"
+  },
+  {
+    "id": 76,
+    "zh": "恢复默认",
+    "en": "Restore Default",
+    "pt": "Restaurar padrão"
+  },
+  {
+    "id": 77,
+    "zh": "将该按键恢复为默认功能",
+    "en": "Restore this key to default function",
+    "pt": "Restaurar essa tecla para a função padrão"
+  },
+  {
+    "id": 78,
+    "zh": "高级键模式",
+    "en": "Advanced Key Mode",
+    "pt": "Modo de Tecla Avançado"
+  },
+  {
+    "id": 79,
+    "zh": "全部字符",
+    "en": "All Characters",
+    "pt": "Todos os Caracteres"
+  },
+  {
+    "id": 80,
+    "zh": "已是最新版本",
+    "en": "Already Latest Version",
+    "pt": "Já é a última versão"
+  },
+  {
+    "id": 81,
+    "zh": "放大",
+    "en": "Amplification",
+    "pt": "Amplificação"
+  },
+  {
+    "id": 82,
+    "zh": "和",
+    "en": "and",
+    "pt": "e"
+  },
+  {
+    "id": 83,
+    "zh": "新增动画",
+    "en": "Add Animation",
+    "pt": "Adicionar Animação"
+  },
+  {
+    "id": 84,
+    "zh": "高级编辑",
+    "en": "Advanced Edit",
+    "pt": "Edição Avançada"
+  },
+  {
+    "id": 85,
+    "zh": "保存动画",
+    "en": "Save Animation",
+    "pt": "Salvar Animação"
+  },
+  {
+    "id": 86,
+    "zh": "动画效果",
+    "en": "Animation Style",
+    "pt": "Estilo de Animação"
+  },
+  {
+    "id": 87,
+    "zh": "应用颜色",
+    "en": "Apply Color",
+    "pt": "Aplicar Cor"
+  },
+  {
+    "id": 88,
+    "zh": "智能排列灯效",
+    "en": "Auto-Layout Lighting Effects",
+    "pt": "Layout Inteligente de Efeitos de Luz"
+  },
+  {
+    "id": 89,
+    "zh": "点击编辑颜色",
+    "en": "Click to Edit Color",
+    "pt": "Clique para Editar Cor"
+  },
+  {
+    "id": 90,
+    "zh": "颜色已复制",
+    "en": "Color Copied",
+    "pt": "Cor Copiada"
+  },
+  {
+    "id": 91,
+    "zh": "历史记录",
+    "en": "History List",
+    "pt": "Histórico"
+  },
+  {
+    "id": 92,
+    "zh": "颜色已粘贴",
+    "en": "Color Pasted",
+    "pt": "Cor Colada"
+  },
+  {
+    "id": 93,
+    "zh": "颜色类型",
+    "en": "Color Type",
+    "pt": "Tipo de cor"
+  },
+  {
+    "id": 94,
+    "zh": "已达动画上限 ({count})",
+    "en": "Animation limit reached ({count})",
+    "pt": "Animation limit reached ({count})"
+  },
+  {
+    "id": 95,
+    "zh": "引擎加载中...",
+    "en": "Engine loading...",
+    "pt": "Engine loading..."
+  },
+  {
+    "id": 96,
+    "zh": "暂无动画",
+    "en": "No animations yet",
+    "pt": "No animations yet"
+  },
+  {
+    "id": 97,
+    "zh": "复制颜色",
+    "en": "Copy Color",
+    "pt": "Copiar cor"
+  },
+  {
+    "id": 98,
+    "zh": "全部",
+    "en": "All",
+    "pt": "All"
+  },
+  {
+    "id": 99,
+    "zh": "动画",
+    "en": "Animation",
+    "pt": "Animation"
+  },
+  {
+    "id": 100,
+    "zh": "画布可视化动画",
+    "en": "Canvas visual animation",
+    "pt": "Canvas visual animation"
+  },
+  {
+    "id": 101,
+    "zh": "灯效",
+    "en": "Effect",
+    "pt": "Effect"
+  },
+  {
+    "id": 102,
+    "zh": "游戏",
+    "en": "Game",
+    "pt": "Game"
+  },
+  {
+    "id": 103,
+    "zh": "没有找到匹配的结果",
+    "en": "No matching results found",
+    "pt": "No matching results found"
+  },
+  {
+    "id": 104,
+    "zh": "律动",
+    "en": "Rhythm",
+    "pt": "Rhythm"
+  },
+  {
+    "id": 105,
+    "zh": "新建灯效 / 动画",
+    "en": "Create Effect / Animation",
+    "pt": "Create Effect / Animation"
+  },
+  {
+    "id": 106,
+    "zh": "无畏契约",
+    "en": "VALORANT",
+    "pt": "VALORANT"
+  },
+  {
+    "id": 107,
+    "zh": "当前颜色",
+    "en": "Current Color",
+    "pt": "Cor atual"
+  },
+  {
+    "id": 108,
+    "zh": "确认要删除动画吗?",
+    "en": "Are you sure you want to delete the animation?",
+    "pt": "Tem certeza que deseja excluir a animação?"
+  },
+  {
+    "id": 109,
+    "zh": "配置参数",
+    "en": "Configuration Parameters",
+    "pt": "Parâmetros de configuração"
+  },
+  {
+    "id": 110,
+    "zh": "详细配置",
+    "en": "Detailed Settings",
+    "pt": "Configurações detalhadas"
+  },
+  {
+    "id": 111,
+    "zh": "添加颜色",
+    "en": "Add Color",
+    "pt": "Add Color"
+  },
+  {
+    "id": 112,
+    "zh": "高级配置",
+    "en": "Advanced Configuration",
+    "pt": "Advanced Configuration"
+  },
+  {
+    "id": 113,
+    "zh": "基本配置",
+    "en": "Basic Configuration",
+    "pt": "Basic Configuration"
+  },
+  {
+    "id": 114,
+    "zh": "颜色方案",
+    "en": "Color Scheme",
+    "pt": "Color Scheme"
+  },
+  {
+    "id": 115,
+    "zh": "自定义颜色",
+    "en": "Custom Color",
+    "pt": "Custom Color"
+  },
+  {
+    "id": 116,
+    "zh": "输入灯效名称",
+    "en": "Enter effect name",
+    "pt": "Enter effect name"
+  },
+  {
+    "id": 117,
+    "zh": "最多{count}色",
+    "en": "up to {count} colors",
+    "pt": "up to {count} colors"
+  },
+  {
+    "id": 118,
+    "zh": "名称",
+    "en": "Name",
+    "pt": "Name"
+  },
+  {
+    "id": 119,
+    "zh": "参数",
+    "en": "Parameters",
+    "pt": "Parameters"
+  },
+  {
+    "id": 120,
+    "zh": "背景补光",
+    "en": "Background Fill",
+    "pt": "Background Fill"
+  },
+  {
+    "id": 121,
+    "zh": "动画覆盖的区域显示动画色彩，空白区域由灯效补光",
+    "en": "Animation color shows where covered, blank areas are filled by effects",
+    "pt": "Animation color shows where covered, blank areas are filled by effects"
+  },
+  {
+    "id": 122,
+    "zh": "动画优先，空白区域灯效补光",
+    "en": "Animation first, effects fill blank areas",
+    "pt": "Animation first, effects fill blank areas"
+  },
+  {
+    "id": 123,
+    "zh": "混合模式",
+    "en": "Blend mode",
+    "pt": "Blend mode"
+  },
+  {
+    "id": 124,
+    "zh": "混合叠加",
+    "en": "Overlay Blend",
+    "pt": "Overlay Blend"
+  },
+  {
+    "id": 125,
+    "zh": "灯效与动画按透明度混合，色彩更丰富",
+    "en": "Effects and animation are mixed by opacity for richer colors",
+    "pt": "Effects and animation are mixed by opacity for richer colors"
+  },
+  {
+    "id": 126,
+    "zh": "灯效与动画透明度混合",
+    "en": "Effects and animation blend by opacity",
+    "pt": "Effects and animation blend by opacity"
+  },
+  {
+    "id": 127,
+    "zh": "灯效优先",
+    "en": "Effect Priority",
+    "pt": "Effect Priority"
+  },
+  {
+    "id": 128,
+    "zh": "灯效完全覆盖，忽略动画画布",
+    "en": "Effects fully override the animation canvas",
+    "pt": "Effects fully override the animation canvas"
+  },
+  {
+    "id": 129,
+    "zh": "灯效完全覆盖动画",
+    "en": "Effects fully replace animation",
+    "pt": "Effects fully replace animation"
+  },
+  {
+    "id": 130,
+    "zh": "灯效与动画画布的混合方式",
+    "en": "How effects blend with the animation canvas",
+    "pt": "How effects blend with the animation canvas"
+  },
+  {
+    "id": 131,
+    "zh": "灯效已复制",
+    "en": "Effect cloned",
+    "pt": "Effect cloned"
+  },
+  {
+    "id": 132,
+    "zh": "确定删除此灯效？",
+    "en": "Are you sure to delete this effect?",
+    "pt": "Are you sure to delete this effect?"
+  },
+  {
+    "id": 133,
+    "zh": "灯效已创建",
+    "en": "Effect created",
+    "pt": "Effect created"
+  },
+  {
+    "id": 134,
+    "zh": "灯效已删除",
+    "en": "Effect deleted",
+    "pt": "Effect deleted"
+  },
+  {
+    "id": 135,
+    "zh": "引擎未就绪",
+    "en": "Engine is not ready",
+    "pt": "Engine is not ready"
+  },
+  {
+    "id": 136,
+    "zh": "已绑定",
+    "en": "Bound",
+    "pt": "Bound"
+  },
+  {
+    "id": 137,
+    "zh": "请点击设备名绑定",
+    "en": "Click a device name to bind",
+    "pt": "Click a device name to bind"
+  },
+  {
+    "id": 138,
+    "zh": "逐帧动画已创建，已绑定到 {deviceName}，可导入 GIF",
+    "en": "Keyframe animation created and bound to {deviceName}. You can import a GIF",
+    "pt": "Keyframe animation created and bound to {deviceName}. You can import a GIF"
+  },
+  {
+    "id": 139,
+    "zh": "逐帧动画已创建。{reason}，否则灯效无法输出到键盘",
+    "en": "Keyframe animation created. {reason}, otherwise the effect cannot output to the keyboard",
+    "pt": "Keyframe animation created. {reason}, otherwise the effect cannot output to the keyboard"
+  },
+  {
+    "id": 140,
+    "zh": "仅限1个设备",
+    "en": "Only 1 device",
+    "pt": "Only 1 device"
+  },
+  {
+    "id": 141,
+    "zh": "逐帧灯效已保存",
+    "en": "Keyframe effect saved",
+    "pt": "Keyframe effect saved"
+  },
+  {
+    "id": 142,
+    "zh": "已保存，但尚未绑定设备：{reason}",
+    "en": "Saved, but no device is bound: {reason}",
+    "pt": "Saved, but no device is bound: {reason}"
+  },
+  {
+    "id": 143,
+    "zh": "逐帧灯效已保存，正在输出到 {deviceName}",
+    "en": "Keyframe effect saved and outputting to {deviceName}",
+    "pt": "Keyframe effect saved and outputting to {deviceName}"
+  },
+  {
+    "id": 144,
+    "zh": "灯效数量已达上限（{count}个），请删除不需要的灯效后再添加",
+    "en": "Effect limit reached ({count}). Please delete unused effects before adding",
+    "pt": "Effect limit reached ({count}). Please delete unused effects before adding"
+  },
+  {
+    "id": 145,
+    "zh": "灯效数量已达上限（{count}个），请删除不需要的灯效后再复制",
+    "en": "Effect limit reached ({count}). Please delete unused effects before cloning",
+    "pt": "Effect limit reached ({count}). Please delete unused effects before cloning"
+  },
+  {
+    "id": 146,
+    "zh": "暂无灯效",
+    "en": "No effects yet",
+    "pt": "No effects yet"
+  },
+  {
+    "id": 147,
+    "zh": "点击顶部「添加」→ 选择「逐帧动画」→ 可导入 GIF",
+    "en": "Click Add at the top → choose Keyframe → import a GIF",
+    "pt": "Click Add at the top → choose Keyframe → import a GIF"
+  },
+  {
+    "id": 148,
+    "zh": "请先在顶部「选择设备」勾选键盘",
+    "en": "Please select a keyboard in the device picker at the top",
+    "pt": "Please select a keyboard in the device picker at the top"
+  },
+  {
+    "id": 149,
+    "zh": "请先选择设备以应用灯效",
+    "en": "Please select a device before applying effects",
+    "pt": "Please select a device before applying effects"
+  },
+  {
+    "id": 150,
+    "zh": "警报范围",
+    "en": "Alert Spread",
+    "pt": "Alert Spread"
+  },
+  {
+    "id": 151,
+    "zh": "振幅",
+    "en": "Amplitude",
+    "pt": "Amplitude"
+  },
+  {
+    "id": 152,
+    "zh": "底部发光",
+    "en": "Base Glow",
+    "pt": "Base Glow"
+  },
+  {
+    "id": 153,
+    "zh": "融合区域",
+    "en": "Blend Zone",
+    "pt": "Blend Zone"
+  },
+  {
+    "id": 154,
+    "zh": "分支数量",
+    "en": "Branch Count",
+    "pt": "Branch Count"
+  },
+  {
+    "id": 155,
+    "zh": "中心X",
+    "en": "Center X",
+    "pt": "Center X"
+  },
+  {
+    "id": 156,
+    "zh": "中心Y",
+    "en": "Center Y",
+    "pt": "Center Y"
+  },
+  {
+    "id": 157,
+    "zh": "链式距离",
+    "en": "Chain Distance",
+    "pt": "Chain Distance"
+  },
+  {
+    "id": 158,
+    "zh": "衰减速度",
+    "en": "Decay Speed",
+    "pt": "Decay Speed"
+  },
+  {
+    "id": 159,
+    "zh": "方向",
+    "en": "Direction",
+    "pt": "Direction"
+  },
+  {
+    "id": 160,
+    "zh": "对角",
+    "en": "Diagonal",
+    "pt": "Diagonal"
+  },
+  {
+    "id": 161,
+    "zh": "水平",
+    "en": "Horizontal",
+    "pt": "Horizontal"
+  },
+  {
+    "id": 162,
+    "zh": "方向指示线",
+    "en": "Direction Line",
+    "pt": "Direction Line"
+  },
+  {
+    "id": 163,
+    "zh": "垂直",
+    "en": "Vertical",
+    "pt": "Vertical"
+  },
+  {
+    "id": 164,
+    "zh": "爆炸频率",
+    "en": "Explosion Frequency",
+    "pt": "Explosion Frequency"
+  },
+  {
+    "id": 165,
+    "zh": "爆炸半径",
+    "en": "Explosion Radius",
+    "pt": "Explosion Radius"
+  },
+  {
+    "id": 166,
+    "zh": "淡出速度",
+    "en": "Fade Speed",
+    "pt": "Fade Speed"
+  },
+  {
+    "id": 167,
+    "zh": "流动效果",
+    "en": "Flow Effect",
+    "pt": "Flow Effect"
+  },
+  {
+    "id": 168,
+    "zh": "低频",
+    "en": "Bass",
+    "pt": "Bass"
+  },
+  {
+    "id": 169,
+    "zh": "全频",
+    "en": "Full",
+    "pt": "Full"
+  },
+  {
+    "id": 170,
+    "zh": "中频",
+    "en": "Mid",
+    "pt": "Mid"
+  },
+  {
+    "id": 171,
+    "zh": "频段模式",
+    "en": "Frequency Mode",
+    "pt": "Frequency Mode"
+  },
+  {
+    "id": 172,
+    "zh": "分频",
+    "en": "Split",
+    "pt": "Split"
+  },
+  {
+    "id": 173,
+    "zh": "高频",
+    "en": "Treble",
+    "pt": "Treble"
+  },
+  {
+    "id": 174,
+    "zh": "渐变平滑度",
+    "en": "Gradient Smoothness",
+    "pt": "Gradient Smoothness"
+  },
+  {
+    "id": 175,
+    "zh": "色相偏移",
+    "en": "Hue Shift",
+    "pt": "Hue Shift"
+  },
+  {
+    "id": 176,
+    "zh": "闪电持续",
+    "en": "Lightning Duration",
+    "pt": "Lightning Duration"
+  },
+  {
+    "id": 177,
+    "zh": "闪电频率",
+    "en": "Lightning Frequency",
+    "pt": "Lightning Frequency"
+  },
+  {
+    "id": 178,
+    "zh": "最大亮度",
+    "en": "Maximum Intensity",
+    "pt": "Maximum Intensity"
+  },
+  {
+    "id": 179,
+    "zh": "最大宽度",
+    "en": "Max Width",
+    "pt": "Max Width"
+  },
+  {
+    "id": 180,
+    "zh": "最小亮度",
+    "en": "Minimum Intensity",
+    "pt": "Minimum Intensity"
+  },
+  {
+    "id": 181,
+    "zh": "镜像模式",
+    "en": "Mirror Mode",
+    "pt": "Mirror Mode"
+  },
+  {
+    "id": 182,
+    "zh": "移动速度",
+    "en": "Move Speed",
+    "pt": "Move Speed"
+  },
+  {
+    "id": 183,
+    "zh": "脉冲速度",
+    "en": "Pulse Speed",
+    "pt": "Pulse Speed"
+  },
+  {
+    "id": 184,
+    "zh": "彩虹色",
+    "en": "Rainbow",
+    "pt": "Rainbow"
+  },
+  {
+    "id": 185,
+    "zh": "雨滴密度",
+    "en": "Raindrop Density",
+    "pt": "Raindrop Density"
+  },
+  {
+    "id": 186,
+    "zh": "波纹数量",
+    "en": "Ripple Count",
+    "pt": "Ripple Count"
+  },
+  {
+    "id": 187,
+    "zh": "波纹宽度",
+    "en": "Ripple Width",
+    "pt": "Ripple Width"
+  },
+  {
+    "id": 188,
+    "zh": "饱和度",
+    "en": "Saturation",
+    "pt": "Saturation"
+  },
+  {
+    "id": 189,
+    "zh": "灵敏度",
+    "en": "Sensitivity",
+    "pt": "Sensitivity"
+  },
+  {
+    "id": 190,
+    "zh": "显示中心色",
+    "en": "Show Center Color",
+    "pt": "Show Center Color"
+  },
+  {
+    "id": 191,
+    "zh": "平滑度",
+    "en": "Smoothing",
+    "pt": "Smoothing"
+  },
+  {
+    "id": 192,
+    "zh": "蛇的长度",
+    "en": "Snake Length",
+    "pt": "Snake Length"
+  },
+  {
+    "id": 193,
+    "zh": "蛇的粗细",
+    "en": "Snake Thickness",
+    "pt": "Snake Thickness"
+  },
+  {
+    "id": 194,
+    "zh": "扩散范围",
+    "en": "Spread",
+    "pt": "Spread"
+  },
+  {
+    "id": 195,
+    "zh": "威胁衰减",
+    "en": "Threat Decay",
+    "pt": "Threat Decay"
+  },
+  {
+    "id": 196,
+    "zh": "拖尾长度",
+    "en": "Trail Length",
+    "pt": "Trail Length"
+  },
+  {
+    "id": 197,
+    "zh": "波浪速度",
+    "en": "Wave Speed",
+    "pt": "Wave Speed"
+  },
+  {
+    "id": 198,
+    "zh": "波浪宽度",
+    "en": "Wave Width",
+    "pt": "Wave Width"
+  },
+  {
+    "id": 199,
+    "zh": "波长",
+    "en": "Wavelength",
+    "pt": "Wavelength"
+  },
+  {
+    "id": 200,
+    "zh": "按键盘列数切分频谱，从下往上按振幅点亮",
+    "en": "Split the spectrum into keyboard columns and light keys from the bottom by amplitude",
+    "pt": "Split the spectrum into keyboard columns and light keys from the bottom by amplitude"
+  },
+  {
+    "id": 201,
+    "zh": "整个键盘同步呼吸闪烁效果",
+    "en": "Synchronized breathing glow across the keyboard",
+    "pt": "Synchronized breathing glow across the keyboard"
+  },
+  {
+    "id": 202,
+    "zh": "从中心扩散的冲击波效果",
+    "en": "Shockwave expanding from center",
+    "pt": "Shockwave expanding from center"
+  },
+  {
+    "id": 203,
+    "zh": "雷达扫描式脉冲效果",
+    "en": "Radar-style scanning pulse",
+    "pt": "Radar-style scanning pulse"
+  },
+  {
+    "id": 204,
+    "zh": "FPS 游戏听声辨位，方向指示 + 威胁类型颜色",
+    "en": "Direction and threat color for FPS audio cues",
+    "pt": "Direction and threat color for FPS audio cues"
+  },
+  {
+    "id": 205,
+    "zh": "随机方向闪光效果，模拟枪口火焰",
+    "en": "Random directional flashes like muzzle fire",
+    "pt": "Random directional flashes like muzzle fire"
+  },
+  {
+    "id": 206,
+    "zh": "像 GIF 一样逐帧编辑键盘灯光动画",
+    "en": "Frame-by-frame keyboard animation like a GIF",
+    "pt": "Frame-by-frame keyboard animation like a GIF"
+  },
+  {
+    "id": 207,
+    "zh": "击杀后闪白冲击、冲击波扩散并回聚中心确认",
+    "en": "Flash, shockwave, and center confirm on kill",
+    "pt": "Flash, shockwave, and center confirm on kill"
+  },
+  {
+    "id": 208,
+    "zh": "随机产生闪电，链式传播到周围",
+    "en": "Random lightning chaining to nearby keys",
+    "pt": "Random lightning chaining to nearby keys"
+  },
+  {
+    "id": 209,
+    "zh": "经典的绿色代码雨效果",
+    "en": "Classic green code rain",
+    "pt": "Classic green code rain"
+  },
+  {
+    "id": 210,
+    "zh": "声源位置驱动的平滑渐变色带，适合音乐欣赏",
+    "en": "Smooth gradient driven by sound position, ideal for music",
+    "pt": "Smooth gradient driven by sound position, ideal for music"
+  },
+  {
+    "id": 211,
+    "zh": "全键盘周期性闪烁脉冲",
+    "en": "Periodic full-keyboard flash pulse",
+    "pt": "Periodic full-keyboard flash pulse"
+  },
+  {
+    "id": 212,
+    "zh": "彩虹渐变流动效果",
+    "en": "Rainbow gradient flow",
+    "pt": "Rainbow gradient flow"
+  },
+  {
+    "id": 213,
+    "zh": "从随机位置向外扩散的爆炸波纹效果",
+    "en": "Explosive ripples from random positions",
+    "pt": "Explosive ripples from random positions"
+  },
+  {
+    "id": 214,
+    "zh": "从中心向外扩散的波纹效果",
+    "en": "Ripples expanding from center",
+    "pt": "Ripples expanding from center"
+  },
+  {
+    "id": 215,
+    "zh": "从中心向外扩散的同心圆波纹",
+    "en": "Concentric ripples expanding from center",
+    "pt": "Concentric ripples expanding from center"
+  },
+  {
+    "id": 216,
+    "zh": "彩色蛇在键盘上爬行",
+    "en": "Colorful snake crawling on the keyboard",
+    "pt": "Colorful snake crawling on the keyboard"
+  },
+  {
+    "id": 217,
+    "zh": "根据声源方向在键盘对应区域点亮灯效",
+    "en": "Lights keys by sound source direction",
+    "pt": "Lights keys by sound source direction"
+  },
+  {
+    "id": 218,
+    "zh": "基于位置的渐变色带效果",
+    "en": "Position-based gradient color bands",
+    "pt": "Position-based gradient color bands"
+  },
+  {
+    "id": 219,
+    "zh": "全键盘单色静态显示",
+    "en": "Solid color across the keyboard",
+    "pt": "Solid color across the keyboard"
+  },
+  {
+    "id": 220,
+    "zh": "左右声道独立频谱可视化，低/中/高频分层",
+    "en": "Independent L/R spectrum with bass/mid/treble layers",
+    "pt": "Independent L/R spectrum with bass/mid/treble layers"
+  },
+  {
+    "id": 221,
+    "zh": "左右声道独立驱动键盘两侧波浪，中间交汇",
+    "en": "L/R-driven waves on both sides meeting in the center",
+    "pt": "L/R-driven waves on both sides meeting in the center"
+  },
+  {
+    "id": 222,
+    "zh": "从左到右的波浪扫描效果",
+    "en": "Wave scan from left to right",
+    "pt": "Wave scan from left to right"
+  },
+  {
+    "id": 223,
+    "zh": "连续的正弦波流动效果",
+    "en": "Continuous sine wave flow",
+    "pt": "Continuous sine wave flow"
+  },
+  {
+    "id": 224,
+    "zh": "音乐律动",
+    "en": "Music Rhythm",
+    "pt": "Ritmo Musical"
+  },
+  {
+    "id": 225,
+    "zh": "呼吸",
+    "en": "Breathing",
+    "pt": "Breathing"
+  },
+  {
+    "id": 226,
+    "zh": "爆炸冲击",
+    "en": "Explosion",
+    "pt": "Explosion"
+  },
+  {
+    "id": 227,
+    "zh": "脚步雷达",
+    "en": "Footstep Radar",
+    "pt": "Footstep Radar"
+  },
+  {
+    "id": 228,
+    "zh": "FPS 雷达",
+    "en": "FPS Radar",
+    "pt": "FPS Radar"
+  },
+  {
+    "id": 229,
+    "zh": "枪声闪光",
+    "en": "Gun Flash",
+    "pt": "Gun Flash"
+  },
+  {
+    "id": 230,
+    "zh": "逐帧动画",
+    "en": "Keyframe",
+    "pt": "Keyframe"
+  },
+  {
+    "id": 231,
+    "zh": "击杀特效",
+    "en": "Kill Effect",
+    "pt": "Kill Effect"
+  },
+  {
+    "id": 232,
+    "zh": "闪电链",
+    "en": "Lightning Chain",
+    "pt": "Lightning Chain"
+  },
+  {
+    "id": 233,
+    "zh": "黑客帝国",
+    "en": "Matrix",
+    "pt": "Matrix"
+  },
+  {
+    "id": 234,
+    "zh": "位置渐变",
+    "en": "Positional Gradient",
+    "pt": "Positional Gradient"
+  },
+  {
+    "id": 235,
+    "zh": "节拍脉冲",
+    "en": "Beat Pulse",
+    "pt": "Beat Pulse"
+  },
+  {
+    "id": 236,
+    "zh": "彩虹",
+    "en": "Rainbow",
+    "pt": "Rainbow"
+  },
+  {
+    "id": 237,
+    "zh": "爆炸反应",
+    "en": "Reactive Burst",
+    "pt": "Reactive Burst"
+  },
+  {
+    "id": 238,
+    "zh": "换弹波纹",
+    "en": "Reload Wave",
+    "pt": "Reload Wave"
+  },
+  {
+    "id": 239,
+    "zh": "水波纹",
+    "en": "Ripple",
+    "pt": "Ripple"
+  },
+  {
+    "id": 240,
+    "zh": "贪吃蛇",
+    "en": "Snake",
+    "pt": "Snake"
+  },
+  {
+    "id": 241,
+    "zh": "声道定位",
+    "en": "Spatial Audio",
+    "pt": "Spatial Audio"
+  },
+  {
+    "id": 242,
+    "zh": "频谱映射",
+    "en": "Spectrum Map",
+    "pt": "Spectrum Map"
+  },
+  {
+    "id": 243,
+    "zh": "静态",
+    "en": "Static",
+    "pt": "Static"
+  },
+  {
+    "id": 244,
+    "zh": "立体声频谱",
+    "en": "Stereo Spectrum",
+    "pt": "Stereo Spectrum"
+  },
+  {
+    "id": 245,
+    "zh": "环绕波浪",
+    "en": "Surround Wave",
+    "pt": "Surround Wave"
+  },
+  {
+    "id": 246,
+    "zh": "潮汐",
+    "en": "Tide",
+    "pt": "Tide"
+  },
+  {
+    "id": 247,
+    "zh": "波浪",
+    "en": "Wave",
+    "pt": "Wave"
+  },
+  {
+    "id": 248,
+    "zh": "结束色",
+    "en": "End Color",
+    "pt": "Cor final"
+  },
+  {
+    "id": 249,
+    "zh": "渐变色",
+    "en": "Gradient Colors",
+    "pt": "Cores do gradiente"
+  },
+  {
+    "id": 250,
+    "zh": "渐变类型",
+    "en": "Gradient Type",
+    "pt": "Tipo de gradiente"
+  },
+  {
+    "id": 251,
+    "zh": "添加动画",
+    "en": "Add Animation",
+    "pt": "Adicionar animação"
+  },
+  {
+    "id": 252,
+    "zh": "点击「添加动画」按钮，选择动画类型。最多 5 个",
+    "en": "Click the \"Add Animation\" button, select animation type. Max 5",
+    "pt": "Clique no botão \"Adicionar animação\", selecione o tipo de animação. Máx. 5"
+  },
+  {
+    "id": 253,
+    "zh": "修改颜色",
+    "en": "Change Color",
+    "pt": "Alterar cor"
+  },
+  {
+    "id": 254,
+    "zh": "点击颜色图标打开颜色选择器",
+    "en": "Click color icon to open color picker",
+    "pt": "Clique no ícone de cor para abrir o seletor de cor"
+  },
+  {
+    "id": 255,
+    "zh": "点击删除图标（需确认）",
+    "en": "Click delete icon (confirmation required)",
+    "pt": "Clique no ícone de exclusão (confirmação necessária)"
+  },
+  {
+    "id": 256,
+    "zh": "拖动位置",
+    "en": "Drag Position",
+    "pt": "Arrastar posição"
+  },
+  {
+    "id": 257,
+    "zh": "在画布上直接拖动动画元素调整位置",
+    "en": "Directly drag animation elements on canvas to adjust position",
+    "pt": "Arraste diretamente os elementos de animação no canvas para ajustar a posição"
+  },
+  {
+    "id": 258,
+    "zh": "双击动画或点击编辑图标，打开参数面板",
+    "en": "Double-click animation or click edit icon to open parameter panel",
+    "pt": "Clique duas vezes na animação ou clique no ícone de edição para abrir o painel de parâmetros"
+  },
+  {
+    "id": 259,
+    "zh": "调整层级",
+    "en": "Adjust Layers",
+    "pt": "Ajustar Camadas"
+  },
+  {
+    "id": 260,
+    "zh": "用上下箭头调整动画的叠加顺序",
+    "en": "Use up/down arrows to adjust animation overlay order",
+    "pt": "Use as setas para cima/baixo para ajustar a ordem de sobreposição das animações"
+  },
+  {
+    "id": 261,
+    "zh": "基本操作",
+    "en": "Basic Operations",
+    "pt": "Operações Básicas"
+  },
+  {
+    "id": 262,
+    "zh": "显示/隐藏",
+    "en": "Show/Hide",
+    "pt": "Mostrar/Ocultar"
+  },
+  {
+    "id": 263,
+    "zh": "点击动画前面的复选框",
+    "en": "Click the checkbox in front of the animation",
+    "pt": "Clique na caixa de seleção ao lado da animação"
+  },
+  {
+    "id": 264,
+    "zh": "纯色或渐变（线性/径向），可以精确调整",
+    "en": "Solid or gradient (linear/radial), with precise adjustment",
+    "pt": "Cor sólida ou gradiente (linear/radial), com ajustes precisos"
+  },
+  {
+    "id": 265,
+    "zh": "动画的颜色选择器支持：",
+    "en": "The color picker for animations supports:",
+    "pt": "O seletor de cor das animações suporta:"
+  },
+  {
+    "id": 266,
+    "zh": "最近使用的 12 个颜色，方便复用",
+    "en": "Last 12 used colors for quick reuse",
+    "pt": "Últimas 12 cores usadas para reutilização rápida"
+  },
+  {
+    "id": 267,
+    "zh": "纯色和渐变色预设，一键应用",
+    "en": "Preset solid/gradient colors, apply with one click",
+    "pt": "Cores sólidas/gradientes predefinidas, aplicáveis com um clique"
+  },
+  {
+    "id": 268,
+    "zh": "颜色选择器",
+    "en": "Color Picker",
+    "pt": "Seletor de Cor"
+  },
+  {
+    "id": 269,
+    "zh": "音乐动画是显示在画布上的可视化元素，它们会随音乐节奏变化。动画的颜色会被采样到键盘上，与灯效叠加显示。",
+    "en": "Music animations are visual elements on the canvas that change with music rhythm. Animation colors are sampled to the keyboard and overlayed with light effects",
+    "pt": "Animações musicais são elementos visuais no canvas que mudam com o ritmo da música. As cores das animações são aplicadas ao teclado e sobrepostas aos efeitos de luz"
+  },
+  {
+    "id": 270,
+    "zh": "音乐动画",
+    "en": "Music Animation",
+    "pt": "Animação Musical"
+  },
+  {
+    "id": 271,
+    "zh": "经典的频谱柱状图，每根柱子对应一个频段，高度随音量变化。",
+    "en": "Classic spectrum bar chart, each bar corresponds to a frequency band, height changes with volume",
+    "pt": "Gráfico de barras espectral clássico: cada barra corresponde a uma banda de frequência e sua altura varia com o volume"
+  },
+  {
+    "id": 272,
+    "zh": "模式(单面/双面)、柱数(1~64)、柱宽(1~13)、间距(1~10)、灵敏度(1~25)、平滑度(1~25)",
+    "en": "Mode (single/double-sided), bar count (1~64), bar width (1~13), gap (1~10), sensitivity (1~25), smoothness (1~25)",
+    "pt": "Modo (unilateral/bilateral), nº de barras (1~64), largura das barras (1~13), espaçamento (1~10), sensibilidade (1~25), suavidade (1~25)"
+  },
+  {
+    "id": 273,
+    "zh": "条形动画",
+    "en": "Bar Animations",
+    "pt": "Animações em Barras"
+  },
+  {
+    "id": 274,
+    "zh": "这类动画呈条形，自动布局时会排列在键盘后方。",
+    "en": "These animations are bar-shaped and arranged behind the keyboard in auto layout",
+    "pt": "Essas animações têm forma de barras e são dispostas atrás do teclado no layout automático"
+  },
+  {
+    "id": 275,
+    "zh": "横向能量条，像血条一样随音乐节奏变宽。",
+    "en": "Horizontal energy bars that widen with the music rhythm like health bars.",
+    "pt": "Barras de energia horizontais que se ampliam com o ritmo da música, como barras de vida."
+  },
+  {
+    "id": 276,
+    "zh": "柱数(3~15)、灵敏度(1~25)、最大宽度(100~500)",
+    "en": "Number of Bars (3–15), Sensitivity (1–25), Max Width (100–500)",
+    "pt": "Número de Barras (3–15), Sensibilidade (1–25), Largura Máxima (100–500)"
+  },
+  {
+    "id": 277,
+    "zh": "中心型动画",
+    "en": "Center Animations",
+    "pt": "Animações Centralizadas"
+  },
+  {
+    "id": 278,
+    "zh": "这类动画以键盘中心为原点，自动布局时会居中显示。",
+    "en": "These animations use the keyboard center as origin and are centered when auto-laid out.",
+    "pt": "Essas animações usam o centro do teclado como origem e são centralizadas durante o layout automático."
+  },
+  {
+    "id": 279,
+    "zh": "中心圆形随音乐节奏缩放，径向渐变。",
+    "en": "Center circle scales to music rhythm, radial gradient.",
+    "pt": "O círculo central escala com o ritmo musical, gradiente radial."
+  },
+  {
+    "id": 280,
+    "zh": "灵敏度(1~25)",
+    "en": "Sensitivity (1–25)",
+    "pt": "Sensibilidade (1–25)"
+  },
+  {
+    "id": 281,
+    "zh": "竖条色带从左到右扫过，色相随 HSL 变化，亮度由音频频段驱动。",
+    "en": "Vertical color strips sweep left to right, hue changes by HSL, brightness driven by audio bands.",
+    "pt": "Faixas coloridas verticais varrem da esquerda para a direita, tonalidade muda por HSL, brilho controlado por bandas de áudio."
+  },
+  {
+    "id": 282,
+    "zh": "切片数(8~64)、速度(1~10)、灵敏度(1~20)、色相范围(30~360°)",
+    "en": "Number of Slices (8–64), Speed (1–10), Sensitivity (1–20), Hue Range (30–360°)",
+    "pt": "Número de Fatias (8–64), Velocidade (1–10), Sensibilidade (1–20), Intervalo de Tom (30–360°)"
+  },
+  {
+    "id": 283,
+    "zh": "共 11 种动画类型，分为铺满型、中心型和条形三类。",
+    "en": "Total 11 animation types, divided into full, center, and bar categories.",
+    "pt": "Total de 11 tipos de animação, divididos em categorias de total, central e barras."
+  },
+  {
+    "id": 284,
+    "zh": "铺满型动画",
+    "en": "Full Animations",
+    "pt": "Animations Totais"
+  },
+  {
+    "id": 285,
+    "zh": "这类动画会铺满整个键盘区域，自动布局时会覆盖键盘。",
+    "en": "These animations fill the entire keyboard area and cover it when auto-laid out.",
+    "pt": "Essas animações preenchem toda a área do teclado e a cobrem durante o layout automático."
+  },
+  {
+    "id": 286,
+    "zh": "渐变色在键盘上缓慢流动，色相随时间偏移，双层正弦波控制。",
+    "en": "Gradient flows slowly across keyboard, hue shifts over time, dual sine wave.",
+    "pt": "O gradiente flui lentamente pelo teclado, tonalidade muda com o tempo, dupla onda senoidal."
+  },
+  {
+    "id": 287,
+    "zh": "切片数(16~64)、速度(1~10)、波长(1~10)",
+    "en": "Number of Slices (16–64), Speed (1–10), Wavelength (1–10)",
+    "pt": "Número de Fatias (16–64), Velocidade (1–10), Comprimento da Onda (1–10)"
+  },
+  {
+    "id": 288,
+    "zh": "折线波形，随音频数据变化形状。",
+    "en": "Line waveform changes shape according to audio data.",
+    "pt": "A forma da onda linear altera conforme os dados de áudio."
+  },
+  {
+    "id": 289,
+    "zh": "灵敏度(5~35)、线宽(1~20)、线粗(1~20)",
+    "en": "Sensitivity (5–35), Line Width (1–20), Line Thickness (1–20)",
+    "pt": "Sensibilidade (5–35), Largura da Linha (1–20), Espessura da Linha (1–20)"
+  },
+  {
+    "id": 290,
+    "zh": "参数：",
+    "en": "Parameters:",
+    "pt": "Parâmetros:"
+  },
+  {
+    "id": 291,
+    "zh": "从中心向外发射粒子，随音乐强度变化位置和大小。",
+    "en": "Particles are emitted outward from the center, changing position and size according to music intensity.",
+    "pt": "Partículas são emitidas do centro para o exterior, mudando de posição e tamanho de acordo com a intensidade da música."
+  },
+  {
+    "id": 292,
+    "zh": "粒子数(10~50)、灵敏度(1~20)",
+    "en": "Particle Count (10~50), Sensitivity (1~20)",
+    "pt": "Número de partículas (10~50), Sensibilidade (1~20)"
+  },
+  {
+    "id": 293,
+    "zh": "多个同心圆环随音乐节奏独立缩放，每个环响应不同频段。",
+    "en": "Multiple concentric rings scale independently to music rhythm, each ring responds to different frequency bands.",
+    "pt": "Vários anéis concêntricos dimensionam independentemente ao ritmo da música, cada anel responde a diferentes faixas de frequência."
+  },
+  {
+    "id": 294,
+    "zh": "环数(3~10)、灵敏度(1~20)、线宽(1~10)",
+    "en": "Number of Rings (3~10), Sensitivity (1~20), Line Width (1~10)",
+    "pt": "Número de Anéis (3~10), Sensibilidade (1~20), Largura da Linha (1~20)"
+  },
+  {
+    "id": 295,
+    "zh": "一道亮带从左到右反复扫过，扫描头最亮，两侧衰减，速度随音乐变化。",
+    "en": "A bright strip repeatedly sweeps from left to right, with the scanner head being the brightest and the sides fading, and the speed varies with the music.",
+    "pt": "Uma faixa brilhante varre repetidamente da esquerda para a direita, com a cabeça do scanner sendo a mais brilhante e os lados se enfraquecendo, e a velocidade varia com a música."
+  },
+  {
+    "id": 296,
+    "zh": "切片数(16~64)、速度(1~10)、拖尾长度(2~20)",
+    "en": "Slices (16~64), Speed (1~10), Trail Length (2~20)",
+    "pt": "Número de fatias (16~64), Velocidade (1~10), Comprimento da trilha (2~20)"
+  },
+  {
+    "id": 297,
+    "zh": "网格状随机闪烁，像星空一样，亮度随音乐强度变化。",
+    "en": "Grid-like random blinking, like a starry sky, brightness changes with music intensity.",
+    "pt": "Piscada aleatória em grade, como um céu estrelado, brilho muda com a intensidade da música."
+  },
+  {
+    "id": 298,
+    "zh": "列数(8~32)、行数(3~12)、速度(1~10)、密度(1~10)",
+    "en": "Columns (8~32), Rows (3~12), Speed (1~10), Density (1~10)",
+    "pt": "Colunas (8~32), Linhas (3~12), Velocidade (1~10), Densidade (1~10)"
+  },
+  {
+    "id": 299,
+    "zh": "多边形曲线波形，随音频数据变化形状。",
+    "en": "Polygonal curve waveform, shape changes with audio data.",
+    "pt": "Forma de onda de curva poligonal, a forma muda com os dados de áudio."
+  },
+  {
+    "id": 300,
+    "zh": "灵敏度(1~35)、宽度(1~13)",
+    "en": "Sensitivity (1~35), Width (1~13)",
+    "pt": "Sensibilidade (1~35), Largura (1~13)"
+  },
+  {
+    "id": 301,
+    "zh": "使用说明",
+    "en": "Usage Instructions",
+    "pt": "Instruções de Uso"
+  },
+  {
+    "id": 302,
+    "zh": "点击「浏览社区」可以查看其他用户分享的灯光秀方案，支持：",
+    "en": "Click “Browse Community” to view light show schemes shared by other users, supports:",
+    "pt": "Clique em “Navegar na Comunidade” para ver os esquemas de luz compartilhados por outros usuários, oferece suporte a:"
+  },
+  {
+    "id": 303,
+    "zh": "按分类、标签筛选",
+    "en": "Filter by category, tags",
+    "pt": "Filtrar por categoria, tags"
+  },
+  {
+    "id": 304,
+    "zh": "按热度、最新、评分排序",
+    "en": "Sort by popularity, latest, rating",
+    "pt": "Ordenar por popularidade, latest, classificação"
+  },
+  {
+    "id": 305,
+    "zh": "点赞、收藏、下载到本地使用",
+    "en": "Like, favorite, download for local use",
+    "pt": "Curtir, favoritar, baixar para usar localmente"
+  },
+  {
+    "id": 306,
+    "zh": "你可以将自己的灯光秀方案分享到社区：",
+    "en": "You can share your lighting show scheme with the community:",
+    "pt": "Você pode compartilhar seu esquema de show de luzes com a comunidade:"
+  },
+  {
+    "id": 307,
+    "zh": "需要先登录账号",
+    "en": "Need to log in first",
+    "pt": "É necessário fazer login primeiro"
+  },
+  {
+    "id": 308,
+    "zh": "点击「分享预设」按钮",
+    "en": "Click the \"Share Preset\" button",
+    "pt": "Clique no botão \"Compartilhar Preset\""
+  },
+  {
+    "id": 309,
+    "zh": "填写标题、描述、选择分类和标签",
+    "en": "Fill in title, description, select category and tags",
+    "pt": "Preencha título, descrição, selecione categoria e tags"
+  },
+  {
+    "id": 310,
+    "zh": "系统会自动截取当前画面作为缩略图",
+    "en": "The system automatically captures the current screen as a thumbnail",
+    "pt": "O sistema captura automaticamente a tela atual como miniatura"
+  },
+  {
+    "id": 311,
+    "zh": "在「设备」标签页中管理你的键盘设备。",
+    "en": "Manage your keyboard devices on the \"Device\" tab.",
+    "pt": "Gerencie seus dispositivos de teclado na aba \"Dispositivo\"."
+  },
+  {
+    "id": 312,
+    "zh": "当画布上有多个键盘时，可以用上下箭头调整它们的显示层级（前后顺序）。",
+    "en": "When there are multiple keyboards on the canvas, use up/down arrows to adjust their display layer (front/back order).",
+    "pt": "Quando houver múltiplos teclados na tela, use setas para cima/baixo para ajustar a camada de exibição (ordem frente/trás)."
+  },
+  {
+    "id": 313,
+    "zh": "列表中会显示所有已连接的支持灯光秀的键盘",
+    "en": "The list shows all connected keyboards that support lighting shows",
+    "pt": "A lista mostra todos os teclados conectados que suportam shows de luzes"
+  },
+  {
+    "id": 314,
+    "zh": "复选框",
+    "en": "Checkbox",
+    "pt": "Caixa de seleção"
+  },
+  {
+    "id": 315,
+    "zh": "点击设备前面的",
+    "en": "Click the ",
+    "pt": "Clique na "
+  },
+  {
+    "id": 316,
+    "zh": "来选中/取消选中设备",
+    "en": "in front of the device to select/deselect it",
+    "pt": "à frente do dispositivo para selecioná-lo/desmarcá-lo"
+  },
+  {
+    "id": 317,
+    "zh": "可以同时选中多个设备，它们会共享同一套灯光效果",
+    "en": "Multiple devices can be selected at the same time, sharing the same lighting effect",
+    "pt": "Vários dispositivos podem ser selecionados simultaneamente e compartilharão o mesmo efeito de luz"
+  },
+  {
+    "id": 318,
+    "zh": "灰色设备表示固件版本过低，需要先升级固件",
+    "en": "Gray devices indicate outdated firmware, need to update first",
+    "pt": "Dispositivos cinza indicam firmware desatualizado, precisa ser atualizado primeiro"
+  },
+  {
+    "id": 319,
+    "zh": "灯光秀使用说明",
+    "en": "Light Show User Guide",
+    "pt": "Guia de Uso da Light Show"
+  },
+  {
+    "id": 320,
+    "zh": "绑定设备",
+    "en": "Bind Device",
+    "pt": "Vincular Dispositivo"
+  },
+  {
+    "id": 321,
+    "zh": "灯效卡片底部显示设备芯片，点击芯片来绑定/解绑设备",
+    "en": "The device chip is displayed at the bottom of the effect card; click the chip to bind/unbind the device",
+    "pt": "O chip do dispositivo é exibido na parte inferior do cartão de efeito; clique no chip para vincular/desvincular o dispositivo"
+  },
+  {
+    "id": 322,
+    "zh": "复制灯效",
+    "en": "Copy Effect",
+    "pt": "Copiar Efeito"
+  },
+  {
+    "id": 323,
+    "zh": "点击复制图标，创建一个相同配置的副本",
+    "en": "Click the copy icon to create a duplicate with the same configuration",
+    "pt": "Clique no ícone de cópia para criar uma duplicata com a mesma configuração"
+  },
+  {
+    "id": 324,
+    "zh": "删除灯效",
+    "en": "Delete Effect",
+    "pt": "Excluir Efeito"
+  },
+  {
+    "id": 325,
+    "zh": "编辑灯效",
+    "en": "Edit Effect",
+    "pt": "Editar Efeito"
+  },
+  {
+    "id": 326,
+    "zh": "点击灯效卡片右侧的编辑图标",
+    "en": "Click the edit icon to the right of the effect card",
+    "pt": "Clique no ícone de edição à direita do cartão de efeito"
+  },
+  {
+    "id": 327,
+    "zh": "最多创建 {count} 个灯效",
+    "en": "You can create a maximum of {count} effects",
+    "pt": "Você pode criar no máximo {count} efeitos"
+  },
+  {
+    "id": 328,
+    "zh": "新建灯效",
+    "en": "Create New Effect",
+    "pt": "Criar Novo Efeito"
+  },
+  {
+    "id": 329,
+    "zh": "点击「新建灯效」按钮，选择灯效类型",
+    "en": "Click the \"Create New Effect\" button and select the effect type",
+    "pt": "Clique no botão « Criar Novo Efeito » e selecione o tipo de efeito"
+  },
+  {
+    "id": 330,
+    "zh": "背景模式",
+    "en": "Background Mode",
+    "pt": "Modo de Fundo"
+  },
+  {
+    "id": 331,
+    "zh": "画布动画优先显示，灯效作为背景补充",
+    "en": "Canvas animation is displayed first, effects act as background supplement",
+    "pt": "A animação do canvas é exibida primeiro, e os efeitos servem como complemento de fundo"
+  },
+  {
+    "id": 332,
+    "zh": "希望动画为主、灯效为辅",
+    "en": "You want animation as main and effects as secondary",
+    "pt": "Você quer que a animação seja principal e os efeitos sejam secundários"
+  },
+  {
+    "id": 333,
+    "zh": "当一个设备绑定了多个灯效时，需要选择混合模式来决定它们如何叠加：",
+    "en": "When a device is bound to multiple effects, a blend mode must be selected to determine how they overlap with each other:",
+    "pt": "Quando um dispositivo está vinculado a vários efeitos, um modo de mesclagem deve ser selecionado para determinar como eles se sobrepõem uns aos outros:"
+  },
+  {
+    "id": 334,
+    "zh": "适用场景",
+    "en": "Application Scenarios",
+    "pt": "Cenários de Aplicativo"
+  },
+  {
+    "id": 335,
+    "zh": "叠加模式",
+    "en": "Overlay Mode",
+    "pt": "Modo de Superposição"
+  },
+  {
+    "id": 336,
+    "zh": "灯效按透明度叠加到画布上",
+    "en": "The lighting effect is overlaid on the canvas with transparency",
+    "pt": "O efeito de iluminação é sobreposto ao canvas com transparência"
+  },
+  {
+    "id": 337,
+    "zh": "需要精确控制混合比例",
+    "en": "Need precise control over blending ratio",
+    "pt": "Necessidade de controle preciso da proporção de mistura"
+  },
+  {
+    "id": 338,
+    "zh": "替换模式",
+    "en": "Replace Mode",
+    "pt": "Modo de Substituição"
+  },
+  {
+    "id": 339,
+    "zh": "取每个颜色通道的较亮值",
+    "en": "Takes the brighter value for each color channel",
+    "pt": "Pega o valor mais brilhante para cada canal de cor"
+  },
+  {
+    "id": 340,
+    "zh": "希望灯效和动画都能看到",
+    "en": "Want both lighting effect and animation to be visible",
+    "pt": "Deseja que o efeito de iluminação e a animação sejam visíveis"
+  },
+  {
+    "id": 341,
+    "zh": "混合模式",
+    "en": "Blend Mode",
+    "pt": "Modo de Mistura"
+  },
+  {
+    "id": 342,
+    "zh": "灯效是直接控制键盘每个按键颜色的效果。在「灯效」标签页中管理。",
+    "en": "Lighting effects are effects that directly control the color of each keyboard key. They are managed in the «Lighting» tab.",
+    "pt": "Efeitos de iluminação controlam diretamente a cor de cada tecla do teclado. Gerenciados na guia «Iluminação»."
+  },
+  {
+    "id": 343,
+    "zh": "在「当前设备灯效」区域可以：",
+    "en": "In the «Current Device Lighting» section, you can:",
+    "pt": "Na seção «Iluminação Atual do Dispositivo», você pode:"
+  },
+  {
+    "id": 344,
+    "zh": "查看当前设备绑定的所有灯效",
+    "en": "View all lighting effects bound to the device",
+    "pt": "Ver todos os efeitos de iluminação vinculados ao dispositivo"
+  },
+  {
+    "id": 345,
+    "zh": "用复选框快速开关单个灯效",
+    "en": "Quickly enable/disable individual effects using checkboxes",
+    "pt": "Ativar/desativar rapidamente efeitos individuais usando caixas de seleção"
+  },
+  {
+    "id": 346,
+    "zh": "用上下箭头调整灯效的叠加顺序（靠前的优先级更高）",
+    "en": "Adjust the overlay order of lighting effects using up/down arrows (top ones have higher priority)",
+    "pt": "Ajustar a ordem de sobreposição dos efeitos de iluminação usando setas para cima/baixo (superiores têm prioridade)"
+  },
+  {
+    "id": 347,
+    "zh": "点击「移除」解除灯效与设备的绑定",
+    "en": "Unbind the lighting from the device by clicking «Remove»",
+    "pt": "Desvincular a iluminação do dispositivo clicando em «Remover»"
+  },
+  {
+    "id": 348,
+    "zh": "当前设备灯效",
+    "en": "Current Device Lighting",
+    "pt": "Iluminação Atual do Dispositivo"
+  },
+  {
+    "id": 349,
+    "zh": "高级配置",
+    "en": "Advanced Settings",
+    "pt": "Configurações Avançadas"
+  },
+  {
+    "id": 350,
+    "zh": "部分灯效有额外的专属参数（如方向、密度等）",
+    "en": "Some lighting effects have additional unique parameters (such as direction, density, etc.)",
+    "pt": "Alguns efeitos de iluminação têm parâmetros únicos adicionais (direção, densidade, etc.)"
+  },
+  {
+    "id": 351,
+    "zh": "0~100%，控制灯效的整体亮度",
+    "en": "0~100%, controls the overall brightness of the lighting",
+    "pt": "0~100%, controla o brilho geral da iluminação"
+  },
+  {
+    "id": 352,
+    "zh": "选择预设色板或自定义颜色。不同灯效支持的颜色数量不同（见下方灯效详解）",
+    "en": "Choose preset color palette or customize colors. Different effects support different number of colors (see detailed effect explanations below)",
+    "pt": "Escolha uma paleta de cores pré-definida ou uma cor personalizada. Diferentes efeitos suportam diferentes números de cores (consulte a explicação detalhada dos efeitos abaixo)"
+  },
+  {
+    "id": 353,
+    "zh": "进入编辑模式后可以调整：",
+    "en": "After entering edit mode, you can adjust:",
+    "pt": "Depois de entrar no modo de edição, você pode ajustar:"
+  },
+  {
+    "id": 354,
+    "zh": "启用状态",
+    "en": "Enabled Status",
+    "pt": "Status de Ativação"
+  },
+  {
+    "id": 355,
+    "zh": "开关灯效，关闭后灯效不会生效但配置保留",
+    "en": "Turn on/off the effect. If turned off, the effect won't work but configuration is saved",
+    "pt": "Ativar/desativar o efeito. Se desativado, o efeito não funcionará, mas a configuração será mantida"
+  },
+  {
+    "id": 356,
+    "zh": "给灯效起个好记的名字",
+    "en": "Give the effect a memorable name",
+    "pt": "Dê um nome memorável ao efeito"
+  },
+  {
+    "id": 357,
+    "zh": "透明度",
+    "en": "Opacity",
+    "pt": "Opacidade"
+  },
+  {
+    "id": 358,
+    "zh": "0~100%，控制灯效与其他灯效混合时的权重",
+    "en": "0~100%, controls the weight when mixing with other effects",
+    "pt": "0~100%, controla o peso ao misturar com outros efeitos"
+  },
+  {
+    "id": 359,
+    "zh": "0.1~10，控制灯效变化的快慢",
+    "en": "0.1~10, controls the speed of effect changes",
+    "pt": "0.1~10, controla a velocidade das mudanças do efeito"
+  },
+  {
+    "id": 360,
+    "zh": "高级参数：",
+    "en": "Advanced Parameters:",
+    "pt": "Parâmetros Avançados:"
+  },
+  {
+    "id": 361,
+    "zh": "基础灯效",
+    "en": "Basic Effects",
+    "pt": "Efeitos Básicos"
+  },
+  {
+    "id": 362,
+    "zh": "1~2 色（双色时在两色间渐变）",
+    "en": "1~2 colors (for two colors, gradient transition between them)",
+    "pt": "1~2 cores (para duas cores, transição de gradiente entre elas)"
+  },
+  {
+    "id": 363,
+    "zh": "键盘亮度周期性渐变，像呼吸一样明暗交替。",
+    "en": "Keyboard brightness changes periodically, like breathing",
+    "pt": "A luminosidade do teclado muda periodicamente, como respiração"
+  },
+  {
+    "id": 364,
+    "zh": "最小亮度、最大亮度",
+    "en": "Minimum Brightness, Maximum Brightness",
+    "pt": "Brilho Mínimo, Brilho Máximo"
+  },
+  {
+    "id": 365,
+    "zh": "支持颜色数：",
+    "en": "Supported Number of Colors:",
+    "pt": "Número de Cores Suportadas:"
+  },
+  {
+    "id": 366,
+    "zh": "共 17 种灯效类型，每种有不同的视觉效果和参数。",
+    "en": "Total 17 effect types, each with different visual effects and parameters",
+    "pt": "Total de 17 tipos de efeitos, cada um com diferentes efeitos visuais e parâmetros"
+  },
+  {
+    "id": 367,
+    "zh": "从中心扩散的冲击波效果。",
+    "en": "Shockwave effect spreading from the center.",
+    "pt": "Efeito de onda de choque que se propaga do centro."
+  },
+  {
+    "id": 368,
+    "zh": "爆炸冲击",
+    "en": "Explosion Shock",
+    "pt": "Choque de Explosão"
+  },
+  {
+    "id": 369,
+    "zh": "雷达扫描式脉冲效果。",
+    "en": "Radar-scanning pulse effect.",
+    "pt": "Efeito de pulso com scan de radar."
+  },
+  {
+    "id": 370,
+    "zh": "游戏灯效",
+    "en": "Game Lighting Effects",
+    "pt": "Efeitos de Luz do Jogo"
+  },
+  {
+    "id": 371,
+    "zh": "以下 4 种灯效专为游戏设计，会响应游戏音频事件（枪声、脚步、换弹、爆炸）。在没有游戏音频时，会响应普通音乐的节拍。",
+    "en": "The following 4 lighting effects are specially designed for games and respond to in-game audio events (gunshots, footsteps, reloads, explosions). In the absence of game audio, they respond to the beat of normal music.",
+    "pt": "Os 4 efeitos de luz abaixo são especialmente projetados para jogos e respondem a eventos de áudio em jogo (tiros, passos, recarga, explosão). Na ausência de áudio de jogo, eles respondem ao ritmo da música normal."
+  },
+  {
+    "id": 372,
+    "zh": "随机方向闪光效果，模拟枪口火焰。",
+    "en": "Random directional flash effect simulating muzzle flash.",
+    "pt": "Efeito de flash direcional aleatório, simulando fogo de cano."
+  },
+  {
+    "id": 373,
+    "zh": "枪声闪光",
+    "en": "Gunflash",
+    "pt": "Flash de Tiro"
+  },
+  {
+    "id": 374,
+    "zh": "不限（在编辑器中逐键绘制）",
+    "en": "Unlimited (draw per key in editor)",
+    "pt": "Ilimitado (desenhe por tecla no editor)"
+  },
+  {
+    "id": 375,
+    "zh": "像 GIF 一样逐帧编辑键盘灯光动画。点击编辑按钮会打开专用编辑器。",
+    "en": "Edit keyboard lighting animation frame by frame like a GIF. Click the edit button to open the dedicated editor.",
+    "pt": "Edite a animação de iluminação do teclado quadro a quadro, como um GIF. Clique no botão de edição para abrir o editor dedicado."
+  },
+  {
+    "id": 376,
+    "zh": "逐帧动画",
+    "en": "Keyframe Animation",
+    "pt": "Animação Keyframe"
+  },
+  {
+    "id": 377,
+    "zh": "详见下方「逐帧动画编辑器」章节。",
+    "en": "See details in the “Keyframe Animation Editor” section below.",
+    "pt": "Veja detalhes na seção « Editor de Animação Keyframe » abaixo."
+  },
+  {
+    "id": 378,
+    "zh": "随机位置产生闪电，链式传播到周围按键。",
+    "en": "Lightning appears at random positions and spreads chain-like to surrounding keys.",
+    "pt": "Raio aparece em posições aleatórias e se propaga em cadeia para teclas vizinhas."
+  },
+  {
+    "id": 379,
+    "zh": "闪电频率、分支数量、链式距离、闪电持续时间",
+    "en": "Lightning Frequency, Number of Branches, Chain Distance, Lightning Duration",
+    "pt": "Frequência do Relâmpago, Número de Galhos, Distância em Cadeia, Duração do Relâmpago"
+  },
+  {
+    "id": 380,
+    "zh": "经典的绿色代码雨效果，字符从上往下掉落。",
+    "en": "Classic green code rain effect where characters fall from top to bottom.",
+    "pt": "Efeito clássico de chuva de código verde, onde caracteres caem de cima para baixo."
+  },
+  {
+    "id": 381,
+    "zh": "雨滴密度、拖尾长度、淡出速度",
+    "en": "Rain Density, Trail Length, Fade Speed",
+    "pt": "Densidade da chuva, comprimento da trilha, velocidade de desaparecimento"
+  },
+  {
+    "id": 382,
+    "zh": "音乐响应灯效",
+    "en": "Music Reactive Lighting",
+    "pt": "Efeito de luz reativa à música"
+  },
+  {
+    "id": 383,
+    "zh": "全键盘周期性闪烁脉冲。",
+    "en": "Periodic flashing pulse across the entire keyboard.",
+    "pt": "Pulsação piscante periódica em todo o teclado."
+  },
+  {
+    "id": 384,
+    "zh": "不可自定义（固定彩虹色）",
+    "en": "Not Customizable (Fixed Rainbow)",
+    "pt": "Não personalizável (Arco-Íris Fixo)"
+  },
+  {
+    "id": 385,
+    "zh": "键盘显示彩虹渐变色，可以设置流动方向。不使用自定义颜色，固定为 HSV 彩虹。",
+    "en": "The keyboard displays rainbow gradients, with adjustable flow direction. Does not use custom colors, fixed HSV rainbow.",
+    "pt": "O teclado exibe gradientes arco-íris, com direção de fluxo ajustável. Não usa cores personalizadas, arco-íris HSV fixo."
+  },
+  {
+    "id": 386,
+    "zh": "方向（水平/垂直/对角）、饱和度、流动开关",
+    "en": "Direction (Horizontal/Vertical/Diagonal), Saturation, Flow Toggle",
+    "pt": "Direção (Horizontal/Vertical/Diagonal), Saturação, Toggle de Fluxo"
+  },
+  {
+    "id": 387,
+    "zh": "从随机位置向外扩散的爆炸波纹效果。",
+    "en": "Explosive ripple effect that spreads outward from random positions.",
+    "pt": "Efeito de ondulação explosiva que se espalha para fora de posições aleatórias."
+  },
+  {
+    "id": 388,
+    "zh": "爆炸频率、爆炸半径、淡出速度",
+    "en": "Burst Frequency, Burst Radius, Fade Speed",
+    "pt": "Frequência de Explosão, Raio de Explosão, Velocidade de Desaparecimento"
+  },
+  {
+    "id": 389,
+    "zh": "从中心向外扩散的波纹效果。",
+    "en": "Ripple effect that spreads outward from the center.",
+    "pt": "Efeito de ondulação que se espalha para fora do centro."
+  },
+  {
+    "id": 390,
+    "zh": "换弹波纹",
+    "en": "Reload Ripple",
+    "pt": "Recarga"
+  },
+  {
+    "id": 391,
+    "zh": "从中心点向外扩散的同心圆波纹。",
+    "en": "Concentric ripple rings spreading out from the center.",
+    "pt": "Anéis concêntricos se espalhando do ponto central."
+  },
+  {
+    "id": 392,
+    "zh": "水波纹",
+    "en": "Water Ripple",
+    "pt": "Ripple de Água"
+  },
+  {
+    "id": 393,
+    "zh": "波纹数量、波纹宽度、中心 X/Y 位置",
+    "en": "Number of ripples, ripple width, center X/Y",
+    "pt": "Número de ondas, largura da onda, posição X/Y do centro"
+  },
+  {
+    "id": 394,
+    "zh": "1~5 色",
+    "en": "1–5 Colors",
+    "pt": "1–5 cores"
+  },
+  {
+    "id": 395,
+    "zh": "一条彩色的蛇在键盘上爬行，可以开启彩虹色模式。",
+    "en": "A colorful snake crawls across the keyboard, with rainbow mode available.",
+    "pt": "Uma cobra colorida rasteja pelo teclado, com modo arco-íris."
+  },
+  {
+    "id": 396,
+    "zh": "蛇的长度、移动速度、蛇的粗细、彩虹色开关",
+    "en": "Snake length, speed, thickness, rainbow toggle",
+    "pt": "Comprimento, velocidade, espessura, toggle arc-en-ciel"
+  },
+  {
+    "id": 397,
+    "zh": "特效类灯效",
+    "en": "Special Effects",
+    "pt": "Efeitos Especiais"
+  },
+  {
+    "id": 398,
+    "zh": "基于位置的渐变色带效果。",
+    "en": "Position-based gradient strip effect.",
+    "pt": "Efeito de faixa degradê baseado na posição."
+  },
+  {
+    "id": 399,
+    "zh": "频谱映射",
+    "en": "Spectrum Mapping",
+    "pt": "Mapeamento de Espectro"
+  },
+  {
+    "id": 400,
+    "zh": "1 色",
+    "en": "1 Color",
+    "pt": "1 Cor"
+  },
+  {
+    "id": 401,
+    "zh": "全键盘显示单一颜色，最简单的灯效。",
+    "en": "Entire keyboard shows a single color — simplest effect.",
+    "pt": "Teclado inteiro mostra uma única cor — efeito mais simples."
+  },
+  {
+    "id": 402,
+    "zh": "1~2 色",
+    "en": "1–2 Colors",
+    "pt": "1–2 cores"
+  },
+  {
+    "id": 403,
+    "zh": "颜色像潮水一样从一侧扫向另一侧。",
+    "en": "Color sweeps from one side to the other like a tide.",
+    "pt": "Cor se move de um lado ao outro como a maré."
+  },
+  {
+    "id": 404,
+    "zh": "方向、波浪宽度、渐变平滑度",
+    "en": "Direction, wave width, gradient smoothness",
+    "pt": "Direção, largura da onda, suavidade do degradê"
+  },
+  {
+    "id": 405,
+    "zh": "连续的正弦波流动效果。",
+    "en": "Continuous sinusoidal wave flow effect.",
+    "pt": "Efeito de fluxo de ondas senoidais contínuas."
+  },
+  {
+    "id": 406,
+    "zh": "波浪类灯效",
+    "en": "Wave-type Lighting Effects",
+    "pt": "Efeitos de Iluminação do Tipo Onda"
+  },
+  {
+    "id": 407,
+    "zh": "方向、波长、振幅",
+    "en": "Direction, Wavelength, Amplitude",
+    "pt": "Direção, Comprimento de Onda, Amplitude"
+  },
+  {
+    "id": 408,
+    "zh": "请检查：① 灯光秀开关是否已开启 ② 是否已在「设备」中勾选键盘 ③ 键盘固件版本是否满足要求 ④ 是否有灯效绑定到了该设备",
+    "en": "Please check: ① Is the light show switch turned on? ② Is the keyboard checked in \"Devices\"? ③ Does the keyboard firmware version meet the requirements? ④ Is there any light effect bound to this device?",
+    "pt": "Por favor, verifique: ① O interruptor da light show está ligado? ② O teclado está marcado em \"Dispositivos\"? ③ A versão do firmware do teclado atende aos requisitos? ④ Há algum efeito de luz vinculado a este dispositivo?"
+  },
+  {
+    "id": 409,
+    "zh": "是画布上的可视化元素（如频谱柱、粒子），它们的颜色会被采样叠加到键盘上。两者配合使用效果最佳。",
+    "en": "Are visual elements on the canvas (such as spectrum bars, particles), whose colors are sampled and overlaid on the keyboard. They work best when used together.",
+    "pt": "São elementos visuais no canvas (como barras de espectro, partículas), cujas cores são amostradas e sobrepostas no teclado. Funcionam melhor quando usados juntos."
+  },
+  {
+    "id": 410,
+    "zh": "直接计算每个按键的颜色（如呼吸、彩虹、闪电等），是键盘实际显示的效果。",
+    "en": "Directly calculates the color of each key (such as breathing, rainbow, lightning, etc.), which is the actual display effect of the keyboard.",
+    "pt": "Calcula diretamente a cor de cada tecla (como respiração, arco-íris, relâmpago, etc.), que é o efeito real de exibição do teclado."
+  },
+  {
+    "id": 411,
+    "zh": "灯光秀在后台会由HUB主进程接管渲染，确保灯效持续运行。如果不需要，可以关闭灯光秀开关。",
+    "en": "The light show is rendered by the HUB main process in the background to ensure continuous operation of the lighting effects. If not needed, you can turn off the light show switch.",
+    "pt": "O show de luzes é renderizado pelo processo principal do HUB em segundo plano para garantir o funcionamento contínuo dos efeitos de luz. Se não for necessário, você pode desligar o interruptor do show de luzes."
+  },
+  {
+    "id": 412,
+    "zh": "推荐 30 Hz，兼顾流畅度和性能。如果电脑配置较好可以调到 60 Hz，配置较低可以降到 15~20 Hz。",
+    "en": "30 Hz is recommended for balancing smoothness and performance. If your computer has good specifications, you can set it to 60 Hz; if specifications are low, you can lower it to 15~20 Hz.",
+    "pt": "30 Hz é recomendado para equilibrar fluidez e desempenho. Se o seu computador tiver boas especificações, você pode configurar para 60 Hz; se as especificações forem baixas, pode reduzir para 15~20 Hz."
+  },
+  {
+    "id": 413,
+    "zh": "使用游戏灯效（枪声闪光、脚步雷达、换弹波纹、爆炸冲击），它们会自动检测游戏音频事件。确保系统音频输出正常即可。",
+    "en": "Use the gaming lighting effects (shot flash, step radar, reload wave, explosion impact). They will automatically detect game audio events. Make sure the system audio output is normal.",
+    "pt": "Use os efeitos de iluminação de jogo (flash de tiro, radar de passo, onda de recarga, impacto de explosão). Eles detectarão automaticamente eventos de áudio do jogo. Certifique-se de que a saída de áudio do sistema esteja normal."
+  },
+  {
+    "id": 414,
+    "zh": "保存了完整的场景状态：所有动画（类型、颜色、参数、位置）+ 所有灯效（类型、颜色、参数、开关状态）+ 全局设置（频率等）。",
+    "en": "Complete scene state saved: All animations (type, color, parameters, position) + all lighting effects (type, color, parameters, on/off state) + global settings (frequency, etc.).",
+    "pt": "Estado completo da cena salvo: todas as animações (tipo, cor, parâmetros, posição) + todos os efeitos de iluminação (tipo, cor, parâmetros, estado ligado/desligado) + configurações globais (frequência, etc.)."
+  },
+  {
+    "id": 415,
+    "zh": "键盘没有反应？",
+    "en": "Keyboard unresponsive?",
+    "pt": "Teclado não responde?"
+  },
+  {
+    "id": 416,
+    "zh": "灯效和动画有什么区别？",
+    "en": "What's the difference between lighting effects and animations?",
+    "pt": "Qual é a diferença entre efeitos de iluminação e animações?"
+  },
+  {
+    "id": 417,
+    "zh": "为什么切换到其他软件后灯效还在运行？",
+    "en": "Why are the lighting effects still running when switching to other software?",
+    "pt": "Por que os efeitos de iluminação ainda funcionam após mudar para outro software?"
+  },
+  {
+    "id": 418,
+    "zh": "频率设置多少合适？",
+    "en": "What frequency setting is appropriate?",
+    "pt": "Qual configuração de frequência é adequada?"
+  },
+  {
+    "id": 419,
+    "zh": "如何让灯效响应游戏音频？",
+    "en": "How to make lighting effects respond to game audio?",
+    "pt": "Como fazer os efeitos de luz responderem ao áudio do jogo?"
+  },
+  {
+    "id": 420,
+    "zh": "自定义预设保存了什么内容？",
+    "en": "What content does the custom preset save?",
+    "pt": "O que é salvo no preset personalizado?"
+  },
+  {
+    "id": 421,
+    "zh": "点击",
+    "en": "Click",
+    "pt": "Clique"
+  },
+  {
+    "id": 422,
+    "zh": "单个按键来上色",
+    "en": "Click a single key to color it",
+    "pt": "Clique em uma tecla para colorir"
+  },
+  {
+    "id": 423,
+    "zh": "已上色的按键会显示对应颜色，未上色的按键显示默认背景色",
+    "en": "Colored keys show the corresponding color, uncolored keys show the default background color",
+    "pt": "Teclas coloridas exibem a cor correspondente, teclas não coloridas exibem a cor de fundo padrão"
+  },
+  {
+    "id": 424,
+    "zh": "编辑器顶部是按真实键盘布局排列的按键网格。你可以：",
+    "en": "The top of the editor shows a grid of keys arranged in the real keyboard layout. You can:",
+    "pt": "A parte superior do editor exibe uma grade de teclas dispostas no layout real do teclado. Você pode:"
+  },
+  {
+    "id": 425,
+    "zh": "按住拖动",
+    "en": "Hold and drag",
+    "pt": "Segurar e arrastar"
+  },
+  {
+    "id": 426,
+    "zh": "连续涂色",
+    "en": "Continuous coloring",
+    "pt": "Colorir continuamente"
+  },
+  {
+    "id": 427,
+    "zh": "键盘画布",
+    "en": "Keyboard Canvas",
+    "pt": "Canvas do Teclado"
+  },
+  {
+    "id": 428,
+    "zh": "逐帧动画编辑器可以让你像画画一样，逐帧绘制键盘上每个按键的颜色。",
+    "en": "The frame-by-frame animation editor allows you to draw colors for each key on the keyboard frame by frame like a painting.",
+    "pt": "O editor de animação frame por frame permite que você desenhe as cores de cada tecla do teclado frame por frame como uma pintura."
+  },
+  {
+    "id": 429,
+    "zh": "每次保存时会自动记录到历史。同一型号的键盘共享历史记录（最多 20 条）。可以随时加载之前保存的帧数据。",
+    "en": "Each save automatically records to history. Keyboards of the same model share a history (up to 20 entries). You can load previously saved frame data at any time.",
+    "pt": "Cada salvamento é automaticamente registrado no histórico. Teclados do mesmo modelo compartilham um histórico (até 20 entradas). Você pode carregar dados de quadros salvos anteriormente a qualquer momento."
+  },
+  {
+    "id": 430,
+    "zh": "提供 15 个常用预设颜色，点击即可切换",
+    "en": "Provides 15 commonly used preset colors, click to switch",
+    "pt": "Fornece 15 cores predefinidas comuns, clique para alternar"
+  },
+  {
+    "id": 431,
+    "zh": "点击「当前颜色」色块可以打开系统颜色选择器，选择任意颜色",
+    "en": "Click the \"Current Color\" block to open the system color picker and select any color",
+    "pt": "Clique no bloco \"Cor Atual\" para abrir o seletor de cores do sistema e selecionar qualquer cor"
+  },
+  {
+    "id": 432,
+    "zh": "当前颜色旁边显示 HEX 色值",
+    "en": "The HEX color value is displayed next to the current color",
+    "pt": "O valor HEX da cor é exibido ao lado da cor atual"
+  },
+  {
+    "id": 433,
+    "zh": "调色板",
+    "en": "Color Palette",
+    "pt": "Paleta de Cores"
+  },
+  {
+    "id": 434,
+    "zh": "0~100%，整体亮度",
+    "en": "0~100%, overall brightness",
+    "pt": "0~100%, brilho total"
+  },
+  {
+    "id": 435,
+    "zh": "帧间隔",
+    "en": "Frame Interval",
+    "pt": "Intervalo entre Quadros"
+  },
+  {
+    "id": 436,
+    "zh": "50~2000 毫秒，每帧显示的时间。数值越小播放越快",
+    "en": "50~2000 milliseconds, the display time per frame. The smaller the value, the faster the playback",
+    "pt": "50~2000 milissegundos, o tempo de exibição por quadro. Quanto menor o valor, mais rápido a reprodução"
+  },
+  {
+    "id": 437,
+    "zh": "循环播放",
+    "en": "Loop Playback",
+    "pt": "Repetição em Loop"
+  },
+  {
+    "id": 438,
+    "zh": "开启后动画会无限循环，关闭则播放一次后停止",
+    "en": "When enabled, the animation will loop infinitely; when disabled, it will play once and stop",
+    "pt": "Quando ativado, a animação repetirá infinitamente; quando desativado, reproduzirá uma vez e parará"
+  },
+  {
+    "id": 439,
+    "zh": "清空帧",
+    "en": "Clear Frame",
+    "pt": "Limpar Quadro"
+  },
+  {
+    "id": 440,
+    "zh": "清除当前帧所有按键的颜色",
+    "en": "Clears colors of all keys in current frame",
+    "pt": "Limpa as cores de todas as teclas no quadro atual"
+  },
+  {
+    "id": 441,
+    "zh": "复制帧",
+    "en": "Copy Frame",
+    "pt": "Copiar Quadro"
+  },
+  {
+    "id": 442,
+    "zh": "复制当前帧，插入到下一帧位置",
+    "en": "Copies current frame and inserts at next position",
+    "pt": "Copia o quadro atual e insere na posição seguinte"
+  },
+  {
+    "id": 443,
+    "zh": "填充全部",
+    "en": "Fill All",
+    "pt": "Preencher Tudo"
+  },
+  {
+    "id": 444,
+    "zh": "用当前颜色填充所有按键",
+    "en": "Fills all keys with current color",
+    "pt": "Preenche todas as teclas com a cor atual"
+  },
+  {
+    "id": 445,
+    "zh": "快捷操作",
+    "en": "Shortcuts",
+    "pt": "Atalhos"
+  },
+  {
+    "id": 446,
+    "zh": "底部的帧缩略图显示每一帧的预览",
+    "en": "Bottom frame thumbnails show preview of each frame",
+    "pt": "As miniaturas de quadro na parte inferior mostram a prévisualização de cada quadro"
+  },
+  {
+    "id": 447,
+    "zh": "点击缩略图切换到对应帧进行编辑",
+    "en": "Click thumbnail to switch to corresponding frame for editing",
+    "pt": "Clique na miniatura para alternar para o quadro correspondente para editar"
+  },
+  {
+    "id": 448,
+    "zh": "点击 + 添加新帧（会复制最后一帧的内容）",
+    "en": "Click + to add new frame (copies last frame's content)",
+    "pt": "Clique em + para adicionar um novo quadro (copia o conteúdo do último quadro)"
+  },
+  {
+    "id": 449,
+    "zh": "鼠标悬浮在帧缩略图右上角的 × 可以删除该帧",
+    "en": "Hover over × at top-right of frame thumbnail to delete",
+    "pt": "Passe o mouse sobre × no canto superior direito da miniatura do quadro para deletá-lo"
+  },
+  {
+    "id": 450,
+    "zh": "支持鼠标滚轮横向滚动浏览帧列表",
+    "en": "Supports horizontal scrolling of frame list via mouse wheel",
+    "pt": "Suporta rolagem horizontal da lista de quadros via roda do mouse"
+  },
+  {
+    "id": 451,
+    "zh": "时间轴",
+    "en": "Timeline",
+    "pt": "Linha do Tempo"
+  },
+  {
+    "id": 452,
+    "zh": "逐帧动画编辑器",
+    "en": "Frame-by-Frame Animation Editor",
+    "pt": "Editor de Animação Quadro por Quadro"
+  },
+  {
+    "id": 453,
+    "zh": "用当前选中的颜色涂色",
+    "en": "Colors with currently selected color",
+    "pt": "Colore com a cor atualmente selecionada"
+  },
+  {
+    "id": 454,
+    "zh": "橡皮",
+    "en": "Eraser",
+    "pt": "Borracha"
+  },
+  {
+    "id": 455,
+    "zh": "擦除按键上的颜色",
+    "en": "Erases color from keys",
+    "pt": "Apaga a cor das teclas"
+  },
+  {
+    "id": 456,
+    "zh": "填行",
+    "en": "Fill Row",
+    "pt": "Preencher Linha"
+  },
+  {
+    "id": 457,
+    "zh": "点击任意按键，整行都会被填充当前颜色",
+    "en": "Click any key to fill the entire row with the current color",
+    "pt": "Clique em qualquer tecla para preencher toda a linha com a cor atual"
+  },
+  {
+    "id": 458,
+    "zh": "绘制工具",
+    "en": "Drawing Tool",
+    "pt": "Ferramenta de Desenho"
+  },
+  {
+    "id": 459,
+    "zh": "动画类型详解",
+    "en": "Animation Type Details",
+    "pt": "Detalhes dos Tipos de Animação"
+  },
+  {
+    "id": 460,
+    "zh": "社区功能",
+    "en": "Community Features",
+    "pt": "Recursos da Comunidade"
+  },
+  {
+    "id": 461,
+    "zh": "设备管理",
+    "en": "Device Management",
+    "pt": "Gerenciamento de Dispositivos"
+  },
+  {
+    "id": 462,
+    "zh": "灯效系统",
+    "en": "Lighting System",
+    "pt": "Sistema de Efeitos de Luz"
+  },
+  {
+    "id": 463,
+    "zh": "灯效类型详解",
+    "en": "Lighting Effect Type Details",
+    "pt": "Detalhes dos Tipos de Efeitos de Luz"
+  },
+  {
+    "id": 464,
+    "zh": "逐帧编辑器",
+    "en": "Keyframe Editor",
+    "pt": "Editor de Keyframes"
+  },
+  {
+    "id": 465,
+    "zh": "界面概览",
+    "en": "Interface Overview",
+    "pt": "Visão Geral da Interface"
+  },
+  {
+    "id": 466,
+    "zh": "场景预设",
+    "en": "Scenario Presets",
+    "pt": "Pré-definições de Cenários"
+  },
+  {
+    "id": 467,
+    "zh": "灯效快捷预设",
+    "en": "Quick Lighting Effect Presets",
+    "pt": "Pré-definições Rápidas de Efeitos de Luz"
+  },
+  {
+    "id": 468,
+    "zh": "快速开始",
+    "en": "Quick Start",
+    "pt": "Início Rápido"
+  },
+  {
+    "id": 469,
+    "zh": "频谱柱、粒子、波浪等动画元素会显示在键盘周围，可以拖动调整位置",
+    "en": "Animated elements such as spectral columns, particles, or waves appear around the keyboard and can be dragged to reposition",
+    "pt": "Elementos animados como colunas espectrais, partículas ou ondas aparecem ao redor do teclado e podem ser arrastados para reposicionar"
+  },
+  {
+    "id": 470,
+    "zh": "这是灯光秀的实时预览区域。你会看到：",
+    "en": "This is the real-time preview area for light shows. You’ll see:",
+    "pt": "Esta é a área de pré-visualização em tempo real para shows de luzes. Você verá:"
+  },
+  {
+    "id": 471,
+    "zh": "键盘模型",
+    "en": "Keyboard Model",
+    "pt": "Modelo de Teclado"
+  },
+  {
+    "id": 472,
+    "zh": "你选中的键盘会以真实布局显示在画布上，每个按键的颜色会实时反映灯效",
+    "en": "The selected keyboard is displayed on the canvas with its real layout, and each key’s color reflects the current lighting effect",
+    "pt": "O teclado selecionado é exibido no canvas com seu layout real, e a cor de cada tecla reflete o efeito de luz atual"
+  },
+  {
+    "id": 473,
+    "zh": "左侧画布区域（约 70%）",
+    "en": "Left Canvas Area (~70%)",
+    "pt": "Área de Canvas Esquerda (~70%)"
+  },
+  {
+    "id": 474,
+    "zh": "自动布局",
+    "en": "Auto Layout",
+    "pt": "Layout Automático"
+  },
+  {
+    "id": 475,
+    "zh": "一键将所有动画元素按类型智能排列到键盘周围",
+    "en": "Automatically arranges all animation elements by type around the keyboard with one click",
+    "pt": "Arranja inteligentemente todos os elementos de animação por tipo ao redor do teclado com um clique"
+  },
+  {
+    "id": 476,
+    "zh": "控制面板从上到下依次是：",
+    "en": "The control panel from top to bottom is:",
+    "pt": "O painel de controle de cima para baixo é:"
+  },
+  {
+    "id": 477,
+    "zh": "数据发送频率，1~60 Hz。数值越高越流畅，但 CPU 占用也越高。推荐 30 Hz",
+    "en": "Data transmission frequency, 1~60 Hz. Higher value = smoother, but higher CPU usage. Recommended: 30 Hz",
+    "pt": "Frequência de envio de dados, 1~60 Hz. Valor mais alto = mais fluido, mas uso de CPU mais alto. Recomendado: 30 Hz"
+  },
+  {
+    "id": 478,
+    "zh": "内置和自定义的场景方案",
+    "en": "Built-in and custom scene schemes",
+    "pt": "Esquemas de cena internos e personalizados"
+  },
+  {
+    "id": 479,
+    "zh": "常用灯效的快速添加入口",
+    "en": "Quick access to commonly used light effects",
+    "pt": "Acesso rápido aos efeitos de luz comuns"
+  },
+  {
+    "id": 480,
+    "zh": "灯光秀开关",
+    "en": "Light Show Switch",
+    "pt": "Interruptor da Luz Show"
+  },
+  {
+    "id": 481,
+    "zh": "总开关，关闭后键盘停止接收灯光数据",
+    "en": "Master switch; when off, the keyboard stops receiving lighting data",
+    "pt": "Interruptor principal; quando desligado, o teclado para de receber dados de iluminação"
+  },
+  {
+    "id": 482,
+    "zh": "设备 / 灯效 / 动画",
+    "en": "Device / Effects / Animation",
+    "pt": "Dispositivo / Efeitos / Animação"
+  },
+  {
+    "id": 483,
+    "zh": "三个标签页，分别管理设备、灯效和动画",
+    "en": "Three tabs to manage devices, effects and animations",
+    "pt": "Três abas para gerenciar dispositivos, efeitos e animações"
+  },
+  {
+    "id": 484,
+    "zh": "右侧控制面板（约 30%）",
+    "en": "Right Control Panel (≈30%)",
+    "pt": "Painel de Controle Direito (≈30%)"
+  },
+  {
+    "id": 485,
+    "zh": "内置预设（6 个）",
+    "en": "Built-in Presets (6)",
+    "pt": "Pré-configurações Internas (6)"
+  },
+  {
+    "id": 486,
+    "zh": "点击「保存当前」按钮，可以将当前的动画 + 灯效 + 位置保存为自定义预设",
+    "en": "Click the \"Save Current\" button to save the current animation + effects + position as a custom preset",
+    "pt": "Clique no botão \"Salvar Atual\" para salvar a animação + efeitos + posição atuais como um pré-configuração personalizada"
+  },
+  {
+    "id": 487,
+    "zh": "最多保存 10 个自定义预设",
+    "en": "Save up to 10 custom presets",
+    "pt": "Salve até 10 pré-configurações personalizadas"
+  },
+  {
+    "id": 488,
+    "zh": "覆盖保存",
+    "en": "Overwrite Save",
+    "pt": "Salvar por Sobrescrita"
+  },
+  {
+    "id": 489,
+    "zh": "（鼠标悬浮在预设卡片时出现保存图标）和",
+    "en": "(When hovering over a preset card, a save icon appears) and",
+    "pt": "(Quando o mouse passa sobre o card de preset, aparece um ícone de salvar) e"
+  },
+  {
+    "id": 490,
+    "zh": "自定义预设支持",
+    "en": "Custom Preset Support",
+    "pt": "Suporte a presets personalizados"
+  },
+  {
+    "id": 491,
+    "zh": "内置预设不可修改或删除",
+    "en": "Built-in presets cannot be modified or deleted",
+    "pt": "Presets internos não podem ser modificados ou excluídos"
+  },
+  {
+    "id": 492,
+    "zh": "自定义预设",
+    "en": "Custom Presets",
+    "pt": "Presets personalizados"
+  },
+  {
+    "id": 493,
+    "zh": "场景预设是一套完整的灯光秀方案，包含动画组合 + 灯效配置。一键应用即可获得完整的灯光效果。",
+    "en": "A scenario preset is a complete lighting show package that includes animation combinations + lighting effect configurations. One-click application gives a full lighting effect.",
+    "pt": "Um preset de cenário é um pacote completo de show de luz que inclui combinações de animação + configurações de efeito de luz. Aplicar com um clique para obter o efeito completo."
+  },
+  {
+    "id": 494,
+    "zh": "点击标签（电竞、科技、节奏等）可以快速筛选对应风格的预设。",
+    "en": "Click on tags (E-sports, Tech, Rhythm, etc.) to quickly filter presets of the corresponding style.",
+    "pt": "Clique nos tags (esports, tech, ritmo, etc.) para filtrar rapidamente presets do estilo correspondente."
+  },
+  {
+    "id": 495,
+    "zh": "标签筛选",
+    "en": "Tag Filtering",
+    "pt": "Filtragem por tags"
+  },
+  {
+    "id": 496,
+    "zh": "赛博脉冲",
+    "en": "Cyber Pulse",
+    "pt": "Cyber Pulse"
+  },
+  {
+    "id": 497,
+    "zh": "频谱与粒子交织的赛博朋克风格，适合 FPS 和竞技游戏",
+    "en": "Cyberpunk style with spectrum + particles, ideal for FPS and competitive games",
+    "pt": "Estilo cyberpunk com espectro + partículas, ideal para FPS e jogos competitivos"
+  },
+  {
+    "id": 498,
+    "zh": "火焰风暴",
+    "en": "Fire Storm",
+    "pt": "Tempestade de Fogo"
+  },
+  {
+    "id": 499,
+    "zh": "频谱与粒子的火焰组合，适合激烈对战场景",
+    "en": "Fire style combination of spectrum + particles, ideal for intense battles",
+    "pt": "Combinação de espectro + partículas em estilo de fogo, ideal para batalhas intensas"
+  },
+  {
+    "id": 500,
+    "zh": "心跳节拍",
+    "en": "Heartbeat",
+    "pt": "Batimento Cardíaco"
+  },
+  {
+    "id": 501,
+    "zh": "色彩浪潮 + 粒子爆炸配合节拍脉冲灯效，跟着鼓点闪",
+    "en": "Color waves + particle explosions with heartbeat lighting effects, flashing to drum beats",
+    "pt": "Ondas coloridas + explosões de partículas com efeito de pulso de batida, piscando ao ritmo do tambor"
+  },
+  {
+    "id": 502,
+    "zh": "矩阵代码",
+    "en": "Matrix Code",
+    "pt": "Código Matrix"
+  },
+  {
+    "id": 503,
+    "zh": "经典矩阵雨效果搭配蛇形流动，编程和科技感十足",
+    "en": "Classic Matrix rain effect with snake movement, perfect for programmers and tech fans",
+    "pt": "Efeito clássico de chuva Matrix com movimento de serpente, perfeito para programadores e fãs de tech"
+  },
+  {
+    "id": 504,
+    "zh": "频谱派对",
+    "en": "Spectrum Party",
+    "pt": "Festa do Espectro"
+  },
+  {
+    "id": 505,
+    "zh": "频谱柱 + 脉冲环动画配合频谱映射灯效，低中高频分色",
+    "en": "Spectrum bars + pulse ring animation with spectrum mapping effects, color separation for low/mid/high frequencies",
+    "pt": "Barras de espectro + animação de anel pulsante com efeito de mapeamento de espectro, separação de cores por baixa/média/alta frequência"
+  },
+  {
+    "id": 506,
+    "zh": "雷霆万钧",
+    "en": "Thunder",
+    "pt": "Trovão"
+  },
+  {
+    "id": 507,
+    "zh": "频谱与线条搭配闪电灯效，高能时刻的视觉冲击",
+    "en": "Spectrum + lines with lightning effects, visual impact for high-energy moments",
+    "pt": "Espectro + linhas com efeito de relâmpago, impacto visual para momentos de alta energia"
+  },
+  {
+    "id": 508,
+    "zh": "说明",
+    "en": "Description",
+    "pt": "Descrição"
+  },
+  {
+    "id": 509,
+    "zh": "深海潮汐、日落余晖、星空矩阵、薄荷清风、森林呼吸、薰衣草梦境。柔和舒缓，适合放松场景。",
+    "en": "Deep sea tide, sunset glow, star matrix, mint breeze, forest breath, lavender dream. Soft and soothing, perfect for relaxation scenes.",
+    "pt": "Maré profunda, brilho do entardecer, matriz estelar, brisa de menta, respiração da floresta, sonho de lavanda. Suave e calmante, perfeito para cenas de relaxamento."
+  },
+  {
+    "id": 510,
+    "zh": "氛围（6 个）",
+    "en": "Ambience (6)",
+    "pt": "Ambiente (6)"
+  },
+  {
+    "id": 511,
+    "zh": "纯白呼吸、暖白静态、柔和脉冲、冷白静态、琥珀辉光。适合日常使用，简洁不刺眼。",
+    "en": "Pure white breathing, warm white static, soft pulse, cold white static, amber glow. Ideal for daily use, simple and non-dazzling.",
+    "pt": "Respiração branca pura, branco quente estático, pulso suave, branco frio estático, brilho âmbar. Adequado para uso diário, simples e não ofuscante."
+  },
+  {
+    "id": 512,
+    "zh": "经典（5 个）",
+    "en": "Classic (5)",
+    "pt": "Clássico (5)"
+  },
+  {
+    "id": 513,
+    "zh": "彩虹流光、极光渐变、霓虹闪烁、赛博波浪、银河潮汐、火焰渐变、霓虹脉冲。色彩丰富，视觉冲击力强。",
+    "en": "Rainbow streaming, aurora gradient, neon flashing, cyber wave, galaxy tide, flame gradient, neon pulse. Rich colors, strong visual impact.",
+    "pt": "Corrente arco-íris, gradiente aurora, piscada neon, onda cibernética, maré galáctica, gradiente de chama, pulso neon. Rico em cores, forte impacto visual."
+  },
+  {
+    "id": 514,
+    "zh": "炫彩（7 个）",
+    "en": "Colorful (7)",
+    "pt": "Colorido (7)"
+  },
+  {
+    "id": 515,
+    "zh": "灯效快捷预设可以快速添加一个预配置好的灯效到灯效库中。共 28 个预设，分为 4 个分类：",
+    "en": "Quick lighting effects presets allow you to quickly add a pre-configured lighting effect to the effect library. 28 presets in total, divided into 4 categories:",
+    "pt": "Os presets de efeito de luz rápido permitem adicionar rapidamente um efeito de luz pré-configurado à biblioteca de efeitos. Total de 28 presets, divididos em 4 categorias:"
+  },
+  {
+    "id": 516,
+    "zh": "脉冲响应、闪电节拍、涟漪扩散、蛇形追踪、急速响应、RGB 频谱、烈焰频谱、海洋频谱、红色心跳、白色闪光。动感十足，适合搭配音乐使用。",
+    "en": "Pulse response, lightning beat, ripple spread, snake tracking, rapid response, RGB spectrum, flame spectrum, ocean spectrum, red heartbeat, white flash. Very dynamic, suitable for use with music.",
+    "pt": "Resposta de pulso, batida relâmpago, propagação de ondulação, rastreamento serpente, resposta rápida, espectro RGB, espectro de chama, espectro oceânico, batimento cardíaco vermelho, flash branco. Muito dinâmico, adequado para usar com música."
+  },
+  {
+    "id": 517,
+    "zh": "节奏（10 个）",
+    "en": "Rhythm (10)",
+    "pt": "Ritmo (10)"
+  },
+  {
+    "id": 518,
+    "zh": "灯光秀可以让你的键盘随着音乐节奏变换灯光效果。只需 3 步即可开始：",
+    "en": "The light show allows your keyboard to change lighting effects in sync with music. Just 3 steps to start:",
+    "pt": "O show de luzes permite que seu teclado altere os efeitos de luz em sincronia com a música. Apenas 3 passos para começar:"
+  },
+  {
+    "id": 519,
+    "zh": "在右侧面板「设备」标签页中，勾选你要控制的键盘。如果键盘固件版本过低，会显示升级提示。",
+    "en": "Select your keyboard on the right-side \"Devices\" tab. If the firmware version is too low, an upgrade prompt will be displayed.",
+    "pt": "Na aba「Dispositivos」do painel direito, marque o teclado que você deseja controlar. Se a versão do firmware do teclado for muito baixa, será exibida uma dica de atualização."
+  },
+  {
+    "id": 520,
+    "zh": "点击右上角的灯光秀开关。开启后，键盘会开始接收灯光数据。",
+    "en": "Click the light show switch in the upper right corner. After turning on, the keyboard will start receiving lighting data.",
+    "pt": "Clique no interruptor do show de luzes no canto superior direito. Após ligar, o teclado começará a receber dados de iluminação."
+  },
+  {
+    "id": 521,
+    "zh": "开启灯光秀",
+    "en": "Turn on light show",
+    "pt": "Ligar o show de luzes"
+  }
+]

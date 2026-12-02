@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build-and-test:
+    name: Validate i18n & Build Patcher (Windows)
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Validate Spanish i18n dictionary & export payload
+        run: |
+          bun -e "const fs = require('fs'); const s = fs.readFileSync('i18n/es-ES.json','utf8'); JSON.parse(s); if (/[\u4e00-\u9fff]/.test(s)) throw new Error('CJK found in es-ES.json'); console.log('i18n/es-ES.json OK');"
+          bun scripts/export_patcher_payload.mjs
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: patcher
+
+      - name: Run unit tests
+        env:
+          ATK_PATCHER_REPO: ${{ github.repository }}
+        run: cargo test --manifest-path patcher/Cargo.toml
+
+      - name: Build release binary
+        env:
+          ATK_PATCHER_REPO: ${{ github.repository }}
+        run: cargo build --release --manifest-path patcher/Cargo.toml
+
+      - name: Verify embedded PE version metadata
+        run: |
+          $exe = Get-Item "patcher\target\release\ATK-HUB-Patcher.exe"
+          Write-Host "Built: $($exe.FullName) ($([math]::Round($exe.Length / 1MB, 2)) MB)"
+          Write-Host "FileVersion: $($exe.VersionInfo.FileVersion)"
+          Write-Host "ProductVersion: $($exe.VersionInfo.ProductVersion)"

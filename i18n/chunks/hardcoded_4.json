@@ -1,0 +1,2772 @@
+[
+  {
+    "id": 2224,
+    "zh": "设置保存失败，本次更改可能无法在重启后保留。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2225,
+    "zh": "选择动作会关闭自动切换；下次按键仍会触发跳跃。",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2226,
+    "zh": "请使用你自身可用的图像生成或编辑能力，根据我的参考图片制作一套桌宠动画素材。不限定 AI 厂商，不要求额外 API Key；若没有参考图，自行设计一个原创角色。若无法实际生成或编辑图片，请明确说明，不要用文字或重复静态图冒充动画成品。\\r\\n\\r\\n【形象与动作】\\r\\n保持同一角色的外形、配色、服饰、比例与画风。每个动作独立选择 5–9 帧，不要求各动作帧数相同，不预设某动作固定多少帧。以动作完整、流畅为准安排关键帧和过渡帧，不随机凑数、不复制静态帧填格。\\r\\n按以下顺序制作 9 个动作，每行一个动作，从左到右播放：\\r\\n1. 待机：自然站立、轻微呼吸、眨眼。\\r\\n2. 向右跑：朝右连续跑步，肢体交替，中心固定。\\r\\n3. 向左跑：朝左连续跑步，肢体交替，中心固定。\\r\\n4. 挥手：抬手、来回挥动、自然收回。\\r\\n5. 跳跃：蓄力、起跳、腾空、下降、落地缓冲。\\r\\n6. 沮丧：情绪低落、低头或等价动作、逐渐恢复。\\r\\n7. 等待：观察周围、小幅调整、回到等待姿势。\\r\\n8. 原地跑：面向观众，肢体交替摆动，原地循环。\\r\\n9. 思考：进入思考姿态、歪头或停顿、自然恢复。\\r\\n循环动作首尾自然衔接；不同动作的开头和结尾尽量接近中性姿态，避免切换时位置、比例突变。非人形角色采用符合其身体结构的等价动作。\\r\\n\\r\\n【真实透明与复杂轮廓】\\r\\n先检查参考图并修复白边、残留背景，再制作一个复杂轮廓的代表帧，检查合格后生成整套。\\r\\n直接生成真实 RGBA 透明背景，不用白底、棋盘格或底纹模拟透明。禁止白色描边、贴纸边框、外发光或白底混边；抗锯齿边缘延续角色本身的局部颜色。\\r\\n头发与肩颈之间、发卷内部、手臂与躯干之间、指缝及饰品环内等应露出背景的区域必须透明，包括与画布边界不连通的封闭空隙。不能只从四周泛洪抠图，也不能用白色填充这些空隙。\\r\\n保留皮肤、眼白、牙齿、白色衣服、毛发与高光。禁止全图删除近白色、统一侵蚀轮廓或加粗深色描边掩盖白边。\\r\\n若出现残留，使用可用的精细图像编辑、分割或经核对的遮罩修复对应帧；无法可靠修复时重做该帧。不要把一帧的遮罩机械复用到不同姿势。\\r\\n\\r\\n【单帧与排版】\\r\\n每格精确为 192×208 像素，完整展示角色及动作延伸部分，四周留透明安全空间；不裁切、不跨格、不与相邻帧相连。\\r\\n角色大小、镜头距离和水平中心一致，普通站姿统一脚底基线；跳跃保留真实垂直位移，不把每帧重新居中到同一高度。\\r\\n可逐帧生成后合成，或按动作生成等宽单行动画条。每行有效帧从第一格连续排列，尾部未使用格完全透明。\\r\\n最终图集共 9 行，列数取所有动作实际帧数的最大值，宽度=列数×192，高度=1872。无外边距、无格间距、无可见网格、无文字、帧号、水印、场景或地面。\\r\\n不要整体拉伸错位图集以凑尺寸。使用图像编辑或代码工具准确合成，缩放时采用保留正确 alpha 的方式，避免透明区域隐藏的白色污染边缘。\\r\\n\\r\\n【交付与检查】\\r\\n交付真实透明的 sprite.png，文件不超过 4 MB；另附 animation.json，至少记录 frameWidth=192、frameHeight=208、actions（上述9个动作名称，顺序一致）和 frameCounts（对应9个实际帧数，每项5–9）。不要从透明空格猜测播放帧数。\\r\\n同时提供浅灰、深灰和彩色背景预览；预览底色不得写入 sprite.png。\\r\\n在实际显示尺寸和放大视图下检查全部帧，重点检查复杂发丝、尾巴、内部空隙、半透明边缘；不得有白环、背景残留、缺肢、跨格或动作中的边缘闪烁。\\r\\n核对实际像素尺寸、文件大小、透明通道、每行动作帧数及空格透明度，并检查动作流畅性。仅有 alpha 通道不代表抠图正确。只修正问题动作，保留已经合格的素材，不无限自动重试。\\r\\n没有运行文件检查或没有完成视觉检查时，明确标注未验证，不编造合格报告。\\r\\n注意：这套可变帧数素材需要播放器支持 animation.json。当前 ATK HUB 若仍要求固定1536×1872及固定帧数，不能声称本图集可直接上传；明确说明兼容情况，不擅自减少用户要求的帧数或裁掉第9帧。\\r\\n",
+    "ctx": "HoopsPet-BANEdvaw.js"
+  },
+  {
+    "id": 2227,
+    "zh": "作品格式无效，请导入点阵工作室导出的作品文件。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2228,
+    "zh": "作品需要包含 1–20 帧。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2229,
+    "zh": "画面必须为 6 × 6 像素。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2230,
+    "zh": "每个像素必须包含 0–255 的 RGB 整数。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2231,
+    "zh": "帧率应在 1–6 FPS 之间。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2232,
+    "zh": "无法读取图片像素。",
+    "ctx": "image-to-frame-BkbHUXVG.js"
+  },
+  {
+    "id": 2233,
+    "zh": "应用启动失败，请重新加载后重试。",
+    "ctx": "index-Dqt0ZFdc.js"
+  },
+  {
+    "id": 2234,
+    "zh": "chunkSize 必须大于 0",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2235,
+    "zh": "全灭",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2236,
+    "zh": "MAC 聚焦搜索",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2237,
+    "zh": "MAC 截图",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2238,
+    "zh": "未找到 ProfileID ",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2239,
+    "zh": " 对应的配置",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2240,
+    "zh": "删除操作未生效 - ProfileID: ",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2241,
+    "zh": "配置数据格式无效",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2242,
+    "zh": " 对应的配置，无法更新",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2243,
+    "zh": "关闭背光",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2244,
+    "zh": "背光开关",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2245,
+    "zh": "灯效模式切换",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2246,
+    "zh": "灯效模式向前",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2247,
+    "zh": "灯效模式向后",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2248,
+    "zh": "循环切换背光亮度",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2249,
+    "zh": "灯效亮度+",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2250,
+    "zh": "灯效亮度-",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2251,
+    "zh": "最大灯效亮度",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2252,
+    "zh": "灯效速度-",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2253,
+    "zh": "灯效速度+",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2254,
+    "zh": "灯效方向切换",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2255,
+    "zh": "灯效颜色切换",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2256,
+    "zh": "灯效色调-",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2257,
+    "zh": "灯效色调+",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2258,
+    "zh": "灯效饱和度-",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2259,
+    "zh": "灯效饱和度+",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2260,
+    "zh": "灯效明度-",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2261,
+    "zh": "灯效明度+",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2262,
+    "zh": "侧灯模式切换",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2263,
+    "zh": "侧灯颜色切换",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2264,
+    "zh": "鼠标上移",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2265,
+    "zh": "鼠标下移",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2266,
+    "zh": "鼠标左移",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2267,
+    "zh": "鼠标右移",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2268,
+    "zh": "鼠标左键",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2269,
+    "zh": "鼠标中键",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2270,
+    "zh": "鼠标后退",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2271,
+    "zh": "鼠标前进",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2272,
+    "zh": "滚轮上",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2273,
+    "zh": "滚轮下",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2274,
+    "zh": "滚轮左",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2275,
+    "zh": "滚轮右",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2276,
+    "zh": ") 的映射",
+    "ctx": "keyboard-info.util-CamBu_Zl.js"
+  },
+  {
+    "id": 2277,
+    "zh": "亮度+",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2278,
+    "zh": "亮度-",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2279,
+    "zh": "停止播放",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2280,
+    "zh": "音量-",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2281,
+    "zh": "音量+",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2282,
+    "zh": "主页",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2283,
+    "zh": "收藏夹",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2284,
+    "zh": "网页停止",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2285,
+    "zh": "网页前进",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2286,
+    "zh": "网页后退",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2287,
+    "zh": "我的电脑",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2288,
+    "zh": "DPI循环",
+    "ctx": "keyboard.code-map-CUWQvCrq.js"
+  },
+  {
+    "id": 2289,
+    "zh": "颜色校准数据",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2290,
+    "zh": "板载0名称",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2291,
+    "zh": "板载1名称",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2292,
+    "zh": "板载2名称",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2293,
+    "zh": "板载3名称",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2294,
+    "zh": "触发仪表盘设置",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2295,
+    "zh": "全局触发设置",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2296,
+    "zh": "板载索引越界: ",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2297,
+    "zh": "，有效范围 0-",
+    "ctx": "keymap-CHSYV07T.js"
+  },
+  {
+    "id": 2298,
+    "zh": "系统宏（PC）界面未就绪：请从插件市场安装含 pc-script.js 的「系统宏」本地包（local-bundle），或改用嵌入构建（VITE_EMBED_PC_SCRIPT=true）。",
+    "ctx": "load-pc-script-page-B4hpbDMs.js"
+  },
+  {
+    "id": 2299,
+    "zh": "系统",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2300,
+    "zh": "游戏",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2301,
+    "zh": "效率",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2302,
+    "zh": "Hub 插件接口异常: statusCode=",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2303,
+    "zh": "系统宏（PC）",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2304,
+    "zh": "本机已安装；顶栏入口需安装后显示。精简包请安装含 floating-selection.js 的 local-bundle。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2305,
+    "zh": "本机已安装；顶栏显示「系统宏」入口。Lua 与键鼠逻辑由内置主进程提供。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2306,
+    "zh": "本机已安装，暂无市场详情。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2307,
+    "zh": "插件未提供下载地址",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2308,
+    "zh": "未获取到下载保存路径",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2309,
+    "zh": "下载失败: HTTP ",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2310,
+    "zh": "读取下载文件失败",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2311,
+    "zh": "「划词翻译」已下载并安装完成，顶部入口已显示。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2312,
+    "zh": "「系统宏（PC）」已安装完成，顶部入口已显示。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2313,
+    "zh": "」已安装完成。",
+    "ctx": "plugin-market-BUDbYXWG.js"
+  },
+  {
+    "id": 2314,
+    "zh": "炫彩",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2315,
+    "zh": "彩虹横铺",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2316,
+    "zh": "全键盘彩虹铺色",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2317,
+    "zh": "极光纵铺",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2318,
+    "zh": "紫青光幕纵落",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2319,
+    "zh": "霓虹对撞",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2320,
+    "zh": "粉青霓虹横淌",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2321,
+    "zh": "熔岩横贯",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2322,
+    "zh": "赤橙熔岩横淌",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2323,
+    "zh": "深海纵潜",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2324,
+    "zh": "蓝青深海纵染",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2325,
+    "zh": "冰原霜华",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2326,
+    "zh": "冰蓝霜华横铺",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2327,
+    "zh": "暮紫霞光",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2328,
+    "zh": "紫粉霞光纵落",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2329,
+    "zh": "落日余晖",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2330,
+    "zh": "冷暖暮色对分",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2331,
+    "zh": "紫青赛博对冲",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2332,
+    "zh": "银河星幕",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2333,
+    "zh": "深紫星河纵落",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2334,
+    "zh": "手动调色预设",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2335,
+    "zh": "我的",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2336,
+    "zh": "预设配置下载失败",
+    "ctx": "useCustomLightPresets-ghRpOWBs.js"
+  },
+  {
+    "id": 2337,
+    "zh": "微信登录二维码",
+    "ctx": "UserAction-CzEmcV91.js"
+  },
+  {
+    "id": 2338,
+    "zh": "\\n行程将设为 ",
+    "ctx": "VelotaKeyboardShell-CEu_9P5D.js"
+  },
+  {
+    "id": 2339,
+    "zh": "轴体选择",
+    "ctx": "VelotaKeyboardShell-CEu_9P5D.js"
+  },
+  {
+    "id": 2340,
+    "zh": "编辑行程",
+    "ctx": "VelotaKeyboardShell-CEu_9P5D.js"
+  },
+  {
+    "id": 2341,
+    "zh": "编辑万能轴行程",
+    "ctx": "VelotaKeyboardShell-CEu_9P5D.js"
+  },
+  {
+    "id": 2342,
+    "zh": "万能轴行程",
+    "ctx": "VelotaKeyboardShell-CEu_9P5D.js"
+  },
+  {
+    "id": 2343,
+    "zh": "请选择",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2344,
+    "zh": "暂无数据",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2345,
+    "zh": "背景动画1",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2346,
+    "zh": "背景动画2",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2347,
+    "zh": "背景动画3",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2348,
+    "zh": "背景动画4",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2349,
+    "zh": "按键类型",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2350,
+    "zh": "点击按键选择层级",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2351,
+    "zh": "2.设置按键",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2352,
+    "zh": "抬起",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2353,
+    "zh": "触发点设置",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2354,
+    "zh": "预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2355,
+    "zh": "最近使用",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2356,
+    "zh": "全部",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2357,
+    "zh": "该预设与当前键盘布局不兼容",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2358,
+    "zh": "加载预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2359,
+    "zh": "正在下载预设配置…",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2360,
+    "zh": "预设配置加载失败",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2361,
+    "zh": "应用「",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2362,
+    "zh": "将覆盖当前自定义灯效颜色，是否继续？",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2363,
+    "zh": "自定义灯效预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2364,
+    "zh": "暂无可用预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2365,
+    "zh": "灯组应用",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2366,
+    "zh": "当前处于快速设置模式，无法修改单键颜色，请先切换回「手动调色」",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2367,
+    "zh": "预设数据加载失败",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2368,
+    "zh": "应用预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2369,
+    "zh": "正在写入自定义灯效…",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2370,
+    "zh": "正在同步到设备…",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2371,
+    "zh": "已应用自定义灯效预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2372,
+    "zh": "应用预设失败",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2373,
+    "zh": "灯光模式",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2374,
+    "zh": "灯效设置",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2375,
+    "zh": "颜色设置",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2376,
+    "zh": "暂无动作，可点击开始录制生成",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2377,
+    "zh": "请按下一个键/鼠标键来替换该动作",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2378,
+    "zh": "当前设备不支持 Velota 宏逻辑",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2379,
+    "zh": "缺少设备标识，无法保存宏",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2380,
+    "zh": "文件格式无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2381,
+    "zh": "不支持的宏文件版本",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2382,
+    "zh": "缺少或无效的方案商信息",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2383,
+    "zh": "缺少宏数据",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2384,
+    "zh": "宏名称无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2385,
+    "zh": "宏动作列表无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2386,
+    "zh": "宏动作数量不能超过 ",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2387,
+    "zh": "宏动作数据格式无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2388,
+    "zh": "执行方式无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2389,
+    "zh": "执行次数无效",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2390,
+    "zh": "导出失败",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2391,
+    "zh": "文件不是有效的宏配置文件",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2392,
+    "zh": "不支持的宏文件格式",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2393,
+    "zh": "文件已损坏或密钥不匹配，无法导入",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2394,
+    "zh": "无搜索结果，请尝试其他关键词",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2395,
+    "zh": "基本字符",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2396,
+    "zh": "按下（触发）",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2397,
+    "zh": "抬起（重置）",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2398,
+    "zh": "准星方案",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2399,
+    "zh": "冠军预设",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2400,
+    "zh": "按轴体选择",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2401,
+    "zh": " 对应的宏",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2402,
+    "zh": "X 轴",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2403,
+    "zh": "X/Y 轴",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2404,
+    "zh": "Y 轴",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2405,
+    "zh": "中心点位置",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2406,
+    "zh": "指针速度",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2407,
+    "zh": "静默高度",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2408,
+    "zh": "无法应用该配置",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2409,
+    "zh": "请先在预览中点击「导入」将配置保存到本地，再在电脑端配置列表中应用",
+    "ctx": "VelotaSkinPreviewTransition-DN2_UZBN.js"
+  },
+  {
+    "id": 2410,
+    "zh": "上一曲",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2411,
+    "zh": "下一曲",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2412,
+    "zh": "快进",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2413,
+    "zh": "倒退",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2414,
+    "zh": "弹出",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2415,
+    "zh": "网页搜索",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2416,
+    "zh": "WWW主页",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2417,
+    "zh": "网页返回",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2418,
+    "zh": "网页刷新",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2419,
+    "zh": "网页收藏",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2420,
+    "zh": "电源",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2421,
+    "zh": "锁屏",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2422,
+    "zh": "MO 临时层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2423,
+    "zh": "TG 切换层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2424,
+    "zh": "TO 跳转层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2425,
+    "zh": "DF 默认层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2426,
+    "zh": "OSL 单键层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2427,
+    "zh": "TT 双用层",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2428,
+    "zh": "YOGO 功能键",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2429,
+    "zh": "Mac 功能",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2430,
+    "zh": "无效缓冲区大小: ",
+    "ctx": "via-ML9jIxb5.js"
+  },
+  {
+    "id": 2431,
+    "zh": "电量提醒",
+    "ctx": "Home-Cw9oKySU.js"
+  },
+  {
+    "id": 2432,
+    "zh": "系统通知",
+    "ctx": "Home-Cw9oKySU.js"
+  },
+  {
+    "id": 2433,
+    "zh": "通知",
+    "ctx": "Home-Cw9oKySU.js"
+  },
+  {
+    "id": 2434,
+    "zh": "设备电量低，请及时充电",
+    "ctx": "Home-Cw9oKySU.js"
+  },
+  {
+    "id": 2435,
+    "zh": "ATK 裂空F1",
+    "ctx": "Home-Cw9oKySU.js"
+  },
+  {
+    "id": 2436,
+    "zh": " 字",
+    "ctx": "overlay.js"
+  },
+  {
+    "id": 2437,
+    "zh": "无效的点阵动画",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2438,
+    "zh": "点阵设备拒绝命令",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2439,
+    "zh": "点阵设备响应超时",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2440,
+    "zh": "点阵配置长度错误",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2441,
+    "zh": "点阵播放已停止",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2442,
+    "zh": "不支持的点阵设备",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2443,
+    "zh": "驱动正在退出",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2444,
+    "zh": "检测到多个同型号设备，请只连接一台后再启动后台点阵",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2445,
+    "zh": "未找到点阵设备",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2446,
+    "zh": "匹配)",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2447,
+    "zh": ", 原位置: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2448,
+    "zh": " -> 新位置: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2449,
+    "zh": ", 原分辨率: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2450,
+    "zh": " -> 新分辨率: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2451,
+    "zh": "自定义壁纸 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2452,
+    "zh": "壁纸文件不存在",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2453,
+    "zh": "匹配): ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2454,
+    "zh": " 个显示器配置",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2455,
+    "zh": "，开始恢复",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2456,
+    "zh": "，重新显示",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2457,
+    "zh": "黑客帝国",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2458,
+    "zh": "爆炸反应",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2459,
+    "zh": "水波纹",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2460,
+    "zh": "闪电链",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2461,
+    "zh": "贪吃蛇",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2462,
+    "zh": "逐帧动画",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2463,
+    "zh": "枪声闪光",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2464,
+    "zh": "脚步雷达",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2465,
+    "zh": "换弹波纹",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2466,
+    "zh": "声道定位",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2467,
+    "zh": "环绕波浪",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2468,
+    "zh": "位置渐变",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2469,
+    "zh": "FPS 雷达",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2470,
+    "zh": "立体声频谱",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2471,
+    "zh": "击杀爆发",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2472,
+    "zh": "音频停止",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2473,
+    "zh": "频谱循环",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2474,
+    "zh": "彩虹HSV",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2475,
+    "zh": "色轮2",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2476,
+    "zh": "未知模式 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2477,
+    "zh": "未知颜色 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2478,
+    "zh": "请选择你的游戏",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2479,
+    "zh": "游戏文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2480,
+    "zh": "所有文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2481,
+    "zh": "用户取消选择",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2482,
+    "zh": "[elevated-runner] 开始提权执行",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2483,
+    "zh": "[elevated-runner] 启动失败",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2484,
+    "zh": "关于 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2485,
+    "zh": "服务",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2486,
+    "zh": "隐藏 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2487,
+    "zh": "隐藏其他视图",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2488,
+    "zh": "显示全部",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2489,
+    "zh": "退出 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2490,
+    "zh": "编辑",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2491,
+    "zh": "粘贴和匹配样式",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2492,
+    "zh": "选择全部",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2493,
+    "zh": "演讲",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2494,
+    "zh": "开始演讲",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2495,
+    "zh": "停止演讲",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2496,
+    "zh": "窗口",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2497,
+    "zh": "最小化",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2498,
+    "zh": "了解更多",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2499,
+    "zh": "选择应用程序",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2500,
+    "zh": "选择文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2501,
+    "zh": "应用程序",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2502,
+    "zh": "请选择 EXE 应用程序",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2503,
+    "zh": "应用列表仅支持 Windows",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2504,
+    "zh": "读取已安装应用失败，请重试或直接选择 EXE",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2505,
+    "zh": "无法解析已安装应用列表",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2506,
+    "zh": "atk-game-helper 不可用（仅支持 Windows）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2507,
+    "zh": "固件平台未返回模型包下载地址",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2508,
+    "zh": "解压后未找到 model_pack/valorant.json",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2509,
+    "zh": "缺少 profilePath 或 assetsDir",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2510,
+    "zh": "缺少 profilePath",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2511,
+    "zh": "图标包包含非法路径",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2512,
+    "zh": "缺少图标库下载地址",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2513,
+    "zh": "图标包中没有可用的 svg/png/webp 文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2514,
+    "zh": "驱动下载地址无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2515,
+    "zh": "驱动设备标识无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2516,
+    "zh": "驱动缓存清单路径无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2517,
+    "zh": "驱动缓存文件被修改，已停止覆盖: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2518,
+    "zh": "驱动缓存缺少 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2519,
+    "zh": "驱动缓存压缩包损坏",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2520,
+    "zh": "驱动压缩包无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2521,
+    "zh": "驱动缓存压缩包无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2522,
+    "zh": "驱动压缩包包含非法路径",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2523,
+    "zh": "驱动文件冲突，未覆盖旧文件: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2524,
+    "zh": "设备 VID/PID 无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2525,
+    "zh": "缺少设备 VID/PID，不能确定旧驱动清理范围",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2526,
+    "zh": "驱动包 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2527,
+    "zh": " 同时支持其他型号，停止自动清理",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2528,
+    "zh": "原生设备记录不完整，无法确认状态",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2529,
+    "zh": "原生设备属性查询失败：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2530,
+    "zh": "原生设备状态查询失败：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2531,
+    "zh": "无法确定当前型号的精确 INF 清单，停止操作，避免清理其他型号",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2532,
+    "zh": "INF 缺少 DriverVer: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2533,
+    "zh": "安装工具 INI 与当前设备 VID/PID 不匹配",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2534,
+    "zh": "系统驱动检测失败：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2535,
+    "zh": "原生驱动检测返回数据不完整，无法确认状态",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2536,
+    "zh": "驱动包缺失或版本不一致：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2537,
+    "zh": "驱动服务或必要组件尚未就绪，请检查服务、APO 组件与设备状态",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2538,
+    "zh": "驱动包已存在，但尚未确认在线设备绑定；请重新连接设备后检测",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2539,
+    "zh": "检测到系统驱动记录，需要准备对应安装包后完成校验或修复",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2540,
+    "zh": "缺少当前型号的驱动范围，无法检查系统记录",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2541,
+    "zh": "安装目录无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2542,
+    "zh": "缺少设备 VID/PID",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2543,
+    "zh": "等待设备连接超时，未能确认 THX 服务和设备绑定。请检查接收器或 USB 线连接后重新检测。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2544,
+    "zh": "正在下载并校验安装包",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2545,
+    "zh": "正在检查当前驱动及关联设备",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2546,
+    "zh": "声卡驱动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2547,
+    "zh": "系统查询未返回可确认的状态",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2548,
+    "zh": "无法确认驱动状态，已停止切换。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2549,
+    "zh": "驱动安装存在失败步骤，不能标记为安装完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2550,
+    "zh": "；部分操作需要重启，重启后请重新检测并修复",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2551,
+    "zh": "驱动操作失败，已停止切换并保留恢复文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2552,
+    "zh": "正在卸载原驱动，设备可能暂时从系统中消失，请勿拔插",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2553,
+    "zh": "正在复查原驱动是否清理完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2554,
+    "zh": "原驱动仍有残留，禁止安装另一套驱动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2555,
+    "zh": "正在清理目标驱动残留",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2556,
+    "zh": "正在复查目标驱动残留",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2557,
+    "zh": "目标驱动仍有残留，已停止重新安装",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2558,
+    "zh": "正在安装目标驱动，请确认系统授权窗口并等待完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2559,
+    "zh": "正在复查驱动安装、服务和设备绑定",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2560,
+    "zh": "切换后的系统复查未通过，请保留现场并重试检测",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2561,
+    "zh": "THX 包未包含当前 VID/PID 的唯一驱动配置",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2562,
+    "zh": "THX 服务配置无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2563,
+    "zh": "THX 包必须包含唯一的 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2564,
+    "zh": "当前设备存在多个 THX 驱动版本或产品配置，需要先修复",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2565,
+    "zh": "检测到系统 THX，需准备对应卸载包",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2566,
+    "zh": "系统 THX 与当前卸载包产品不同，停止自动清理",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2567,
+    "zh": "未找到 THX 服务连接文件（当前设备），请确认已安装并启动 THX 服务。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2568,
+    "zh": "无法读取 THX 服务连接配置。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2569,
+    "zh": "THX 服务连接配置无效：需要本机地址和 TLS 证书。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2570,
+    "zh": "THX 服务已连接，但未找到 headphones 端点，请检查设备连接。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2571,
+    "zh": "THX 服务未返回有效的空间音效开关状态。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2572,
+    "zh": "THX 服务未返回有效的音效总开关状态。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2573,
+    "zh": "THX 音效总开关开启后回读不一致，请重试。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2574,
+    "zh": "不支持的 THX 音效参数。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2575,
+    "zh": "THX 音效参数类型无效。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2576,
+    "zh": "当前设备不支持此音效参数。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2577,
+    "zh": "音效强度超出设备允许范围。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2578,
+    "zh": "THX 音效写入后回读不一致，请刷新后重试。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2579,
+    "zh": "当前设备不支持此音效预设。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2580,
+    "zh": "THX 预设切换后回读不一致。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2581,
+    "zh": "空间音效开关必须为布尔值。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2582,
+    "zh": "THX 开关写入后回读不一致，请重试。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2583,
+    "zh": "THX 产品标识无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2584,
+    "zh": "THX 音效目前仅支持 Windows 客户端。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2585,
+    "zh": "请先选择支持 THX 的设备",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2586,
+    "zh": "正在切换音频驱动，请稍候",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2587,
+    "zh": "THX 设备无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2588,
+    "zh": "设备已切换，请重试",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2589,
+    "zh": "THX 音效参数无效。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2590,
+    "zh": "THX 预设无效。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2591,
+    "zh": "请先安装当前设备的 THX 驱动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2592,
+    "zh": "驱动操作正在进行，请等待完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2593,
+    "zh": "正在准备无声音设备清理",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2594,
+    "zh": "正在准备驱动切换",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2595,
+    "zh": "驱动包、服务和进程已清理，Windows 仍保留待重启移除的离线设备记录。卸载尚未完全结束，请保存工作并重启电脑，再重新检测；重新插拔不能代替重启。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2596,
+    "zh": "卸载未完成，仍有驱动记录或清理步骤失败，请查看日志后重新检测",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2597,
+    "zh": "驱动已卸载，Windows 建议重启以完成后续处理。可稍后重启。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2598,
+    "zh": "驱动及关联残留已卸载。可重新连接设备使用系统默认音频，或前往其他设置安装音效驱动。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2599,
+    "zh": "正在清理当前型号的在线及历史设备实例，设备可能暂时消失，请勿拔插",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2600,
+    "zh": "设备清理未全部完成，请检查管理员授权或重启后重试",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2601,
+    "zh": "设备清理已执行，Windows 要求重启。请保存工作并重启电脑，之后重新连接耳机并试听。驱动包和服务已保留。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2602,
+    "zh": "设备实例清理完成，尚未验证声音恢复。请拔下接收器或 USB 线，等待几秒后重新插入；确认 Windows 输出为当前耳机，再播放测试音。驱动包和服务已保留。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2603,
+    "zh": "安装步骤已全部完成，重启电脑后生效。请保存工作后统一重启；无需重复安装。重启后再进入设备确认音效。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2604,
+    "zh": "Windows 要求重启，切换已暂停，尚未完成。请保存工作并重启电脑；重新插拔不能代替重启。重启后进入其他设置，重新选择目标驱动继续。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2605,
+    "zh": "驱动切换及系统复查已完成。若设备未自动恢复，请拔下接收器或 USB 线后重新插入，再从首页重新进入设备并试听。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2606,
+    "zh": "驱动切换未完成。请重新连接接收器或 USB 线，再进入其他设置重新检测；不要将设备消失视为安装成功。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2607,
+    "zh": "。后台任务已停止。若设备未恢复，请重新插拔接收器或 USB 线，再进入其他设置重新检测。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2608,
+    "zh": "无效的卸载目标",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2609,
+    "zh": "正在准备卸载工具",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2610,
+    "zh": "无法取得 THX 卸载工具",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2611,
+    "zh": "无法确认 THX 状态，停止卸载",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2612,
+    "zh": "正在卸载 THX 驱动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2613,
+    "zh": "正在复查 THX 卸载结果",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2614,
+    "zh": "无法取得声卡驱动卸载工具",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2615,
+    "zh": "驱动接口返回异常",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2616,
+    "zh": "驱动重启记录损坏，停止切换",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2617,
+    "zh": "驱动类型无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2618,
+    "zh": "当前设备没有 driver_thx 安装包",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2619,
+    "zh": "关联设备仍有旧驱动，但缺少对应清理工具，停止切换",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2620,
+    "zh": "无法取得当前设备的声卡驱动安装包",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2621,
+    "zh": "缺少 THX 卸载工具，停止操作",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2622,
+    "zh": "缺少 THX 安装包",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2623,
+    "zh": "THX 安装程序已结束，正在复查服务和设备绑定",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2624,
+    "zh": "请拔下接收器或 USB 线，等待几秒后重新插入。正在等待设备连接，最多等待 90 秒。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2625,
+    "zh": "设备已连接，正在完成最终复查",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2626,
+    "zh": "[驱动校验] 缺少文件: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2627,
+    "zh": "[耳机驱动启动] 启动失败: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2628,
+    "zh": "[耳机驱动启动] 驱动文件不完整: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2629,
+    "zh": "[耳机驱动安装] 错误信息: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2630,
+    "zh": "[驱动服务] stop exitCode: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2631,
+    "zh": "[headset-driver] initDriver 开始",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2632,
+    "zh": "[headset-driver] initDriver 文件校验失败",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2633,
+    "zh": "[驱动安装] 安装前文件不完整: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2634,
+    "zh": "[headset-driver] 提权执行 install.bat",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2635,
+    "zh": "[headset-driver] install.bat 执行完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2636,
+    "zh": "[驱动安装] exitCode: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2637,
+    "zh": "[驱动检测] pnputil 查询失败: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2638,
+    "zh": "正在确认待卸载声卡驱动及设备范围",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2639,
+    "zh": "正在停止旧声卡驱动服务",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2640,
+    "zh": "服务预清理未完成，正在改用厂商卸载程序处理",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2641,
+    "zh": "[驱动卸载] 服务预清理失败(",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2642,
+    "zh": ")，继续执行厂商卸载，随后复查",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2643,
+    "zh": "[驱动卸载] 系统中未找到待卸载驱动，跳过",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2644,
+    "zh": "[驱动卸载] 卸载脚本不存在: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2645,
+    "zh": "，且未配置 driverInfNames",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2646,
+    "zh": "正在移除旧驱动和设备实例；设备暂时消失属正常过程，请勿拔插",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2647,
+    "zh": "[驱动卸载] exitCode: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2648,
+    "zh": "厂商卸载已结束，正在检查并清理剩余驱动包和服务",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2649,
+    "zh": "[驱动卸载] 补充清理 exitCode: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2650,
+    "zh": "正在复查卸载结果，并确认 Windows 是否要求重启",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2651,
+    "zh": "[驱动卸载] 失败: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2652,
+    "zh": "[驱动卸载] 保留本地安装文件: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2653,
+    "zh": "Caps lock 开启",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2654,
+    "zh": "Caps lock 关闭",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2655,
+    "zh": "Num lock 开启",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2656,
+    "zh": "Num lock 关闭",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2657,
+    "zh": "Scroll lock 开启",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2658,
+    "zh": "Scroll lock 关闭",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2659,
+    "zh": "皮肤",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2660,
+    "zh": "黑色",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2661,
+    "zh": "敲一下木鱼",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2662,
+    "zh": "暂停计数",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2663,
+    "zh": "继续计数",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2664,
+    "zh": "敲击声音",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2665,
+    "zh": "每日",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2666,
+    "zh": "每周",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2667,
+    "zh": "每月",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2668,
+    "zh": "每年",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2669,
+    "zh": "总数",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2670,
+    "zh": "隐藏木鱼（停止计数）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2671,
+    "zh": "今日",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2672,
+    "zh": "本周",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2673,
+    "zh": "本月",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2674,
+    "zh": "今年",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2675,
+    "zh": "累计",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2676,
+    "zh": "功德",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2677,
+    "zh": "快乐",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2678,
+    "zh": "好运",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2679,
+    "zh": "平静",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2680,
+    "zh": "专注",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2681,
+    "zh": "灵感",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2682,
+    "zh": "元气",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2683,
+    "zh": "福气",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2684,
+    "zh": "财富",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2685,
+    "zh": "计数保存失败，请检查磁盘空间。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2686,
+    "zh": "音频启动失败，请在右键菜单重新开启声音。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2687,
+    "zh": "键盘计数暂不可用，可点击木鱼敲击。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2688,
+    "zh": "点击敲击 · 按住拖动 · 右键设置",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2689,
+    "zh": "点击切换统计 · 右键更多选项",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2690,
+    "zh": "切换统计维度",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2691,
+    "zh": "连接失败，请重新打开桌宠。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2692,
+    "zh": "仅主窗口可启用跟练",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2693,
+    "zh": "后台跟练目前仅支持 Windows",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2694,
+    "zh": "后退键",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2695,
+    "zh": "前进键",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2696,
+    "zh": "显示设置",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2697,
+    "zh": "互动设置",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2698,
+    "zh": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>\n*{box-sizing:border-box}\nbody{margin:0;min-width:280px;min-height:120px;background:linear-gradient(165deg,rgba(32,32,38,.98),rgba(22,22,28,.99));color:#ececec;font:13px/1.5 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;user-select:text;-webkit-font-smoothing:antialiased;border-radius:12px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);-webkit-app-region:drag;}\n.hdr{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 6px;background:rgba(0,0,0,.2);border-bottom:1px solid rgba(255,255,255,.06);}\n.hdr span{font-size:12px;font-weight:600;letter-spacing:.02em;color:rgba(255,255,255,.92);}\n.hdr .badge{font-size:10px;font-weight:500;padding:2px 8px;border-radius:999px;background:rgba(244,119,91,.22);color:#f4b8a8;border:1px solid rgba(244,119,91,.35);}\n.body{padding:10px 12px 12px;-webkit-app-region:no-drag;}\npre{margin:0 0 10px;white-space:pre-wrap;word-break:break-word;max-height:min(52vh,320px);overflow:auto;font-size:12px;line-height:1.55;color:rgba(255,255,255,.88);background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:10px;}\n.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}\n.btn{-webkit-app-region:no-drag;appearance:none;border:none;font-size:12px;font-weight:500;padding:8px 14px;border-radius:8px;cursor:pointer;transition:opacity .15s;}\n.btn:active{opacity:.85}\n.btn-p{background:linear-gradient(180deg,rgba(244,119,91,.45),rgba(244,119,91,.28));color:#fff;border:1px solid rgba(244,119,91,.55);box-shadow:0 2px 8px rgba(244,119,91,.15);}\n.btn-s{background:rgba(255,255,255,.08);color:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.12);}\n.btn-g{background:transparent;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.1);}\n.hint{margin-top:8px;font-size:10px;color:rgba(255,255,255,.38);line-height:1.4;}\n</style></head><body>\n<div class=\"hdr\"><span>划词 · 独立浮窗</span><span class=\"badge\" id=\"cnt\">0 字</span></div>\n<div class=\"body\">\n<pre id=\"x\"></pre>\n<div class=\"row\">\n<button type=\"button\" class=\"btn btn-p\" id=\"copy\">复制全文</button>\n<button type=\"button\" class=\"btn btn-s\" id=\"hub\">打开划词设置</button>\n<button type=\"button\" class=\"btn btn-g\" id=\"close\">关闭</button>\n</div>\n<p class=\"hint\">由主进程直接绘制，不依赖 HUB 页面是否加载；锚点贴近划选松手或鼠标位置。</p>\n</div>\n<script>\nconst { ipcRenderer } = require(\"electron\");\nconst t = ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2699,
+    "zh": ";\ndocument.getElementById(\"x\").textContent = t;\ndocument.getElementById(\"cnt\").textContent = t.length + \" 字\";\ndocument.getElementById(\"copy\").onclick = function() {\n  ipcRenderer.send(\"floating-toolbar-overlay-action\", { action: \"copy\", text: t });\n};\ndocument.getElementById(\"hub\").onclick = function() {\n  ipcRenderer.send(\"floating-toolbar-overlay-action\", { action: \"open-hub\" });\n};\ndocument.getElementById(\"close\").onclick = function() {\n  ipcRenderer.send(\"floating-toolbar-overlay-close\");\n};\n(function(){\n  var TARGET_MIN = 0.1;\n  var FADE_MS = 1500;\n  var IDLE_NEVER_HOVER_MS = 4000;\n  var fadeRaf = null;\n  var idleTimer = null;\n  var hasPointerEntered = false;\n  var currentOp = 1;\n  function sendOp(v) {\n    currentOp = v;\n    try {\n      ipcRenderer.send(\"floating-toolbar-overlay-opacity\", v);\n    } catch (e) {}\n  }\n  function cancelFade() {\n    if (fadeRaf != null) {\n      cancelAnimationFrame(fadeRaf);\n      fadeRaf = null;\n    }\n  }\n  function fadeTo(from, to, ms) {\n    cancelFade();\n    var start = performance.now();\n    function tick(now) {\n      var u = Math.min(1, (now - start) / ms);\n      var v = from + (to - from) * u;\n      sendOp(v);\n      if (u < 1) {\n        fadeRaf = requestAnimationFrame(tick);\n      } else {\n        fadeRaf = null;\n      }\n    }\n    fadeRaf = requestAnimationFrame(tick);\n  }\n  function onEnter() {\n    hasPointerEntered = true;\n    if (idleTimer != null) {\n      clearTimeout(idleTimer);\n      idleTimer = null;\n    }\n    cancelFade();\n    sendOp(1);\n  }\n  function onLeave() {\n    fadeTo(currentOp, TARGET_MIN, FADE_MS);\n  }\n  document.body.addEventListener(\"pointerenter\", onEnter);\n  document.body.addEventListener(\"pointerleave\", onLeave);\n  idleTimer = setTimeout(function() {\n    idleTimer = null;\n    if (!hasPointerEntered) {\n      fadeTo(1, TARGET_MIN, FADE_MS);\n    }\n  }, IDLE_NEVER_HOVER_MS);\n})();\n<\\/script>\n</body></html>",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2700,
+    "zh": "[floating-toolbar] electron Store 未注入：请在 main 中于 export const Store 之后调用 setFloatingToolbarElectronStore(Store)",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2701,
+    "zh": "划词 · 独立浮窗",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2702,
+    "zh": "【真实独立浮窗】\n此窗口由主进程 BrowserWindow 加载 data: HTML，与 HUB 页面、与是否复制成功无关。\n若能看到本置顶小窗，说明独立浮窗链路正常。\n\n提示：默认划词浮窗不在任务栏；本测试已开启「出现在任务栏/Alt+Tab」便于查找。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2703,
+    "zh": "（点击浮窗外关闭 / 剪贴板锚点采样）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2704,
+    "zh": "仅 Windows 支持模拟复制",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2705,
+    "zh": "仅 Windows 支持",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2706,
+    "zh": "快捷键不能为空",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2707,
+    "zh": "注册失败，可能被占用或格式无效",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2708,
+    "zh": "（链接无效或文件已删除，请检查 Hub 下载地址/CDN 路径）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2709,
+    "zh": "下载失败 HTTP ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2710,
+    "zh": "sha256 不匹配: 期望 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2711,
+    "zh": "，实际 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2712,
+    "zh": "ATK HUB：驱动更新后重启系统",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2713,
+    "zh": "无法自动重启",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2714,
+    "zh": "未能向系统提交重启指令，可能被权限、组策略或其它安全设置拦截。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2715,
+    "zh": "请保存未完成的文档与工作内容后，点击屏幕左上角苹果菜单 ，选择「重新启动」。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2716,
+    "zh": "请保存未完成的文档与工作内容后，使用开始菜单或电源菜单手动重启电脑；笔记本电脑也可通过任务栏中的电源选项操作。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2717,
+    "zh": "请保存未完成的文档与工作内容后，通过系统电源菜单手动重启电脑。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2718,
+    "zh": "知道了",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2719,
+    "zh": "若按 Num/Caps 时 toggleOn 不变但 keyDown 有 0→1，应靠 onLockKeyPhysicalPress 翻转；若 testShow(on:false) 能弹而按键不能，问题在按键检测。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2720,
+    "zh": "你的脚本",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2721,
+    "zh": "\n提示：function / if / for / while 与 end 数量不匹配。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2722,
+    "zh": "未知 Lua 错误",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2723,
+    "zh": "Hub 内置初始化",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2724,
+    "zh": ":第 ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2725,
+    "zh": " 行:",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2726,
+    "zh": "\ndo\n  if input then\n    for k, v in pairs(VK) do\n      if type(k) == \"string\" and type(v) == \"number\" then\n        local nk\n        if #k == 1 and k:match(\"[A-Z]\") then\n          nk = \"VK_\" .. k\n        elseif k:match(\"^%d$\") then\n          nk = \"VK_\" .. k\n        elseif k:match(\"^F%d+$\") then\n          nk = \"VK_\" .. k\n        else\n          nk = \"VK_\" .. k\n        end\n        pcall(function() input[nk] = v end)\n      end\n    end\n  end\nend\ndo\n  local raw = input_log_native\n  if input and raw then\n    input.log = function(...)\n      return raw(...)\n    end\n  end\nend\n-- input.get_cursor_pos() 只返回一个表 {x,y}，勿写 local x,y = input.get_cursor_pos()（y 会为 nil）。要两个数请用 get_cursor_pos_native()\n-- 绝对坐标：优先用全局 move_abs(x,y)，经 move_abs_native 从 Lua 栈取参（input.move_abs 在部分 fengari 版本双参传递不稳）\nfunction move_abs(x, y)\n  move_abs_native(x, y)\nend\n-- 相对移动：input.move_rel(dx,dy) 经 interop 进 JS 时易丢 dy（只剩横向），与 move_abs 一样走 move_rel_native 从栈取双参\nfunction move_rel(dx, dy)\n  move_rel_native(dx, dy)\nend\ndo\n  if input then\n    input.move_rel = function(dx, dy)\n      move_rel_native(dx, dy)\n    end\n  end\nend\n-- 鼠标点击（当前光标处）：mouse_click(1) 左键 2 右 3 中 4 侧键1 5 侧键2；先 move_abs 再 mouse_click\nfunction mouse_click(button)\n  local b = tonumber(button)\n  if b == nil then return end\n  mouse_click_native(math.floor(b))\nend\n-- 鼠标按住/松开（拖拽、长按）：mouse_down(1) / mouse_up(1)；须成对调用，参数含义同 mouse_click\nfunction mouse_down(button)\n  local b = tonumber(button)\n  if b == nil then return end\n  mouse_down_native(math.floor(b))\nend\nfunction mouse_up(button)\n  local b = tonumber(button)\n  if b == nil then return end\n  mouse_up_native(math.floor(b))\nend\n-- UTF-16 单码元：send_unicode_utf16(32) 空格；经 native 从栈取参\nfunction send_unicode_utf16(code)\n  if code == nil then return end\n  local n = code\n  if type(n) ~= \"number\" then n = tonumber(code) end\n  if n == nil then return end\n  send_unicode_utf16_native(math.floor(n))\nend\n-- 整段文本：send_text(\"hello\") 或 input.send_text(\"你好\")；经 send_text_native 从栈取字符串（勿直调 JS 侧 input.send_text，fengari 会丢参导致无输出）\nfunction send_text(str)\n  if str == nil then return end\n  if type(str) ~= \"string\" then str = tostring(str) end\n  send_text_native(str)\nend\ndo\n  if input then\n    input.send_text = function(str)\n      send_text(str)\n    end\n  end\nend\n-- 虚拟键一次（按下+抬起）：全局 send_key_tap(VK.A) 等；经 send_key_tap_native 从栈取 VK；勿与 input.send_key_tap 混淆（后者经 interop 偶发不稳）\nfunction send_key_tap(vk)\n  if vk == nil then return end\n  local code = vk\n  if type(code) ~= \"number\" then code = tonumber(code) end\n  if code == nil then return end\n  send_key_tap_native(math.floor(code))\nend\n-- 虚拟键按住/松开：send_key_down(VK.SHIFT) / send_key_up(VK.SHIFT)；须成对调用\nfunction send_key_down(vk)\n  if vk == nil then return end\n  local code = vk\n  if type(code) ~= \"number\" then code = tonumber(code) end\n  if code == nil then return end\n  send_key_down_native(math.floor(code))\nend\nfunction send_key_up(vk)\n  if vk == nil then return end\n  local code = vk\n  if type(code) ~= \"number\" then code = tonumber(code) end\n  if code == nil then return end\n  send_key_up_native(math.floor(code))\nend\ndo\n  if input then\n    input.send_key_down = function(vk) send_key_down(vk) end\n    input.send_key_up = function(vk) send_key_up(vk) end\n    input.mouse_down = function(button) mouse_down(button) end\n    input.mouse_up = function(button) mouse_up(button) end\n  end\nend\n-- 组合键：chord_tap(主键, 修饰1, 修饰2, ...)；修饰键按下顺序即参数顺序。例 chord_tap(VK.A, VK.SHIFT, VK.MENU) = Shift+Alt+A\nfunction chord_tap(main_vk, ...)\n  return chord_tap_native(main_vk, ...)\nend\n-- Shift+字母（仅 VK_A～VK_Z）：等价 chord_tap(vk, VK.SHIFT)；失败时主进程可回退 Unicode 大写\nfunction shift_key_tap(vk)\n  if vk == nil then return end\n  local code = vk\n  if type(code) ~= \"number\" then code = tonumber(code) end\n  if code == nil then return end\n  shift_key_tap_native(math.floor(code))\nend\nfunction pc_key_pressed(vk)\n  if vk == nil then return false end\n  local code = vk\n  if type(code) ~= \"number\" then\n    code = tonumber(code)\n  end\n  if code == nil then return false end\n  return pc_key_pressed_native(math.floor(code)) == 1\nend\n-- 鼠标键不经过 VK 表查找，避免 fengari 下 input.VK_* 传入 JS 时偶发异常导致条件永远不成立\nfunction pc_lmb_pressed()\n  return input.mouse_lmb_raw() == 1\nend\nfunction pc_rmb_pressed()\n  return input.mouse_rmb_raw() == 1\nend\nfunction pc_mmb_pressed()\n  return input.mouse_mmb_raw() == 1\nend\n-- 侧键（与左右键相同：固定 VK，不经 input.VK_* 传参，避免 fengari 异常）\nfunction pc_xbutton1_pressed()\n  return input.mouse_xbutton1_raw() == 1\nend\nfunction pc_xbutton2_pressed()\n  return input.mouse_xbutton2_raw() == 1\nend\n-- 主键盘数字与小键盘数字（3 与 小键盘 3 的 VK 不同）\nfunction pc_digit_or_numpad_pressed(n)\n  local d = math.floor(tonumber(n) or -1)\n  if d < 0 or d > 9 then return false end\n  return pc_key_pressed(0x30 + d) or pc_key_pressed(0x60 + d)\nend\n",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2727,
+    "zh": "Hub 内置 API 初始化失败：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2728,
+    "zh": "Lua 全脚本须定义全局函数 on_tick（无参数）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2729,
+    "zh": "没有可运行的脚本",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2730,
+    "zh": "PC 脚本仅支持 Windows",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2731,
+    "zh": "无法加载键鼠 API（koffi / user32）",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2732,
+    "zh": "未命名",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2733,
+    "zh": " 条脚本校验未通过，已自动关闭「启用」：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2734,
+    "zh": " 等",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2735,
+    "zh": " 条脚本已运行；",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2736,
+    "zh": " 条校验未通过已自动关闭「启用」：",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2737,
+    "zh": "脚本为空",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2738,
+    "zh": "导入 Lua 脚本",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2739,
+    "zh": "仅支持扩展名为 .lua 的文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2740,
+    "zh": "导出 Lua 脚本",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2741,
+    "zh": "显示主界面",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2742,
+    "zh": "许可证验证失败",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2743,
+    "zh": "许可证验证失败: 请激活您的应用程序。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2744,
+    "zh": "此功能需要有效的许可证才能使用。",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2745,
+    "zh": "激活",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2746,
+    "zh": "退出",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2747,
+    "zh": "服务异常",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2748,
+    "zh": "检测到服务进程消失，请重新启动应用程序",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2749,
+    "zh": "服务异常，请重新启动应用程序",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2750,
+    "zh": "重启应用",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2751,
+    "zh": "更新失败",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2752,
+    "zh": "更新遇到了问题, 请从官网重新下载并覆盖安装",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2753,
+    "zh": "从官网重新下载",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2754,
+    "zh": "在线",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2755,
+    "zh": "Hub 启动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2756,
+    "zh": "选择一个地方保存文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2757,
+    "zh": "日志文件",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2758,
+    "zh": "正在检查服务文件...",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2759,
+    "zh": "正在下载服务... ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2760,
+    "zh": "正在启动服务...",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2761,
+    "zh": "服务已就绪",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2762,
+    "zh": "服务启动失败: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2763,
+    "zh": "服务已启动",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2764,
+    "zh": "正在连接到设备...",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2765,
+    "zh": "设备已连接",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2766,
+    "zh": "BYKB 音乐服务已启动并连接",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2767,
+    "zh": "WebSocket连接失败: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2768,
+    "zh": "启动过程出错: ",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2769,
+    "zh": "服务未启动，请先调用 runBykbMusicServer",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2770,
+    "zh": "正在检查服务状态...",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2771,
+    "zh": "[download] 开始",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2772,
+    "zh": "[download] 中断",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2773,
+    "zh": "[download] 结束",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2774,
+    "zh": "更新提示",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2775,
+    "zh": "程序更新完成",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2776,
+    "zh": "环境提醒",
+    "ctx": "index.js"
+  },
+  {
+    "id": 2777,
+    "zh": "当前环境为: ",
+    "ctx": "index.js"
+  }
+]

@@ -1,0 +1,2782 @@
+[
+  {
+    "id": 556,
+    "zh": "块大小错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 557,
+    "zh": "写入偏移错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 558,
+    "zh": "读取偏移错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 559,
+    "zh": "参数错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 560,
+    "zh": "Flash操作失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 561,
+    "zh": "状态错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 562,
+    "zh": "Header标识错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 563,
+    "zh": "Header芯片ID错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 564,
+    "zh": "Header项目信息错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 565,
+    "zh": "Header硬件版本错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 566,
+    "zh": "Header软件版本错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 567,
+    "zh": "Header校验信息错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 568,
+    "zh": "Header块信息错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 569,
+    "zh": "Header升级类型错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 570,
+    "zh": "Header加密错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 571,
+    "zh": "未知错误码 0x",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 572,
+    "zh": "获取设备信息失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 573,
+    "zh": "获取接收器版本失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 574,
+    "zh": "用户取消授权或授权失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 575,
+    "zh": "未选择 IAP 接口设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 576,
+    "zh": "切换Boot命令已发送，设备将重启",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 577,
+    "zh": "超时",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 578,
+    "zh": "设备可能已开始重启",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 579,
+    "zh": "切换Boot模式失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 580,
+    "zh": "加载固件文件...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 581,
+    "zh": "加载固件文件失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 582,
+    "zh": "滤波器不稳定: 极点半径=",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 583,
+    "zh": "上传成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 584,
+    "zh": "上传失败: HTTP ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 585,
+    "zh": "上传失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 586,
+    "zh": "串口传输失败，重试 3 次后仍然失败。requestCode=",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 587,
+    "zh": "串口写入器未初始化",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 588,
+    "zh": "数据发送成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 589,
+    "zh": "数据发送失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 590,
+    "zh": "获取连接状态成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 591,
+    "zh": "耳机",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 592,
+    "zh": "转换失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 593,
+    "zh": "图片加载失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 594,
+    "zh": "加载主题失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 595,
+    "zh": "添加成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 596,
+    "zh": "添加主题失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 597,
+    "zh": "替换成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 598,
+    "zh": "未找到要替换的主题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 599,
+    "zh": "替换主题失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 600,
+    "zh": "替换失败：未指定要替换的主题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 601,
+    "zh": "发现新的主题内容，已自动更新！",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 602,
+    "zh": "主题数据初始化失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 603,
+    "zh": "图片加载失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 604,
+    "zh": "不支持的图片URL格式: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 605,
+    "zh": "无法创建Canvas上下文",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 606,
+    "zh": "点这里，可以问我任何问题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 607,
+    "zh": "新话题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 608,
+    "zh": "深度思考中...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 609,
+    "zh": " 复制",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 610,
+    "zh": "重新生成",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 611,
+    "zh": " 重新生成",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 612,
+    "zh": "上一条",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 613,
+    "zh": "下一条",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 614,
+    "zh": "服务器繁忙",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 615,
+    "zh": "网络错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 616,
+    "zh": "[对话已停止]",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 617,
+    "zh": "⚠️ 连接中断，请重新发送",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 618,
+    "zh": "⚠️ 响应超时，连接已断开",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 619,
+    "zh": "⚠️ 连接已中断，请重新发送",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 620,
+    "zh": "⚠️ 连接中断，对话已停止",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 621,
+    "zh": "⚠️ 网络异常，请重新发送",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 622,
+    "zh": "对话已停止",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 623,
+    "zh": "没有活跃的对话",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 624,
+    "zh": "确定",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 625,
+    "zh": "新建对话",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 626,
+    "zh": "最新对话",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 627,
+    "zh": " 删除对话 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 628,
+    "zh": "编辑对话名称",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 629,
+    "zh": "是否删除当前对话记录?",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 630,
+    "zh": "确认删除",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 631,
+    "zh": "测试消息",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 632,
+    "zh": "测试消息测试消息",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 633,
+    "zh": "设备名",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 634,
+    "zh": "按钮",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 635,
+    "zh": "重置引导页信息",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 636,
+    "zh": "消息通知",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 637,
+    "zh": "恢复默认",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 638,
+    "zh": "确定要恢复默认色值吗？自定义模式恢复默认色值将清空已配置颜色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 639,
+    "zh": "测试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 640,
+    "zh": "开关",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 641,
+    "zh": "单个开关",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 642,
+    "zh": "组合开关",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 643,
+    "zh": "开关列表1",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 644,
+    "zh": "开关列表2",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 645,
+    "zh": "副标题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 646,
+    "zh": "分段选择器",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 647,
+    "zh": "普通选项",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 648,
+    "zh": "禁用",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 649,
+    "zh": "含有ICON",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 650,
+    "zh": " 自动填充宽度",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 651,
+    "zh": " 垂直",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 652,
+    "zh": "自定义大小, 带ICON",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 653,
+    "zh": "迅洁 (RS)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 654,
+    "zh": "同时按下两个按键时，触发按下键程更深的那个按键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 655,
+    "zh": "迅洁 (RS) 带hover",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 656,
+    "zh": "点击了卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 657,
+    "zh": "卡片自定义样式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 658,
+    "zh": "按下键盘",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 659,
+    "zh": "或从",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 660,
+    "zh": "上方预览图",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 661,
+    "zh": "中选择按键 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 662,
+    "zh": "普通卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 663,
+    "zh": "普通卡片子标题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 664,
+    "zh": "2.设置行程(卡片拆分)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 665,
+    "zh": "高级键的触发行程会覆盖已有行程设置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 666,
+    "zh": " 行程 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 667,
+    "zh": "关闭分割线",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 668,
+    "zh": "开启分割线",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 669,
+    "zh": "关闭左边卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 670,
+    "zh": "开启左边卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 671,
+    "zh": "关闭右边卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 672,
+    "zh": "开启右边卡片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 673,
+    "zh": "强调",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 674,
+    "zh": "同时按下两个按键时",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 675,
+    "zh": " 活动卡片 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 676,
+    "zh": "请输入颜色值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 677,
+    "zh": "取色器",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 678,
+    "zh": "设置颜色 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 679,
+    "zh": "设置颜色RGB ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 680,
+    "zh": " 弹出的调色器 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 681,
+    "zh": "数值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 682,
+    "zh": " 基础: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 683,
+    "zh": " 小数: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 684,
+    "zh": " 大小: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 685,
+    "zh": " 步进: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 686,
+    "zh": " 禁用: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 687,
+    "zh": " 前单位: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 688,
+    "zh": "精度",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 689,
+    "zh": " 后单位: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 690,
+    "zh": "毫米",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 691,
+    "zh": "滑块",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 692,
+    "zh": "隐藏值",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 693,
+    "zh": "格式化",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 694,
+    "zh": "带SVG图标的滑块",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 695,
+    "zh": "红色SVG图标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 696,
+    "zh": "蓝色星形图标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 697,
+    "zh": "绿色心形图标",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 698,
+    "zh": "弹出框",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 699,
+    "zh": "轴体展示",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 700,
+    "zh": "垂直",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 701,
+    "zh": "水平",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 702,
+    "zh": "隐藏标尺",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 703,
+    "zh": "显示标尺",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 704,
+    "zh": " 精度 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 705,
+    "zh": " 高度 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 706,
+    "zh": " 高度次拆分 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 707,
+    "zh": " 当前值 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 708,
+    "zh": "对话框",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 709,
+    "zh": "开启对话框",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 710,
+    "zh": "标题",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 711,
+    "zh": "按钮1",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 712,
+    "zh": "按钮2",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 713,
+    "zh": "按钮3",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 714,
+    "zh": " 测试内容 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 715,
+    "zh": "数值改变",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 716,
+    "zh": "传感器旋转",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 717,
+    "zh": "无法获取canvas上下文",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 718,
+    "zh": "无法获取最终canvas上下文",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 719,
+    "zh": "背景图片组件演示",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 720,
+    "zh": "基础用法",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 721,
+    "zh": "基础背景图片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 722,
+    "zh": "默认的径向渐变遮罩效果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 723,
+    "zh": "切换图片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 724,
+    "zh": "显示模式对比",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 725,
+    "zh": "Cover 模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 726,
+    "zh": "Contain 模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 727,
+    "zh": "Fill 模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 728,
+    "zh": "遮罩效果对比",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 729,
+    "zh": "无遮罩",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 730,
+    "zh": "径向遮罩",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 731,
+    "zh": "线性遮罩",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 732,
+    "zh": "自定义遮罩",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 733,
+    "zh": "动画效果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 734,
+    "zh": "缩放淡入",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 735,
+    "zh": "重新加载",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 736,
+    "zh": "滑动淡入",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 737,
+    "zh": "错误状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 738,
+    "zh": "加载失败处理",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 739,
+    "zh": "当图片加载失败时显示错误提示",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 740,
+    "zh": "显示模式:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 741,
+    "zh": "遮罩类型:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 742,
+    "zh": "淡入时长:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 743,
+    "zh": "可控制的背景",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 744,
+    "zh": "火力键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 745,
+    "zh": "ATK 68键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 746,
+    "zh": "KB 68键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 747,
+    "zh": "KB 60键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 748,
+    "zh": "KB 75键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 749,
+    "zh": "KB 87键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 750,
+    "zh": "KB 100键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 751,
+    "zh": "KB 108键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 752,
+    "zh": "VXE 75键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 753,
+    "zh": "VXE 75键 V2",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 754,
+    "zh": "VXE V87键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 755,
+    "zh": "HEX 80键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 756,
+    "zh": "MiHaYo 108键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 757,
+    "zh": "KB 63键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 758,
+    "zh": "A87键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 759,
+    "zh": "未找到名为 \"",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 760,
+    "zh": "\" 的键盘布局",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 761,
+    "zh": "加载键盘布局失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 762,
+    "zh": "导入JSON数据失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 763,
+    "zh": "键盘布局数据必须是对象",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 764,
+    "zh": "键盘布局名称必须是字符串",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 765,
+    "zh": "键盘布局类型必须是数字",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 766,
+    "zh": "matrix字段必须是对象",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 767,
+    "zh": "matrix.rows和matrix.cols必须是数字",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 768,
+    "zh": "layouts字段必须是对象",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 769,
+    "zh": "layouts.boxStyle字段必须是对象",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 770,
+    "zh": "layouts.keymap必须是数组",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 771,
+    "zh": "第",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 772,
+    "zh": "行必须是数组",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 773,
+    "zh": "行第",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 774,
+    "zh": "个按键必须是对象",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 775,
+    "zh": "个按键的index必须是数组",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 776,
+    "zh": "格式化JSON失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 777,
+    "zh": "可视化编辑",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 778,
+    "zh": "属性设置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 779,
+    "zh": "高级模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 780,
+    "zh": "加载keymap失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 781,
+    "zh": "有未保存的更改，确定要重新加载吗？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 782,
+    "zh": "确定要重置到原始状态吗？所有修改将丢失！",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 783,
+    "zh": "已重置到原始状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 784,
+    "zh": "重置失败，没有找到原始数据",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 785,
+    "zh": "文件导入成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 786,
+    "zh": "文件导入失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 787,
+    "zh": "确定要将所有按键宽度设置为 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 788,
+    "zh": " 吗？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 789,
+    "zh": "批量设置完成",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 790,
+    "zh": "已保存并下载修改后的keymap文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 791,
+    "zh": "保存keymap失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 792,
+    "zh": "导出keymap失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 793,
+    "zh": "确定要删除这个按键吗？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 794,
+    "zh": "每行至少需要保留一个按键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 795,
+    "zh": "确定要重置这个按键的所有属性吗？",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 796,
+    "zh": "无效的JSON格式: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 797,
+    "zh": "无法格式化，JSON格式错误: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 798,
+    "zh": "JSON格式正确",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 799,
+    "zh": "JSON格式错误",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 800,
+    "zh": "无法压缩，JSON格式错误: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 801,
+    "zh": "📱 选择布局:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 802,
+    "zh": "重新加载原始数据",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 803,
+    "zh": " 重新加载 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 804,
+    "zh": "重置所有修改",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 805,
+    "zh": " 重置 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 806,
+    "zh": "保存修改并下载",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 807,
+    "zh": " 保存修改 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 808,
+    "zh": "导出JSON文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 809,
+    "zh": " 导出 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 810,
+    "zh": "导入JSON文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 811,
+    "zh": " 导入 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 812,
+    "zh": "● 有未保存的更改",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 813,
+    "zh": "✓ 已保存",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 814,
+    "zh": "📊 布局统计",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 815,
+    "zh": "总按键数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 816,
+    "zh": "行数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 817,
+    "zh": "最大行键数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 818,
+    "zh": "平均行键数",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 819,
+    "zh": "🎹 实时预览",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 820,
+    "zh": "🛠️ 布局工具",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 821,
+    "zh": " 添加行 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 822,
+    "zh": " 删除最后一行 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 823,
+    "zh": " 添加按键 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 824,
+    "zh": " 删除按键 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 825,
+    "zh": "💡 快速操作",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 826,
+    "zh": "批量设置宽度:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 827,
+    "zh": "应用",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 828,
+    "zh": "🎯 按键详情编辑",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 829,
+    "zh": " 第 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 830,
+    "zh": " 行，第 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 831,
+    "zh": " 个按键 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 832,
+    "zh": "宽度 (w):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 833,
+    "zh": "高度 (h):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 834,
+    "zh": "左边距 (ml):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 835,
+    "zh": "右边距 (mr):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 836,
+    "zh": "上边距 (mt):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 837,
+    "zh": "下边距 (mb):",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 838,
+    "zh": "按键索引:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 839,
+    "zh": "按键标签:",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 840,
+    "zh": "按键显示文本",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 841,
+    "zh": " 复制按键 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 842,
+    "zh": " 重置属性 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 843,
+    "zh": "请点击预览中的按键",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 844,
+    "zh": "点击左侧键盘预览中的任意按键来编辑其属性",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 845,
+    "zh": "📱 基础信息",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 846,
+    "zh": "键盘名称：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 847,
+    "zh": "输入键盘名称",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 848,
+    "zh": "类型：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 849,
+    "zh": "厂商ID：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 850,
+    "zh": "如: 0x320f",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 851,
+    "zh": "产品ID：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 852,
+    "zh": "如: 0x5088",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 853,
+    "zh": "📐 矩阵配置",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 854,
+    "zh": "矩阵行数：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 855,
+    "zh": "矩阵列数：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 856,
+    "zh": "灯光类型：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 857,
+    "zh": "如: evision",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 858,
+    "zh": "🎨 布局样式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 859,
+    "zh": "上边距 (pt)：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 860,
+    "zh": "左边距 (pl)：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 861,
+    "zh": "右边距 (pr)：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 862,
+    "zh": "下边距 (pb)：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 863,
+    "zh": "高度偏移 (h0)：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 864,
+    "zh": " 格式化JSON ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 865,
+    "zh": " 验证JSON ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 866,
+    "zh": " 压缩JSON ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 867,
+    "zh": "在此编辑JSON数据...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 868,
+    "zh": "请选择一个键盘布局文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 869,
+    "zh": "单选框",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 870,
+    "zh": " 测试内容2 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 871,
+    "zh": " 测试内容3 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 872,
+    "zh": " 测试内容5 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 873,
+    "zh": "内容",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 874,
+    "zh": "视频",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 875,
+    "zh": "图片",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 876,
+    "zh": "文件不存在",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 877,
+    "zh": "获取OSS签名失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 878,
+    "zh": "上传失败: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 879,
+    "zh": "最多只能上传",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 880,
+    "zh": "个文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 881,
+    "zh": " 不是图片文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 882,
+    "zh": " 不是视频文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 883,
+    "zh": " 不是支持的文件类型",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 884,
+    "zh": " 超过",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 885,
+    "zh": "MB限制",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 886,
+    "zh": "软件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 887,
+    "zh": "有线",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 888,
+    "zh": "无线",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 889,
+    "zh": "蓝牙",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 890,
+    "zh": "配置数据不完整，无法写入",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 891,
+    "zh": "问卷调查",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 892,
+    "zh": "主导航",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 893,
+    "zh": "该设备不支持驱动切换板载",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 894,
+    "zh": "占用最后一个板载档位",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 895,
+    "zh": "展开侧边栏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 896,
+    "zh": "收起侧边栏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 897,
+    "zh": "请求失败，状态码: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 898,
+    "zh": "请求失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 899,
+    "zh": "选项",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 900,
+    "zh": "选择",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 901,
+    "zh": "英文",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 902,
+    "zh": "俄文",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 903,
+    "zh": "固件文件不完整",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 904,
+    "zh": "不支持的固件加密版本或算法",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 905,
+    "zh": "不支持的固件密钥编号",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 906,
+    "zh": "固件文件长度与头部声明不一致",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 907,
+    "zh": "当前环境不支持 WebCrypto，无法解密固件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 908,
+    "zh": "固件解密校验失败：密钥不对或文件已损坏",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 909,
+    "zh": "不是有效的 MCUboot 签名镜像",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 910,
+    "zh": "初始化",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 911,
+    "zh": "固件解析",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 912,
+    "zh": "连接设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 913,
+    "zh": "进入Boot模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 914,
+    "zh": "下载固件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 915,
+    "zh": "下载失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 916,
+    "zh": "退出Boot模式",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 917,
+    "zh": "退出升级模式失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 918,
+    "zh": "升级失败（步骤：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 919,
+    "zh": "固件镜像无效或未找到完整的 SHA256 TLV",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 920,
+    "zh": "已取消设备连接",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 921,
+    "zh": "设备未连接或未授权",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 922,
+    "zh": "下载前置条件未满足：通道或固件为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 923,
+    "zh": "进入Boot响应无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 924,
+    "zh": "初始化DFU失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 925,
+    "zh": "设备未连接或固件为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 926,
+    "zh": "分片 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 927,
+    "zh": " 校验失败，期望偏移 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 928,
+    "zh": "，实际偏移 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 929,
+    "zh": " 发送失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 930,
+    "zh": "连接设备失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 931,
+    "zh": "发送DFU头失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 932,
+    "zh": "固件分片发送失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 933,
+    "zh": "固件读取失败：",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 934,
+    "zh": "DFU 通道未连接",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 935,
+    "zh": "数据通道未连接或固件为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 936,
+    "zh": " 校验失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 937,
+    "zh": "Feature Report数据长度不足",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 938,
+    "zh": "获取灰度固件失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 939,
+    "zh": "获取正式固件失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 940,
+    "zh": "粉墨",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 941,
+    "zh": "天青",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 942,
+    "zh": "S99 蓝白",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 943,
+    "zh": "S99 黑色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 944,
+    "zh": "S99 绿色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 945,
+    "zh": "S99 紫色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 946,
+    "zh": "S99 PRO 黄色",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 947,
+    "zh": "S99 PRO 黄绿",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 948,
+    "zh": "WebHID API 不支持",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 949,
+    "zh": "重新加载(R)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 950,
+    "zh": "加载设备(R)",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 951,
+    "zh": "固件升级",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 952,
+    "zh": "无法确定键盘型号，请从设备恢复入口选择对应型号后重试。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 953,
+    "zh": "从芯固件头不完整。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 954,
+    "zh": "固件文件不完整，请重新选择。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 955,
+    "zh": "固件长度与文件头不一致。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 956,
+    "zh": "固件与当前键盘型号不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 957,
+    "zh": "未收到有效的设备版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 958,
+    "zh": "固件文件不完整。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 959,
+    "zh": "固件长度不正确。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 960,
+    "zh": "固件设备信息无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 961,
+    "zh": "固件升级指令无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 962,
+    "zh": "无法确定设备型号，请从对应型号的设备恢复入口进入。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 963,
+    "zh": "固件与当前 boot 设备不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 964,
+    "zh": "固件与当前设备不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 965,
+    "zh": "固件与所选恢复型号不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 966,
+    "zh": "组合固件的从机偏移无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 967,
+    "zh": "组合固件从机与当前设备不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 968,
+    "zh": "NRF54H 不支持此组合固件格式。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 969,
+    "zh": "固件版本格式不支持。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 970,
+    "zh": "设备指令 0x",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 971,
+    "zh": " 未返回有效的成功回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 972,
+    "zh": "无法确定 Hechi 设备型号，请从对应设备的恢复入口进入。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 973,
+    "zh": "固件与当前鼠标或接收器不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 974,
+    "zh": "在线固件版本格式无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 975,
+    "zh": "升级设备选择器不可用。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 976,
+    "zh": "所选升级设备与固件不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 977,
+    "zh": "请选择正常模式的 Hechi 设备。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 978,
+    "zh": "不支持此 BitMouse 设备，请选择正常通信通道。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 979,
+    "zh": "固件镜像头无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 980,
+    "zh": "固件镜像长度或校验信息无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 981,
+    "zh": "固件校验信息不完整。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 982,
+    "zh": "固件缺少 SHA256 校验信息。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 983,
+    "zh": "在线固件版本格式无效，无法验证目标版本。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 984,
+    "zh": "无法确定 DuckBread 键盘型号，请从对应型号的恢复入口进入。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 985,
+    "zh": "固件与所选键盘型号不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 986,
+    "zh": "请选择正常模式的键盘。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 987,
+    "zh": "未收到有效的键盘版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 988,
+    "zh": "无法确定 Arbiter 键盘型号，请从对应型号的恢复入口进入。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 989,
+    "zh": "未找到键盘对应的升级设备信息。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 990,
+    "zh": "固件文件为空。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 991,
+    "zh": "HFD 仅支持 HEX 或 BIN 固件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 992,
+    "zh": "文件内容为 HEX，请使用 .hex 扩展名。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 993,
+    "zh": "HEX 固件记录格式无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 994,
+    "zh": "HEX 固件长度或校验和错误。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 995,
+    "zh": "HEX 结束记录无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 996,
+    "zh": "HEX 地址记录无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 997,
+    "zh": "HEX 固件缺少数据或结束记录。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 998,
+    "zh": "已有 HFD 升级任务正在运行，请等待结束。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 999,
+    "zh": "缺少 HFD 型号配置，请重新选择设备型号。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1000,
+    "zh": "HFD 型号升级参数无效。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1001,
+    "zh": "SDK 仍有升级任务尚未结束。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1002,
+    "zh": "SDK 不接受此设备校验指令。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1003,
+    "zh": "SDK 不支持此芯片型号。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1004,
+    "zh": "SDK 加载固件失败。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1005,
+    "zh": "升级耗时较长，仍在等待设备完成。请保持连接，完成前无法重新升级。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1006,
+    "zh": "SDK 任务已结束，但未报告完整写入进度，请重新检测设备状态。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1007,
+    "zh": "此升级设备对应多个 HFD 型号，请先选择实际键盘型号。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1008,
+    "zh": "升级设备与所选型号不匹配。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1009,
+    "zh": "未收到有效的 HFD 版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1010,
+    "zh": "固件文件无效，请重新选择固件文件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1011,
+    "zh": "进入Bootloader",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1012,
+    "zh": "连接Bootloader",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1013,
+    "zh": "固件烧录",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1014,
+    "zh": "固件文件无效或不匹配，请检查固件是否正确",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1015,
+    "zh": "所选设备不是 Waizowl 升级设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1016,
+    "zh": "Bootloader 未连接或固件数据为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1017,
+    "zh": "MCUBoot 数据报告长度无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1018,
+    "zh": "Bootloader 设备未连接",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1019,
+    "zh": "请先选择实际升级的 Waizowl 鼠标或接收器型号。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1020,
+    "zh": "Waizowl 固件大小必须为 1 KB 至 1 MB。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1021,
+    "zh": "请选择正常模式的 Waizowl 设备。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1022,
+    "zh": "未收到有效的 Waizowl 版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1023,
+    "zh": "Waizowl 设备版本尚未就绪。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1024,
+    "zh": "请连接 Bolutek 接收器后升级耳机或接收器固件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1025,
+    "zh": "请使用 Bolutek 接收器进行升级。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1026,
+    "zh": "请选择有效的在线固件。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1027,
+    "zh": "未收到有效的 Bolutek 版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1028,
+    "zh": "固件解析失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1029,
+    "zh": "连接设备失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1030,
+    "zh": "进入Boot模式失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1031,
+    "zh": "连接Boot设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1032,
+    "zh": "连接Boot设备失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1033,
+    "zh": "握手验证",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1034,
+    "zh": "握手失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1035,
+    "zh": "写入固件",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1036,
+    "zh": "重启设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1037,
+    "zh": "写入固件失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1038,
+    "zh": "固件准备失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1039,
+    "zh": "固件格式无效",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1040,
+    "zh": "发送进入Boot命令失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1041,
+    "zh": "未选择升级模式设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1042,
+    "zh": "找不到Boot设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1043,
+    "zh": "握手响应为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1044,
+    "zh": "固件数据为空",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1045,
+    "zh": "设置写入区域失败 (段 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1046,
+    "zh": "写入数据失败 (段 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1047,
+    "zh": ", 偏移 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1048,
+    "zh": "请选择对应的 TTGK 耳机型号。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1049,
+    "zh": "TTGK 固件格式或完整性检查失败。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1050,
+    "zh": "请选择正常模式的 TTGK 耳机。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1051,
+    "zh": "未收到有效的 TTGK 版本回执。",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1052,
+    "zh": "请先解析固件后再执行设备检查",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1053,
+    "zh": "未检测到Boot模式设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1054,
+    "zh": "固件下载失败，请检查连接并重试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1055,
+    "zh": "initHeadset 开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1056,
+    "zh": "HID 设备已打开",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1057,
+    "zh": "进入驱动初始化分支 initDriverIfNeeded",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1058,
+    "zh": "initDriverIfNeeded 开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1059,
+    "zh": "无远程驱动地址，尝试本地路径启动",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1060,
+    "zh": "本地驱动路径",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1061,
+    "zh": "initDriverIfNeeded 系统状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1062,
+    "zh": "驱动安装成功但需重启，退出进入",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1063,
+    "zh": "驱动初始化异常",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1064,
+    "zh": "驱动系统状态检查",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1065,
+    "zh": "initHeadset 中止：驱动未安装成功，返回首页",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1066,
+    "zh": "需重启后才能进入设备页",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1067,
+    "zh": "开始 initDeviceInfo",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1068,
+    "zh": "initMercuryDevice 开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1069,
+    "zh": "initializes 抛错，将尝试安装驱动",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1070,
+    "zh": "initializes 结果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1071,
+    "zh": "SDK 初始化返回 false，提示 initFailed",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1072,
+    "zh": "SDK 不可用，触发 installDriver",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1073,
+    "zh": "获取 Mercury 设备信息",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1074,
+    "zh": "Mercury 设备信息获取完成",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1075,
+    "zh": "initHeadset 完成",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1076,
+    "zh": "驱动进程未运行，尝试 startProcess",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1077,
+    "zh": "无驱动路径，触发 reinstallDriverOnMissingFiles",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1078,
+    "zh": "startProcess 结果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1079,
+    "zh": "startProcess 失败，触发 reinstallDriverOnMissingFiles",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1080,
+    "zh": "installDriver 开始",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1081,
+    "zh": "installDriver 中止：无 fileUrl",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1082,
+    "zh": "已尝试停止旧驱动进程",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1083,
+    "zh": "installDriver 本地状态",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1084,
+    "zh": "本地驱动校验",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1085,
+    "zh": "安装前先卸载旧驱动",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1086,
+    "zh": "开始下载驱动",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1087,
+    "zh": "下载流程结束",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1088,
+    "zh": "驱动文件校验失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1089,
+    "zh": "执行 runInitDriver",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1090,
+    "zh": "runInitDriver 结果",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1091,
+    "zh": "安装前发现文件缺失",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1092,
+    "zh": "驱动安装部分失败 exitCode=1",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1093,
+    "zh": "驱动安装被取消或 UAC 拒绝",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1094,
+    "zh": "驱动安装成功",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1095,
+    "zh": "installDriver 异常",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1096,
+    "zh": "配置已保至设备",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1097,
+    "zh": "保存失败，请重试",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1098,
+    "zh": "将驱动配置保存至设备，\\n设备拔插后配置可继续使用",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1099,
+    "zh": "保存中...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1100,
+    "zh": "保存到键盘",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1101,
+    "zh": "其他",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1102,
+    "zh": " 点击按键选择层级 ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1103,
+    "zh": "创建会话失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1104,
+    "zh": "未找到对话记录",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1105,
+    "zh": "获取对话详情失败",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1106,
+    "zh": "AI对话_",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1107,
+    "zh": "对话详情",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1108,
+    "zh": " 模型: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1109,
+    "zh": " | 消息数: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1110,
+    "zh": " | 创建时间: ",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  },
+  {
+    "id": 1111,
+    "zh": "加载中...",
+    "ctx": "demoMode.store-BX86g6j2.js"
+  }
+]
