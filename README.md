@@ -6,10 +6,13 @@
 
 Instalador portable en **un solo archivo `.exe` (~3.5 MB)** escrito en **Rust**, sin dependencias externas y **sin modificar `ATK HUB.exe`** ni ningún driver nativo.
 
+**Español** · [English](README.en.md)
+
 [![Descargar última versión](https://img.shields.io/badge/Descargar-Última%20versión%20(.exe)-D1345B?style=flat-square&logo=github)](https://github.com/estrosebas/ATK-HUB-Patcher/releases/latest/download/ATK-HUB-Patcher.exe)
 [![Platform: Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-141519?style=flat-square&logo=windows)](https://github.com/estrosebas/ATK-HUB-Patcher/releases/latest)
 [![Built with Rust](https://img.shields.io/badge/Rust-Single%20EXE-21232B?style=flat-square&logo=rust)](patcher/Cargo.toml)
 [![Target: ATK HUB 3.2.x](https://img.shields.io/badge/ATK%20HUB-v3.2.34-21232B?style=flat-square)](#qué-cambia-el-parche)
+[![License: MIT](https://img.shields.io/badge/License-MIT-21232B?style=flat-square)](LICENSE)
 
 </div>
 
@@ -124,6 +127,6 @@ Todos los usuarios que abran una versión anterior verán automáticamente el av
 
 ---
 
-## Aviso
+## Licencia y Aviso
 
-Proyecto comunitario sin afiliación oficial con ATK Gear / VXE. No redistribuye binarios ni recursos con derechos de autor de ATK HUB: el instalador únicamente aplica traducciones y parches locales sobre la instalación que ya tienes en tu equipo.
+Distribuido bajo la [Licencia MIT](LICENSE). Proyecto comunitario sin afiliación oficial con ATK Gear / VXE. No redistribuye binarios ni recursos con derechos de autor de ATK HUB: el instalador únicamente aplica traducciones y parches locales sobre la instalación que ya tienes en tu equipo.
