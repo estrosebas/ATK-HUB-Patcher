@@ -25,11 +25,11 @@ Textos en chino (`新版本`, aviso inferior de Bluetooth) y banners promocional
 | ![Inicio original en chino](docs/screenshots/before-home.jpg) | ![Inicio parcheado 100% en español](docs/screenshots/after-home.jpg) |
 
 ### Configuración de periféricos
-Menú lateral completo en español (ajustes de reasignación, macros, DPI, rendimiento, parámetros, perfiles), etiquetas de botones del ratón traducidas y **banner lateral de Discord eliminado**.
+Menú lateral completo en español sin textos recortados (*Gestión de perfiles*, reasignación, macros, DPI, rendimiento, parámetros), etiquetas de botones del ratón traducidas y **banner morado lateral de Discord eliminado**.
 
 | Antes (Original) | Después (ATK HUB Patcher) |
 | :---: | :---: |
-| ![Configuración original](docs/screenshots/before-mouse.jpg) | ![Configuración parcheada en español](docs/screenshots/after-mouse.jpg) |
+| ![Configuración original](docs/screenshots/before-mouse.jpg) | ![Configuración parcheada en español sin banner de Discord](docs/screenshots/after-mouse.jpg) |
 
 ---
 
@@ -37,7 +37,7 @@ Menú lateral completo en español (ajustes de reasignación, macros, DPI, rendi
 
 - **Español nativo completo (`es-ES`):**
   - Añade **`Español`** como primera opción en **Ajustes → Idioma** y lo fija como idioma por defecto (con `fallbackLocale: en-us` para que cualquier clave nueva de versiones futuras nunca aparezca rota ni en chino).
-  - **9,454 claves** de `vue-i18n` traducidas (cobertura 100% hasta v3.2.34, incluidas las claves que faltaban hasta en inglés).
+  - **9,473 claves** de `vue-i18n` traducidas (cobertura 100% hasta v3.2.34, incluidas las claves que faltaban hasta en inglés).
   - **2,778 textos internos** en chino fuera de `vue-i18n` traducidos en la interfaz, nombres de switches, editor de curvas, notificaciones de batería, bandeja del sistema y overlays HTML.
   - Mapea `Accept-Language: es-ES → en-us` al consultar servidores cloud de ATK para evitar que descripciones remotas regresen en chino.
 - **Sin ofertas ni banners promocionales:**
